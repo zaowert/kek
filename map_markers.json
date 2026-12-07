@@ -1,14 +1,14 @@
 {
   "marks": [
     {
-      "approved": true,
       "id": 1,
-      "kind": "landmark",
-      "name": "rogue lion",
-      "note": "Rogue lions for quest.",
       "world": 0,
       "x": 5827.4,
-      "z": 20953.3
+      "z": 20953.3,
+      "name": "rogue lion",
+      "note": "Rogue lions for quest.",
+      "kind": "quest",
+      "approved": true
     },
     {
       "id": 2,
