@@ -1,0 +1,45 @@
+{
+  "marks": [
+    {
+      "approved": true,
+      "id": 1,
+      "kind": "landmark",
+      "name": "rogue lion",
+      "note": "Rogue lions for quest.",
+      "world": 0,
+      "x": 5827.4,
+      "z": 20953.3
+    },
+    {
+      "approved": true,
+      "id": 2,
+      "kind": "landmark",
+      "name": "banded kingsnake",
+      "note": "For quest",
+      "world": 0,
+      "x": 4930.3,
+      "z": 20885.3
+    },
+    {
+      "approved": true,
+      "id": 3,
+      "kind": "landmark",
+      "name": "Nubja",
+      "note": "For 7 Quest",
+      "world": 0,
+      "x": 4591.0,
+      "z": 20928.6
+    },
+    {
+      "approved": true,
+      "id": 4,
+      "kind": "landmark",
+      "name": "Undead",
+      "note": "",
+      "world": 0,
+      "x": 6262.7,
+      "z": 20631.9
+    }
+  ],
+  "version": 1
+}
