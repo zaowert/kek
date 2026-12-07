@@ -11,14 +11,14 @@
       "z": 20953.3
     },
     {
-      "approved": true,
       "id": 2,
-      "kind": "landmark",
-      "name": "banded kingsnake",
-      "note": "For quest",
       "world": 0,
       "x": 4930.3,
-      "z": 20885.3
+      "z": 20885.3,
+      "name": "banded kingsnake",
+      "note": "For quest",
+      "kind": "quest",
+      "approved": true
     },
     {
       "approved": true,
