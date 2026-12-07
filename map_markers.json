@@ -31,14 +31,14 @@
       "approved": true
     },
     {
-      "approved": true,
       "id": 4,
-      "kind": "landmark",
-      "name": "Undead",
-      "note": "",
       "world": 0,
       "x": 6262.7,
-      "z": 20631.9
+      "z": 20631.9,
+      "name": "Undead",
+      "note": "",
+      "kind": "quest",
+      "approved": true
     },
     {
       "id": 5,
