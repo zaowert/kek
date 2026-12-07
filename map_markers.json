@@ -21,14 +21,14 @@
       "approved": true
     },
     {
-      "approved": true,
       "id": 3,
-      "kind": "landmark",
-      "name": "Nubja",
-      "note": "For 7 Quest",
       "world": 0,
       "x": 4591,
-      "z": 20928.6
+      "z": 20928.6,
+      "name": "Nubja",
+      "note": "For 7 Quest",
+      "kind": "quest",
+      "approved": true
     },
     {
       "approved": true,
