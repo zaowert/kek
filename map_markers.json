@@ -27,7 +27,7 @@
       "name": "Nubja",
       "note": "For 7 Quest",
       "world": 0,
-      "x": 4591.0,
+      "x": 4591,
       "z": 20928.6
     },
     {
@@ -39,6 +39,16 @@
       "world": 0,
       "x": 6262.7,
       "z": 20631.9
+    },
+    {
+      "id": 5,
+      "world": 0,
+      "x": 24797,
+      "z": 16564.1,
+      "name": "sidewinder",
+      "note": "17 quest shit",
+      "kind": "landmark",
+      "approved": true
     }
   ],
   "version": 1
