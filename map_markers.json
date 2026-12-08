@@ -49,6 +49,16 @@
       "note": "17 quest shit",
       "kind": "quest",
       "approved": true
+    },
+    {
+      "id": 6,
+      "world": 0,
+      "x": 6344,
+      "z": 16440.6,
+      "name": "Brother Pendleton",
+      "note": "",
+      "kind": "quest",
+      "approved": true
     }
   ],
   "version": 1
