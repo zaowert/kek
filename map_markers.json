@@ -59,6 +59,16 @@
       "note": "",
       "kind": "quest",
       "approved": true
+    },
+    {
+      "id": 7,
+      "world": 0,
+      "x": 7215.2,
+      "z": 16186.9,
+      "name": "40t a kill bandits, blue to 12",
+      "note": "",
+      "kind": "landmark",
+      "approved": true
     }
   ],
   "version": 1
