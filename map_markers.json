@@ -79,6 +79,16 @@
       "note": "rare npc?",
       "kind": "danger",
       "approved": true
+    },
+    {
+      "id": 9,
+      "world": 0,
+      "x": 7336.2,
+      "z": 16181.8,
+      "name": "Rory Redface",
+      "note": "night time only spawn",
+      "kind": "quest",
+      "approved": true
     }
   ],
   "version": 1
