@@ -6619,9 +6619,13 @@
               "npc": "Guard Fraug",
               "pos": {
                 "world": 1,
-                "x": 9172.400390625,
-                "z": 9019.900390625
+                "x": 9465.7998046875,
+                "z": 9516.5
               }
+            },
+            {
+              "journal": "Search for the Stone to the North and West.",
+              "kind": "talk"
             }
           ],
           "giver_npc": "Gunthak",
