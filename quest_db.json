@@ -6598,11 +6598,11 @@
             {
               "journal": "Ask Waysender Zapgit to send yoo back to Neriak.",
               "kind": "talk",
-              "npc": "Sorceress X'Lottl",
+              "npc": "Waysender Zapgit",
               "pos": {
                 "world": 0,
-                "x": 24968.19921875,
-                "z": 8747.099609375
+                "x": 25436.30078125,
+                "z": 31347.30078125
               }
             }
           ],
