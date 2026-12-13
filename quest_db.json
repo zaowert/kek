@@ -5848,6 +5848,26 @@
                 "x": 8789.5,
                 "z": 7354.7998046875
               }
+            },
+            {
+              "journal": "Binding complete, now visit Coachman Dilga",
+              "kind": "talk",
+              "npc": "Coachman Dilga",
+              "pos": {
+                "world": 1,
+                "x": 8961.900390625,
+                "z": 7213.7001953125
+              }
+            },
+            {
+              "journal": "Both tasks complete, return to Gunthak",
+              "kind": "talk",
+              "npc": "Gunthak",
+              "pos": {
+                "world": 1,
+                "x": 8735.5,
+                "z": 7345.10009765625
+              }
             }
           ],
           "giver_npc": "Gunthak",
