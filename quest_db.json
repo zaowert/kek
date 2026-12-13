@@ -2478,8 +2478,8 @@
     },
     "centipede": {
       "world": 1,
-      "x": 8818.7001953125,
-      "z": 7345.89990234375
+      "x": 8553.7001953125,
+      "z": 6607.89990234375
     },
     "raised villager": {
       "world": 0,
@@ -2525,6 +2525,16 @@
       "world": 0,
       "x": 25005.5,
       "z": 8755.099609375
+    },
+    "Dominary K'Jartan": {
+      "world": 0,
+      "x": 25004.5,
+      "z": 8754.099609375
+    },
+    "Keeper Quara": {
+      "world": 0,
+      "x": 24973.400390625,
+      "z": 8744.7998046875
     }
   },
   "classes": {
@@ -5974,8 +5984,8 @@
               "npc": "centipede",
               "pos": {
                 "world": 1,
-                "x": 8818.7001953125,
-                "z": 7345.89990234375
+                "x": 8553.7001953125,
+                "z": 6607.89990234375
               }
             }
           ],
@@ -6041,6 +6051,58 @@
       ],
       "race_name": "dark_elf",
       "class_name": "wizard"
+    },
+    "dark_elf/enchanter": {
+      "race": 2,
+      "class": 12,
+      "quests": [
+        {
+          "key": "1-20/neriak-nektulos/enchanter/L1",
+          "name": "The Black Sash",
+          "min_level": 1,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "You must purchase a Black Sash from Merchant Kalosk, then report to Dominary K'Jartan.",
+              "kind": "talk",
+              "npc": "Dominary K'Jartan",
+              "pos": {
+                "world": 0,
+                "x": 25004.5,
+                "z": 8754.099609375
+              }
+            },
+            {
+              "journal": "Go speak to Spiritmaster Rendor.",
+              "kind": "talk",
+              "npc": "Spiritmaster Rendor",
+              "pos": {
+                "world": 0,
+                "x": 24994.599609375,
+                "z": 8786.599609375
+              }
+            },
+            {
+              "journal": "Go speak to Coachman Lothi.",
+              "kind": "talk",
+              "npc": "Coachman Lothi",
+              "pos": {
+                "world": 0,
+                "x": 24925.400390625,
+                "z": 9429.400390625
+              }
+            }
+          ],
+          "giver_npc": "Dominary K'Jartan",
+          "giver_pos": {
+            "world": 0,
+            "x": 25004.5,
+            "z": 8754.099609375
+          }
+        }
+      ],
+      "race_name": "dark_elf",
+      "class_name": "enchanter"
     }
   }
 }
