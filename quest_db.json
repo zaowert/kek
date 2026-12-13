@@ -1077,9 +1077,9 @@
       "z": 21691.900390625
     },
     "Shimmering Portal": {
-      "world": 1,
-      "x": 8790.900390625,
-      "z": 7289.60009765625
+      "world": 0,
+      "x": 25001.599609375,
+      "z": 8741
     },
     "Silnea Aesiowe": {
       "world": 0,
@@ -2223,8 +2223,8 @@
     },
     "Starcrab": {
       "world": 0,
-      "x": 25633.400390625,
-      "z": 30072.30078125
+      "x": 25642.099609375,
+      "z": 30071.80078125
     },
     "Sythonis U'Dedne": {
       "world": 0,
@@ -2363,8 +2363,8 @@
     },
     "decaying zombie": {
       "world": 0,
-      "x": 24619.099609375,
-      "z": 8822.2001953125
+      "x": 24618.099609375,
+      "z": 8820
     },
     "emberflies": {
       "world": 0,
@@ -2394,7 +2394,7 @@
     "ghoul servant": {
       "world": 0,
       "x": 24633.400390625,
-      "z": 8843.2001953125
+      "z": 8825.5
     },
     "giant beetle": {
       "world": 0,
@@ -2473,8 +2473,8 @@
     },
     "Oligan": {
       "world": 1,
-      "x": 8747,
-      "z": 7307.2001953125
+      "x": 8745.7001953125,
+      "z": 7389.39990234375
     },
     "centipede": {
       "world": 1,
@@ -6532,11 +6532,11 @@
             {
               "journal": "Kill lizardman outcast, return scale",
               "kind": "kill",
-              "npc": "lizardman outcast",
+              "npc": "Lizardman Outcast",
               "pos": {
                 "world": 1,
-                "x": 8325.2001953125,
-                "z": 7625.2998046875
+                "x": 8420.5,
+                "z": 7722.7001953125
               }
             }
           ],
@@ -6647,12 +6647,12 @@
             },
             {
               "journal": "Hunt for a torn fire bat wing found just North of Neriak, in the barren mountains. Return to Sorceress X'Lottl.",
-              "kind": "talk",
-              "npc": "Sorceress X'Lottl",
+              "kind": "kill",
+              "npc": "fire bat",
               "pos": {
                 "world": 0,
-                "x": 24968.19921875,
-                "z": 8747.099609375
+                "x": 25070.69921875,
+                "z": 8979.5
               }
             }
           ],
@@ -6692,11 +6692,11 @@
             {
               "journal": "Ask Waysender Zapgit to send yoo back to Neriak.",
               "kind": "talk",
-              "npc": "Waysender Zapgit",
+              "npc": "Sorceress X'Lottl",
               "pos": {
                 "world": 0,
-                "x": 25436.30078125,
-                "z": 31347.30078125
+                "x": 24968.19921875,
+                "z": 8747.099609375
               }
             }
           ],
