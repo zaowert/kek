@@ -1078,8 +1078,8 @@
     },
     "Shimmering Portal": {
       "world": 0,
-      "x": 25001.599609375,
-      "z": 8741
+      "x": 5399.7998046875,
+      "z": 21617.599609375
     },
     "Silnea Aesiowe": {
       "world": 0,
@@ -5855,6 +5855,38 @@
       ],
       "race_name": "ogre",
       "class_name": "shaman"
+    },
+    "dark_elf/wizard": {
+      "race": 2,
+      "class": 13,
+      "quests": [
+        {
+          "key": "1-20/neriak-nektulos/wizard/L1",
+          "name": "The Blue Sash",
+          "min_level": 1,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "You must purchase a Blue Sash from Merchant Kalosk, then report to Sorceress X'Lottl.",
+              "kind": "talk",
+              "npc": "Sorceress X'Lottl",
+              "pos": {
+                "world": 0,
+                "x": 24968.19921875,
+                "z": 8747.099609375
+              }
+            }
+          ],
+          "giver_npc": "Sorceress X'Lottl",
+          "giver_pos": {
+            "world": 0,
+            "x": 24968.19921875,
+            "z": 8747.099609375
+          }
+        }
+      ],
+      "race_name": "dark_elf",
+      "class_name": "wizard"
     }
   }
 }
