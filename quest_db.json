@@ -5867,6 +5867,10 @@
                 "x": 12705.5,
                 "z": 21133.599609375
               }
+            },
+            {
+              "journal": "Find the goblin messenger where the crossroads meet in south crossroads.",
+              "kind": "reach"
             }
           ],
           "giver_npc": "Count Luvincius",
