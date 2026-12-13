@@ -6289,6 +6289,10 @@
                 "x": 20997.19921875,
                 "z": 25467.900390625
               }
+            },
+            {
+              "journal": "Travel far northwest to the South Crossroads and find Talknar the troll.",
+              "kind": "talk"
             }
           ],
           "giver_npc": "Count Luvincius",
