@@ -2865,6 +2865,11 @@
       "world": 0,
       "x": 12946,
       "z": 16394.400390625
+    },
+    "Gut Ripper": {
+      "world": 0,
+      "x": 12947.599609375,
+      "z": 16472.5
     }
   },
   "classes": {
@@ -6496,7 +6501,13 @@
             },
             {
               "journal": "Kill Gut Ripper in Alseop's Wall and bring proof to The Count.",
-              "kind": "kill"
+              "kind": "kill",
+              "npc": "Gut Ripper",
+              "pos": {
+                "world": 0,
+                "x": 12947.599609375,
+                "z": 16472.5
+              }
             }
           ],
           "giver_npc": "Count Luvincius",
