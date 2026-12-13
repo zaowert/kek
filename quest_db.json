@@ -2373,8 +2373,8 @@
     },
     "fire bat": {
       "world": 0,
-      "x": 25125.30078125,
-      "z": 8935.5
+      "x": 25070.69921875,
+      "z": 8979.5
     },
     "froglok fisherman": {
       "world": 0,
@@ -6307,12 +6307,12 @@
             },
             {
               "journal": "Hunt for a torn fire bat wing found just North of Neriak, in the barren mountains. Return to Sorceress X'Lottl.",
-              "kind": "talk",
-              "npc": "Sorceress X'Lottl",
+              "kind": "kill",
+              "npc": "fire bat",
               "pos": {
                 "world": 0,
-                "x": 24968.19921875,
-                "z": 8747.099609375
+                "x": 25070.69921875,
+                "z": 8979.5
               }
             }
           ],
@@ -6433,5 +6433,6 @@
       "race_name": "dark_elf",
       "class_name": "enchanter"
     }
-  }
+  },
+  "vendors": {}
 }
