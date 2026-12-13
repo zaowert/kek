@@ -468,8 +468,8 @@
     },
     "Hurtems": {
       "world": 0,
-      "x": 25314.69921875,
-      "z": 15753
+      "x": 25316,
+      "z": 15740.7998046875
     },
     "Indoran Veshiue": {
       "world": 0,
@@ -908,8 +908,8 @@
     },
     "Nasehir rogue": {
       "world": 0,
-      "x": 24355,
-      "z": 16224
+      "x": 24367.900390625,
+      "z": 16237
     },
     "Nightshade Pinchbell": {
       "world": 0,
@@ -1048,8 +1048,8 @@
     },
     "Santa": {
       "world": 0,
-      "x": 4695.2998046875,
-      "z": 21384.099609375
+      "x": 25049.099609375,
+      "z": 8922.900390625
     },
     "Scholar Venn Aldric": {
       "world": 0,
@@ -1378,8 +1378,8 @@
     },
     "bandit": {
       "world": 0,
-      "x": 7204.60009765625,
-      "z": 16185.7998046875
+      "x": 14274.5,
+      "z": 15380.7998046875
     },
     "bat": {
       "world": 0,
@@ -1393,8 +1393,8 @@
     },
     "crab": {
       "world": 0,
-      "x": 25136,
-      "z": 16702
+      "x": 25098.19921875,
+      "z": 16743.69921875
     },
     "cracktooth matron": {
       "world": 0,
@@ -1413,13 +1413,13 @@
     },
     "decaying skeleton": {
       "world": 0,
-      "x": 25015,
-      "z": 16655.19921875
+      "x": 23928.099609375,
+      "z": 8706.2998046875
     },
     "desert madman": {
       "world": 0,
-      "x": 25097.80078125,
-      "z": 16759.19921875
+      "x": 25086.80078125,
+      "z": 16740.099609375
     },
     "diseased rat": {
       "world": 0,
@@ -1448,8 +1448,8 @@
     },
     "fireflies": {
       "world": 0,
-      "x": 19537.400390625,
-      "z": 7026.39990234375
+      "x": 25065.69921875,
+      "z": 9600.599609375
     },
     "giant wasp": {
       "world": 0,
@@ -1513,8 +1513,8 @@
     },
     "large spider": {
       "world": 0,
-      "x": 4690.2001953125,
-      "z": 20441
+      "x": 24159.400390625,
+      "z": 15838.5
     },
     "lioness cub": {
       "world": 0,
@@ -1603,8 +1603,8 @@
     },
     "skeleton": {
       "world": 0,
-      "x": 24161.099609375,
-      "z": 16514.69921875
+      "x": 24339.80078125,
+      "z": 17744
     },
     "sparkflies": {
       "world": 0,
@@ -1613,8 +1613,8 @@
     },
     "spider": {
       "world": 0,
-      "x": 19558.69921875,
-      "z": 6485.7998046875
+      "x": 24648.19921875,
+      "z": 9730.900390625
     },
     "spike beetle": {
       "world": 0,
@@ -1633,8 +1633,8 @@
     },
     "tree snake": {
       "world": 0,
-      "x": 19692.19921875,
-      "z": 6303.89990234375
+      "x": 25237.599609375,
+      "z": 8896.900390625
     },
     "wolf": {
       "world": 0,
@@ -1660,6 +1660,766 @@
       "world": 0,
       "x": 19217.80078125,
       "z": 8405.5
+    },
+    "Armorer Felgaz": {
+      "world": 0,
+      "x": 25144.400390625,
+      "z": 8907.099609375
+    },
+    "Armorer Yuzam": {
+      "world": 0,
+      "x": 25144.400390625,
+      "z": 8904.099609375
+    },
+    "Arzen": {
+      "world": 0,
+      "x": 22984.599609375,
+      "z": 8303.2998046875
+    },
+    "Banker S'Bor": {
+      "world": 0,
+      "x": 25018.30078125,
+      "z": 8897.2001953125
+    },
+    "Blacksmith Coalbrick": {
+      "world": 0,
+      "x": 25340.400390625,
+      "z": 15419.400390625
+    },
+    "Bowyer Do'Ulthin": {
+      "world": 0,
+      "x": 25050.30078125,
+      "z": 8832.599609375
+    },
+    "Bowyer Ulrish": {
+      "world": 0,
+      "x": 25197.19921875,
+      "z": 8864.2998046875
+    },
+    "Chef Blignart": {
+      "world": 0,
+      "x": 25300.30078125,
+      "z": 31564.19921875
+    },
+    "Coachman D'larik": {
+      "world": 0,
+      "x": 21780.599609375,
+      "z": 8388.2998046875
+    },
+    "Coachman Droogra": {
+      "world": 0,
+      "x": 25128.900390625,
+      "z": 27156.30078125
+    },
+    "Coachman Farn": {
+      "world": 0,
+      "x": 23369.900390625,
+      "z": 19636.19921875
+    },
+    "Coachman Zuggug": {
+      "world": 0,
+      "x": 25223,
+      "z": 31175.30078125
+    },
+    "Corious Slaerin": {
+      "world": 0,
+      "x": 25470,
+      "z": 15705.7998046875
+    },
+    "Croc": {
+      "world": 0,
+      "x": 25326.099609375,
+      "z": 17316
+    },
+    "Deathfist centurion": {
+      "world": 0,
+      "x": 23493,
+      "z": 17912.400390625
+    },
+    "Decaying Guardian": {
+      "world": 0,
+      "x": 22983,
+      "z": 17102.19921875
+    },
+    "Denouncer R'Noxt": {
+      "world": 0,
+      "x": 25213.19921875,
+      "z": 27171.5
+    },
+    "Denouncer T'Crit": {
+      "world": 0,
+      "x": 21730.30078125,
+      "z": 8390.400390625
+    },
+    "Denouncer T`Crit": {
+      "world": 0,
+      "x": 21741,
+      "z": 8386.2001953125
+    },
+    "Denouncer V'Thoth": {
+      "world": 0,
+      "x": 24791.099609375,
+      "z": 8810.900390625
+    },
+    "Dockmaster D'Eleth": {
+      "world": 0,
+      "x": 25296.5,
+      "z": 27248.099609375
+    },
+    "Dragoon V`Ghen": {
+      "world": 0,
+      "x": 25236.400390625,
+      "z": 8464.099609375
+    },
+    "Dragoon X'Talin": {
+      "world": 0,
+      "x": 23005.900390625,
+      "z": 8458
+    },
+    "Durinex U'Dedne": {
+      "world": 0,
+      "x": 25103.400390625,
+      "z": 8773.7001953125
+    },
+    "Elder Fitzgrott": {
+      "world": 0,
+      "x": 24167.400390625,
+      "z": 12886.099609375
+    },
+    "Elder Jerlusk": {
+      "world": 0,
+      "x": 22589,
+      "z": 8822.099609375
+    },
+    "Forgun E'Phet": {
+      "world": 0,
+      "x": 25315.599609375,
+      "z": 8735.400390625
+    },
+    "Ghostly Mage": {
+      "world": 0,
+      "x": 23504.69921875,
+      "z": 9269.900390625
+    },
+    "Grand Defiler J'Narus": {
+      "world": 0,
+      "x": 24625.5,
+      "z": 8836.2001953125
+    },
+    "Grebarg": {
+      "world": 0,
+      "x": 24837.599609375,
+      "z": 17450
+    },
+    "Groundskeeper F'Redai": {
+      "world": 0,
+      "x": 20690.400390625,
+      "z": 8450.599609375
+    },
+    "Groundskeeper W'Lai": {
+      "world": 0,
+      "x": 22576.5,
+      "z": 8707.900390625
+    },
+    "Guard Dahvel": {
+      "world": 0,
+      "x": 25230.599609375,
+      "z": 15741.400390625
+    },
+    "Guard Findel": {
+      "world": 0,
+      "x": 25369.80078125,
+      "z": 15505.099609375
+    },
+    "Iulias Maphesti": {
+      "world": 0,
+      "x": 25313.099609375,
+      "z": 15624.400390625
+    },
+    "Jarek N`Toxis": {
+      "world": 0,
+      "x": 24162.30078125,
+      "z": 9576.7998046875
+    },
+    "Kaldesh Illinor": {
+      "world": 0,
+      "x": 25280.400390625,
+      "z": 15661.2998046875
+    },
+    "Keeper Druesh": {
+      "world": 0,
+      "x": 24653.900390625,
+      "z": 8833.2998046875
+    },
+    "Keeper Etheera": {
+      "world": 0,
+      "x": 24616.400390625,
+      "z": 8829.400390625
+    },
+    "Keeper Ithia": {
+      "world": 0,
+      "x": 24640.5,
+      "z": 8824.400390625
+    },
+    "Keeper Jural": {
+      "world": 0,
+      "x": 24643.5,
+      "z": 8828.400390625
+    },
+    "Keeper Saxos": {
+      "world": 0,
+      "x": 24625,
+      "z": 8832.7998046875
+    },
+    "Klotia J'Narus": {
+      "world": 0,
+      "x": 25195.69921875,
+      "z": 8757.2998046875
+    },
+    "Lady Furess U'Dedne": {
+      "world": 0,
+      "x": 25103.69921875,
+      "z": 8765.900390625
+    },
+    "Madam Du'Klot": {
+      "world": 0,
+      "x": 24961.69921875,
+      "z": 8839.7998046875
+    },
+    "Malethai Crimsonhand": {
+      "world": 0,
+      "x": 25481.19921875,
+      "z": 15609
+    },
+    "Marox U'Dedne": {
+      "world": 0,
+      "x": 25114.80078125,
+      "z": 8770.099609375
+    },
+    "Merchant Ahkham": {
+      "world": 0,
+      "x": 25360.80078125,
+      "z": 15714.5
+    },
+    "Merchant Cordon": {
+      "world": 0,
+      "x": 25419.19921875,
+      "z": 15613.900390625
+    },
+    "Merchant Diziria": {
+      "world": 0,
+      "x": 24790.099609375,
+      "z": 8814.2001953125
+    },
+    "Merchant Domin": {
+      "world": 0,
+      "x": 25495.099609375,
+      "z": 15619.7001953125
+    },
+    "Merchant Fellonius": {
+      "world": 0,
+      "x": 25348.900390625,
+      "z": 15410.7998046875
+    },
+    "Merchant Gloresa": {
+      "world": 0,
+      "x": 25404.099609375,
+      "z": 15442.099609375
+    },
+    "Merchant Gulum": {
+      "world": 0,
+      "x": 25145.900390625,
+      "z": 8910.099609375
+    },
+    "Merchant Ilyanna": {
+      "world": 0,
+      "x": 25419.099609375,
+      "z": 15608
+    },
+    "Merchant K'Lopt": {
+      "world": 0,
+      "x": 25181.099609375,
+      "z": 8899
+    },
+    "Merchant Kantrel": {
+      "world": 0,
+      "x": 25492.900390625,
+      "z": 15619.7001953125
+    },
+    "Merchant Kari": {
+      "world": 0,
+      "x": 25351.5,
+      "z": 15721
+    },
+    "Merchant Kertal": {
+      "world": 0,
+      "x": 25150.30078125,
+      "z": 8831.400390625
+    },
+    "Merchant Landi": {
+      "world": 0,
+      "x": 25388.5,
+      "z": 15404.7998046875
+    },
+    "Merchant Margo": {
+      "world": 0,
+      "x": 25338.900390625,
+      "z": 15411.599609375
+    },
+    "Merchant Morian": {
+      "world": 0,
+      "x": 25483.30078125,
+      "z": 15628
+    },
+    "Merchant Nathenial": {
+      "world": 0,
+      "x": 25343.400390625,
+      "z": 15426.400390625
+    },
+    "Merchant Perex": {
+      "world": 0,
+      "x": 24642.900390625,
+      "z": 8844.099609375
+    },
+    "Merchant Poxmont": {
+      "world": 0,
+      "x": 25483.30078125,
+      "z": 15611.900390625
+    },
+    "Merchant R'Tzath": {
+      "world": 0,
+      "x": 24775.5,
+      "z": 8812.099609375
+    },
+    "Merchant Rokar": {
+      "world": 0,
+      "x": 25180.19921875,
+      "z": 8882.5
+    },
+    "Merchant Rolento": {
+      "world": 0,
+      "x": 25344.400390625,
+      "z": 15411.400390625
+    },
+    "Merchant Rugla": {
+      "world": 0,
+      "x": 25201.900390625,
+      "z": 8778
+    },
+    "Merchant Scurver": {
+      "world": 0,
+      "x": 25483.5,
+      "z": 15604.2998046875
+    },
+    "Merchant Shohan": {
+      "world": 0,
+      "x": 25355.400390625,
+      "z": 15418.7998046875
+    },
+    "Merchant Tolik": {
+      "world": 0,
+      "x": 25359.80078125,
+      "z": 31646.19921875
+    },
+    "Merchant Treskin": {
+      "world": 0,
+      "x": 25481.69921875,
+      "z": 15621.400390625
+    },
+    "Merchant Trish": {
+      "world": 0,
+      "x": 25347.80078125,
+      "z": 15426.5
+    },
+    "Merchant V'Alri": {
+      "world": 0,
+      "x": 24906.69921875,
+      "z": 9439.400390625
+    },
+    "Nalzik P'Thek": {
+      "world": 0,
+      "x": 25461.80078125,
+      "z": 15700.099609375
+    },
+    "Nasehir cleric": {
+      "world": 0,
+      "x": 24360.69921875,
+      "z": 16259.599609375
+    },
+    "Nasehir wizard": {
+      "world": 0,
+      "x": 24361.80078125,
+      "z": 16258.400390625
+    },
+    "Necromancer D'Unarr": {
+      "world": 0,
+      "x": 24631.5,
+      "z": 8828.2998046875
+    },
+    "Necromancer Ka`Zuth": {
+      "world": 0,
+      "x": 24627.30078125,
+      "z": 8812.2001953125
+    },
+    "Nuriaele": {
+      "world": 0,
+      "x": 24902.80078125,
+      "z": 9440.5
+    },
+    "Oriote Raven": {
+      "world": 0,
+      "x": 25349,
+      "z": 10183.2998046875
+    },
+    "Piker Yeovalech": {
+      "world": 0,
+      "x": 25387.599609375,
+      "z": 15435.099609375
+    },
+    "Potter Torug": {
+      "world": 0,
+      "x": 25234.69921875,
+      "z": 9416.599609375
+    },
+    "Quartermaster T'Nak": {
+      "world": 0,
+      "x": 21734.099609375,
+      "z": 8390.7998046875
+    },
+    "Seloxia V'Thoth": {
+      "world": 0,
+      "x": 24668.400390625,
+      "z": 8829.7998046875
+    },
+    "Shieldsmith Erceil": {
+      "world": 0,
+      "x": 25166,
+      "z": 8883.900390625
+    },
+    "Shieldsmith Raol": {
+      "world": 0,
+      "x": 25319.30078125,
+      "z": 15620.599609375
+    },
+    "Smithy Coryn": {
+      "world": 0,
+      "x": 25400.900390625,
+      "z": 15470
+    },
+    "Smithy Drensh": {
+      "world": 0,
+      "x": 25225.69921875,
+      "z": 9445.2001953125
+    },
+    "Smithy Eerish": {
+      "world": 0,
+      "x": 25144.69921875,
+      "z": 8877.900390625
+    },
+    "Smithy Galez": {
+      "world": 0,
+      "x": 25164.80078125,
+      "z": 8901
+    },
+    "Smithy Ghal": {
+      "world": 0,
+      "x": 25225.599609375,
+      "z": 9425.2001953125
+    },
+    "Smithy Jurol": {
+      "world": 0,
+      "x": 25406,
+      "z": 15462.2998046875
+    },
+    "Smithy Kleska": {
+      "world": 0,
+      "x": 25144.80078125,
+      "z": 8874.599609375
+    },
+    "Smithy Lyman": {
+      "world": 0,
+      "x": 23365.599609375,
+      "z": 19677.099609375
+    },
+    "Smithy Marri": {
+      "world": 0,
+      "x": 25409.5,
+      "z": 15465.599609375
+    },
+    "Smithy Martin": {
+      "world": 0,
+      "x": 25398.19921875,
+      "z": 15467.5
+    },
+    "Smithy N'Darg": {
+      "world": 0,
+      "x": 25174.5,
+      "z": 8898.099609375
+    },
+    "Smithy Nabar": {
+      "world": 0,
+      "x": 25403.69921875,
+      "z": 15472.599609375
+    },
+    "Smithy Polinae": {
+      "world": 0,
+      "x": 25402.80078125,
+      "z": 15459.7001953125
+    },
+    "Smithy Ulla": {
+      "world": 0,
+      "x": 25225.900390625,
+      "z": 9422.2998046875
+    },
+    "Smithy Vargis": {
+      "world": 0,
+      "x": 25332.69921875,
+      "z": 15419.5
+    },
+    "Smithy Zoe": {
+      "world": 0,
+      "x": 25146.19921875,
+      "z": 8871
+    },
+    "Spectral Servant": {
+      "world": 0,
+      "x": 24625.599609375,
+      "z": 8837.400390625
+    },
+    "Spiritmaster Alshan": {
+      "world": 0,
+      "x": 25325.30078125,
+      "z": 15537.7998046875
+    },
+    "Spiritmaster Backa": {
+      "world": 0,
+      "x": 25210.80078125,
+      "z": 31180.69921875
+    },
+    "Spiritmaster Friey": {
+      "world": 0,
+      "x": 25232.400390625,
+      "z": 9149.400390625
+    },
+    "Spiritmaster Irios": {
+      "world": 0,
+      "x": 24677.099609375,
+      "z": 8814.5
+    },
+    "Spiritmaster Keika": {
+      "world": 0,
+      "x": 25526.80078125,
+      "z": 15694.2001953125
+    },
+    "Spiritmaster Sharun": {
+      "world": 0,
+      "x": 24831.30078125,
+      "z": 8831.2998046875
+    },
+    "Squire Janxt": {
+      "world": 0,
+      "x": 25482.69921875,
+      "z": 13372.7998046875
+    },
+    "Starcrab": {
+      "world": 0,
+      "x": 25642.099609375,
+      "z": 30071.80078125
+    },
+    "Sythonis U'Dedne": {
+      "world": 0,
+      "x": 24631.19921875,
+      "z": 8836.400390625
+    },
+    "Tailor Bordesh": {
+      "world": 0,
+      "x": 25371.900390625,
+      "z": 15428.7001953125
+    },
+    "Tailor Dolstine": {
+      "world": 0,
+      "x": 25409.400390625,
+      "z": 15422.7001953125
+    },
+    "Tailor Fodderhoffen": {
+      "world": 0,
+      "x": 25408.69921875,
+      "z": 15425.099609375
+    },
+    "Tailor Soldok": {
+      "world": 0,
+      "x": 25225.900390625,
+      "z": 9441.599609375
+    },
+    "Tailor Theris": {
+      "world": 0,
+      "x": 25099.80078125,
+      "z": 8836
+    },
+    "Tailor Wukar": {
+      "world": 0,
+      "x": 25102.69921875,
+      "z": 8836
+    },
+    "Tailor Zixar": {
+      "world": 0,
+      "x": 25354.099609375,
+      "z": 15721.599609375
+    },
+    "Tharn": {
+      "world": 0,
+      "x": 23412.599609375,
+      "z": 14464.5
+    },
+    "Theologist S'Tai": {
+      "world": 0,
+      "x": 24770.19921875,
+      "z": 8814.7998046875
+    },
+    "Underlord Bugrish": {
+      "world": 0,
+      "x": 24803.19921875,
+      "z": 31093.400390625
+    },
+    "Unsayra N'Voriss": {
+      "world": 0,
+      "x": 25154.400390625,
+      "z": 8831.2998046875
+    },
+    "Valraen V`Ghen": {
+      "world": 0,
+      "x": 25226.19921875,
+      "z": 8525.599609375
+    },
+    "Waysender Ti'Thox": {
+      "world": 0,
+      "x": 25027.5,
+      "z": 8913.2998046875
+    },
+    "Waysender Zapgit": {
+      "world": 0,
+      "x": 25436.30078125,
+      "z": 31347.30078125
+    },
+    "Weaponsmith Farimore": {
+      "world": 0,
+      "x": 25349.30078125,
+      "z": 15419.099609375
+    },
+    "Weaponsmith Laelle": {
+      "world": 0,
+      "x": 25174.30078125,
+      "z": 8886.400390625
+    },
+    "Xeruin": {
+      "world": 0,
+      "x": 24118.19921875,
+      "z": 8746.099609375
+    },
+    "Zelthil J'Narus": {
+      "world": 0,
+      "x": 25163.599609375,
+      "z": 8753.900390625
+    },
+    "Zelthil J`Narus": {
+      "world": 0,
+      "x": 25163.599609375,
+      "z": 8753.900390625
+    },
+    "Zethril Do'Vexis": {
+      "world": 0,
+      "x": 24664.80078125,
+      "z": 8838.5
+    },
+    "blacksmith's assistant": {
+      "world": 0,
+      "x": 16858.80078125,
+      "z": 15328.400390625
+    },
+    "collonridge skeleton": {
+      "world": 0,
+      "x": 22580.80078125,
+      "z": 8800.400390625
+    },
+    "crocodile": {
+      "world": 0,
+      "x": 25360.900390625,
+      "z": 17302.099609375
+    },
+    "crow": {
+      "world": 0,
+      "x": 25017.30078125,
+      "z": 9535.099609375
+    },
+    "dark elf raider": {
+      "world": 0,
+      "x": 25272.5,
+      "z": 9796.099609375
+    },
+    "darkclaw crab": {
+      "world": 0,
+      "x": 25564.099609375,
+      "z": 9874.7998046875
+    },
+    "decaying zombie": {
+      "world": 0,
+      "x": 24618.099609375,
+      "z": 8820
+    },
+    "emberflies": {
+      "world": 0,
+      "x": 25029,
+      "z": 9622.5
+    },
+    "fire bat": {
+      "world": 0,
+      "x": 25125.30078125,
+      "z": 8935.5
+    },
+    "froglok fisherman": {
+      "world": 0,
+      "x": 25103.599609375,
+      "z": 30885.900390625
+    },
+    "fungus cockroach": {
+      "world": 0,
+      "x": 24277.599609375,
+      "z": 9483.7001953125
+    },
+    "ghoul captain": {
+      "world": 0,
+      "x": 20767.599609375,
+      "z": 8395.099609375
+    },
+    "ghoul servant": {
+      "world": 0,
+      "x": 24633.400390625,
+      "z": 8825.5
+    },
+    "giant beetle": {
+      "world": 0,
+      "x": 23354.80078125,
+      "z": 8549.599609375
+    },
+    "maundering soul": {
+      "world": 0,
+      "x": 23661.5,
+      "z": 9428.5
+    },
+    "sand worm": {
+      "world": 0,
+      "x": 24803.19921875,
+      "z": 28132.599609375
+    },
+    "spikeshell crab": {
+      "world": 0,
+      "x": 25665.400390625,
+      "z": 9817.400390625
+    },
+    "wisp": {
+      "world": 0,
+      "x": 20680.30078125,
+      "z": 14050.900390625
     }
   },
   "classes": {
@@ -3856,6 +4616,1138 @@
       ],
       "race_name": "human",
       "class_name": "wizard"
+    },
+    "dark_elf/cleric": {
+      "race": 2,
+      "class": 9,
+      "quests": [
+        {
+          "key": "1-20/neriak-nektulos/cleric/L1",
+          "name": "The Nektulos Buckler",
+          "min_level": 1,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "You must purchase a Nektulos Buckler from Merchant Diziria, then report to Theologist S'Tai.",
+              "kind": "talk",
+              "npc": "Theologist S'Tai",
+              "pos": {
+                "world": 0,
+                "x": 24770.19921875,
+                "z": 8814.7998046875
+              }
+            },
+            {
+              "journal": "Go speak to Spiritmaster Sharun.",
+              "kind": "talk",
+              "npc": "Spiritmaster Sharun",
+              "pos": {
+                "world": 0,
+                "x": 24831.30078125,
+                "z": 8831.2998046875
+              }
+            },
+            {
+              "journal": "Go speak to Coachman Lothi.",
+              "kind": "talk",
+              "npc": "Coachman Lothi",
+              "pos": {
+                "world": 0,
+                "x": 24925.400390625,
+                "z": 9429.400390625
+              }
+            },
+            {
+              "journal": "Return to Theologist S'Tai.",
+              "kind": "give",
+              "npc": "Theologist S'Tai",
+              "pos": {
+                "world": 0,
+                "x": 24770.19921875,
+                "z": 8814.7998046875
+              }
+            }
+          ],
+          "giver_npc": "Theologist S'Tai",
+          "giver_pos": {
+            "world": 0,
+            "x": 24770.19921875,
+            "z": 8814.7998046875
+          }
+        },
+        {
+          "key": "1-20/neriak-nektulos/cleric/L3",
+          "name": "Proving Yourself",
+          "min_level": 3,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "Return two ruined snake scales to Denouncer V'Thoth.",
+              "kind": "give",
+              "npc": "Denouncer V'Thoth",
+              "pos": {
+                "world": 0,
+                "x": 24791.099609375,
+                "z": 8810.900390625
+              }
+            }
+          ],
+          "giver_npc": "Denouncer V'Thoth",
+          "giver_pos": {
+            "world": 0,
+            "x": 24791.099609375,
+            "z": 8810.900390625
+          }
+        },
+        {
+          "key": "1-20/neriak-nektulos/cleric/L4",
+          "name": "New Gear",
+          "min_level": 4,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "Buy leather strip and iron ore from Merchant Rokar. Hunt for 1 ruined bat wing. Deliver to Denouncer V'Thoth.",
+              "kind": "talk",
+              "npc": "Denouncer V'Thoth",
+              "pos": {
+                "world": 0,
+                "x": 24791.099609375,
+                "z": 8810.900390625
+              }
+            },
+            {
+              "journal": "Hunt for a torn fire bat wing found just North of Neriak, in the barren mountains. Return to Denouncer V'Thoth.",
+              "kind": "talk",
+              "npc": "Denouncer V'Thoth",
+              "pos": {
+                "world": 0,
+                "x": 24791.099609375,
+                "z": 8810.900390625
+              }
+            }
+          ],
+          "giver_npc": "Denouncer V'Thoth",
+          "giver_pos": {
+            "world": 0,
+            "x": 24791.099609375,
+            "z": 8810.900390625
+          }
+        },
+        {
+          "key": "1-20/neriak-nektulos/cleric/L7",
+          "name": "The Hazinak Report",
+          "min_level": 7,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "Speak to Waysender Ti`Thox just south of Blind Fish Tavern to travel to Hazinak. Once there, talk to Denouncer R'Noxt.",
+              "kind": "talk"
+            }
+          ],
+          "giver_npc": "Theologist S'Tai",
+          "giver_pos": {
+            "world": 0,
+            "x": 24770.19921875,
+            "z": 8814.7998046875
+          }
+        },
+        {
+          "key": "1-20/neriak-nektulos/cleric/L10",
+          "name": "The Traitor Xeruin",
+          "min_level": 10,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "Head north along the river Saren. Find the manned watchtower on the river's north side. Speak to Dragoon X'Talin.",
+              "kind": "talk",
+              "npc": "Dragoon X'Talin",
+              "pos": {
+                "world": 0,
+                "x": 23005.900390625,
+                "z": 8458
+              }
+            },
+            {
+              "journal": "Slay the undead rats at the unmanned guard tower. Return an undead sigil to Dragoon X'Talin.",
+              "kind": "kill",
+              "npc": "Dragoon X'Talin",
+              "pos": {
+                "world": 0,
+                "x": 23005.900390625,
+                "z": 8458
+              }
+            },
+            {
+              "journal": "Search for Arzen by traveling north of Dragoon's X'Talin's guardtower.",
+              "kind": "talk",
+              "npc": "Dragoon X'Talin",
+              "pos": {
+                "world": 0,
+                "x": 23005.900390625,
+                "z": 8458
+              }
+            },
+            {
+              "journal": "Return the page of Arzen's journal to Theologist S'Tai.",
+              "kind": "give",
+              "npc": "Theologist S'Tai",
+              "pos": {
+                "world": 0,
+                "x": 24770.19921875,
+                "z": 8814.7998046875
+              }
+            },
+            {
+              "journal": "Look for Guryon and Xeruin in a tent to the west along the River Saren.",
+              "kind": "talk",
+              "npc": "Theologist S'Tai",
+              "pos": {
+                "world": 0,
+                "x": 24770.19921875,
+                "z": 8814.7998046875
+              }
+            }
+          ],
+          "giver_npc": "Theologist S'Tai",
+          "giver_pos": {
+            "world": 0,
+            "x": 24770.19921875,
+            "z": 8814.7998046875
+          }
+        },
+        {
+          "key": "1-20/neriak-nektulos/cleric/L13",
+          "name": "The House of U'Dedne",
+          "min_level": 13,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "Speak to Durinex U'Dedne in the House U'Dedne.",
+              "kind": "talk",
+              "npc": "Durinex U'Dedne",
+              "pos": {
+                "world": 0,
+                "x": 25103.400390625,
+                "z": 8773.7001953125
+              }
+            },
+            {
+              "journal": "Go to the Double Daggers Inn (NE of main hall) and speak with the owner, Forgun E'Phet, who is on the inn's main floor.",
+              "kind": "reach",
+              "npc": "Forgun E'Phet",
+              "pos": {
+                "world": 0,
+                "x": 25315.599609375,
+                "z": 8735.400390625
+              }
+            },
+            {
+              "journal": "Kill the tavern rats until the tavern rat breeder spawns. Take the tavern rat breeder's tail to Forgun E'Phet.",
+              "kind": "kill",
+              "npc": "Forgun E'Phet",
+              "pos": {
+                "world": 0,
+                "x": 25315.599609375,
+                "z": 8735.400390625
+              }
+            },
+            {
+              "journal": "Return to Durinex U'Dedne.",
+              "kind": "give",
+              "npc": "Durinex U'Dedne",
+              "pos": {
+                "world": 0,
+                "x": 25103.400390625,
+                "z": 8773.7001953125
+              }
+            },
+            {
+              "journal": "Purchase the Chalice of the Fallen book from Merchant Gilgash in Freeport. Take the book to Durinex U'Dedne.",
+              "kind": "talk",
+              "npc": "Durinex U'Dedne",
+              "pos": {
+                "world": 0,
+                "x": 25103.400390625,
+                "z": 8773.7001953125
+              }
+            }
+          ],
+          "giver_npc": "Denouncer V'Thoth",
+          "giver_pos": {
+            "world": 0,
+            "x": 24791.099609375,
+            "z": 8810.900390625
+          }
+        },
+        {
+          "key": "1-20/neriak-nektulos/cleric/L15",
+          "name": "Hatestone Dust",
+          "min_level": 15,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "Go and speak to Zelthil J'Narus.",
+              "kind": "talk",
+              "npc": "Zelthil J'Narus",
+              "pos": {
+                "world": 0,
+                "x": 25163.599609375,
+                "z": 8753.900390625
+              }
+            },
+            {
+              "journal": "Travel west from Neriak and cross the River Saren. At Dueler's Crest, look for the ghostly mage and speak to it.",
+              "kind": "talk",
+              "npc": "Ghostly Mage",
+              "pos": {
+                "world": 0,
+                "x": 23504.69921875,
+                "z": 9269.900390625
+              }
+            }
+          ],
+          "giver_npc": "Denouncer V'Thoth",
+          "giver_pos": {
+            "world": 0,
+            "x": 24791.099609375,
+            "z": 8810.900390625
+          }
+        },
+        {
+          "key": "live:go-to-freeport-and-speak-with-dockmaster-endol-t",
+          "name": "Go to Freeport and speak with Dockmaster Endo...",
+          "min_level": 17,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "Go to Freeport and speak with Dockmaster Endol to secure a ride to Hazinak. Then ask Dockmaster D'Eleth for help.",
+              "kind": "reach",
+              "npc": "Dockmaster D'Eleth",
+              "pos": {
+                "world": 0,
+                "x": 25296.5,
+                "z": 27248.099609375
+              }
+            },
+            {
+              "journal": "Leave Hazinak by the south road and follow it till you reach the Basher camp just outside of Grobb. Speak to Underlord Bugrish.",
+              "kind": "talk",
+              "npc": "Underlord Bugrish",
+              "pos": {
+                "world": 0,
+                "x": 24803.19921875,
+                "z": 31093.400390625
+              }
+            },
+            {
+              "journal": "Speak to Underlord Bugrish when you have the 300 tunar.",
+              "kind": "talk",
+              "npc": "Underlord Bugrish",
+              "pos": {
+                "world": 0,
+                "x": 24803.19921875,
+                "z": 31093.400390625
+              }
+            },
+            {
+              "journal": "Go to the whale skeleton on beach near croc island. Talk to leader Grebarg when ready to attack.",
+              "kind": "reach",
+              "npc": "skeleton",
+              "pos": {
+                "world": 0,
+                "x": 24339.80078125,
+                "z": 17744
+              }
+            }
+          ]
+        },
+        {
+          "key": "1-20/neriak-nektulos/cleric/L20",
+          "name": "Fort Seriak",
+          "min_level": 20,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "Speak to Denouncer T'Crit at the Seriak Outpost, northwest of Collonridge Cemetery, where Nektulos Forest meets Lake Nerius.",
+              "kind": "talk",
+              "npc": "Denouncer T'Crit",
+              "pos": {
+                "world": 0,
+                "x": 21730.30078125,
+                "z": 8390.400390625
+              }
+            },
+            {
+              "journal": "Kill the ghoul captains on the island near Fort Seriak. Return the seal of Jerlusk as proof to Denouncer T`Crit.",
+              "kind": "kill",
+              "npc": "Denouncer T'Crit",
+              "pos": {
+                "world": 0,
+                "x": 21730.30078125,
+                "z": 8390.400390625
+              }
+            },
+            {
+              "journal": "Speak to Elder Jerlusk at the top of the westernmost tower in Collonridge Cemetery. Slay skeletons to make him appear.",
+              "kind": "kill",
+              "npc": "Elder Jerlusk",
+              "pos": {
+                "world": 0,
+                "x": 22589,
+                "z": 8822.099609375
+              }
+            },
+            {
+              "journal": "Return to Denouncer T'Crit at Fort Seriak and report.",
+              "kind": "give",
+              "npc": "Denouncer T'Crit",
+              "pos": {
+                "world": 0,
+                "x": 21730.30078125,
+                "z": 8390.400390625
+              }
+            },
+            {
+              "journal": "Go to Hodstock and ask the elder for a record of family names. When you have the record, take it back to Elder Jerlusk.",
+              "kind": "reach",
+              "npc": "Elder Jerlusk",
+              "pos": {
+                "world": 0,
+                "x": 22589,
+                "z": 8822.099609375
+              }
+            },
+            {
+              "journal": "Return to the island and destroy Captain Staeven. Report to Denouncer T'Crit and give him Captain Staeven's ring.",
+              "kind": "give",
+              "npc": "Denouncer T'Crit",
+              "pos": {
+                "world": 0,
+                "x": 21730.30078125,
+                "z": 8390.400390625
+              }
+            }
+          ],
+          "giver_npc": "Theologist S'Tai",
+          "giver_pos": {
+            "world": 0,
+            "x": 24770.19921875,
+            "z": 8814.7998046875
+          }
+        }
+      ],
+      "race_name": "dark_elf",
+      "class_name": "cleric"
+    },
+    "dark_elf/necromancer": {
+      "race": 2,
+      "class": 11,
+      "quests": [
+        {
+          "key": "1-20/neriak-nektulos/necromancer/L1",
+          "name": "The Pledging Stone",
+          "min_level": 1,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "You must purchase a pledging stone from Merchant Perex, then report to Grand Defiler J'Narus.",
+              "kind": "talk",
+              "npc": "Grand Defiler J'Narus",
+              "pos": {
+                "world": 0,
+                "x": 24625.5,
+                "z": 8836.2001953125
+              }
+            }
+          ],
+          "giver_npc": "Grand Defiler J'Narus",
+          "giver_pos": {
+            "world": 0,
+            "x": 24625.5,
+            "z": 8836.2001953125
+          }
+        },
+        {
+          "key": "1-20/neriak-nektulos/necromancer/L2",
+          "name": "Bound to Neriak",
+          "min_level": 2,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "Go speak to Spiritmaster Irios.",
+              "kind": "talk",
+              "npc": "Spiritmaster Irios",
+              "pos": {
+                "world": 0,
+                "x": 24677.099609375,
+                "z": 8814.5
+              }
+            },
+            {
+              "journal": "Go speak to Coachman Lothi.",
+              "kind": "talk",
+              "npc": "Coachman Lothi",
+              "pos": {
+                "world": 0,
+                "x": 24925.400390625,
+                "z": 9429.400390625
+              }
+            },
+            {
+              "journal": "Return to Grand Defiler J'Narus.",
+              "kind": "give",
+              "npc": "Grand Defiler J'Narus",
+              "pos": {
+                "world": 0,
+                "x": 24625.5,
+                "z": 8836.2001953125
+              }
+            }
+          ],
+          "giver_npc": "Grand Defiler J'Narus",
+          "giver_pos": {
+            "world": 0,
+            "x": 24625.5,
+            "z": 8836.2001953125
+          }
+        },
+        {
+          "key": "1-20/neriak-nektulos/necromancer/L3",
+          "name": "Proving Yourself",
+          "min_level": 3,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "Return two broken raven feathers to Necromancer D'Unarr.",
+              "kind": "give",
+              "npc": "Necromancer D'Unarr",
+              "pos": {
+                "world": 0,
+                "x": 24631.5,
+                "z": 8828.2998046875
+              }
+            },
+            {
+              "journal": "Buy cloth yard and spool of common thread from Merchant Kertal. Hunt for 1 flattened tarantula eye. Go to Necromancer D'Unarr.",
+              "kind": "talk",
+              "npc": "Necromancer D'Unarr",
+              "pos": {
+                "world": 0,
+                "x": 24631.5,
+                "z": 8828.2998046875
+              }
+            },
+            {
+              "journal": "Hunt for a torn fire bat wing found just North of Neriak, in the barren mountains. Return to Necromancer D'Unarr.",
+              "kind": "talk",
+              "npc": "Necromancer D'Unarr",
+              "pos": {
+                "world": 0,
+                "x": 24631.5,
+                "z": 8828.2998046875
+              }
+            }
+          ],
+          "giver_npc": "Necromancer D'Unarr",
+          "giver_pos": {
+            "world": 0,
+            "x": 24631.5,
+            "z": 8828.2998046875
+          }
+        },
+        {
+          "key": "1-20/neriak-nektulos/necromancer/L4",
+          "name": "New Gear",
+          "min_level": 4,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "Buy cloth yard and spool of common thread from Merchant Kertal. Hunt for 1 flattened tarantula eye. Go to Necromancer D'Unarr.",
+              "kind": "talk",
+              "npc": "Necromancer D'Unarr",
+              "pos": {
+                "world": 0,
+                "x": 24631.5,
+                "z": 8828.2998046875
+              }
+            },
+            {
+              "journal": "Hunt for a torn fire bat wing found just North of Neriak, in the barren mountains. Return to Necromancer D'Unarr.",
+              "kind": "talk",
+              "npc": "Necromancer D'Unarr",
+              "pos": {
+                "world": 0,
+                "x": 24631.5,
+                "z": 8828.2998046875
+              }
+            }
+          ],
+          "giver_npc": "Necromancer D'Unarr",
+          "giver_pos": {
+            "world": 0,
+            "x": 24631.5,
+            "z": 8828.2998046875
+          }
+        },
+        {
+          "key": "1-20/neriak-nektulos/necromancer/L7",
+          "name": "Frog Legs for Grobb",
+          "min_level": 7,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "Speak to Waysender Ti`Thox just south of Blind Fish Tavern to travel to Grobb.",
+              "kind": "talk"
+            }
+          ],
+          "giver_npc": "Grand Defiler J'Narus",
+          "giver_pos": {
+            "world": 0,
+            "x": 24625.5,
+            "z": 8836.2001953125
+          }
+        },
+        {
+          "key": "1-20/neriak-nektulos/necromancer/L10",
+          "name": "Jarek's Creation",
+          "min_level": 10,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "Travel to the red hut on the River Saren west of Neriak and speak to Jarek N`Toxis.",
+              "kind": "reach",
+              "npc": "Jarek N`Toxis",
+              "pos": {
+                "world": 0,
+                "x": 24162.30078125,
+                "z": 9576.7998046875
+              }
+            }
+          ],
+          "giver_npc": "Grand Defiler J'Narus",
+          "giver_pos": {
+            "world": 0,
+            "x": 24625.5,
+            "z": 8836.2001953125
+          }
+        },
+        {
+          "key": "1-20/neriak-nektulos/necromancer/L13",
+          "name": "Lady Furess's Packages",
+          "min_level": 13,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "Report to Lady Furess U'Dedne at the House U'Dedne.",
+              "kind": "talk",
+              "npc": "Lady Furess U'Dedne",
+              "pos": {
+                "world": 0,
+                "x": 25103.69921875,
+                "z": 8765.900390625
+              }
+            },
+            {
+              "journal": "Speak to Waysender Ti`Thox for a teleport to Freeport. Purchase an antique bracelet, then report to Nalzik.",
+              "kind": "talk"
+            }
+          ],
+          "giver_npc": "Grand Defiler J'Narus",
+          "giver_pos": {
+            "world": 0,
+            "x": 24625.5,
+            "z": 8836.2001953125
+          }
+        },
+        {
+          "key": "1-20/neriak-nektulos/necromancer/L15",
+          "name": "The Lantern of Ages",
+          "min_level": 15,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "Report to Zelthil J'Narus.",
+              "kind": "talk",
+              "npc": "Zelthil J'Narus",
+              "pos": {
+                "world": 0,
+                "x": 25163.599609375,
+                "z": 8753.900390625
+              }
+            },
+            {
+              "journal": "Travel to Fort Seriak and speak to Quartermaster T'Nak about the artifact.",
+              "kind": "reach",
+              "npc": "Quartermaster T'Nak",
+              "pos": {
+                "world": 0,
+                "x": 21734.099609375,
+                "z": 8390.7998046875
+              }
+            },
+            {
+              "journal": "Speak to Quartermaster T'Nak when you have the 1000 tunar.",
+              "kind": "talk",
+              "npc": "Quartermaster T'Nak",
+              "pos": {
+                "world": 0,
+                "x": 21734.099609375,
+                "z": 8390.7998046875
+              }
+            },
+            {
+              "journal": "Find the courier along the River Saren near Collonridge. Deliver the artifact to Zelthil J'Narus.",
+              "kind": "reach",
+              "npc": "Zelthil J'Narus",
+              "pos": {
+                "world": 0,
+                "x": 25163.599609375,
+                "z": 8753.900390625
+              }
+            },
+            {
+              "journal": "Go to Collonridge Cemetery and Castle Felstar, slay the groundskeepers and retrieve the bones for Zelthil.",
+              "kind": "loot",
+              "npc": "Zelthil J'Narus",
+              "pos": {
+                "world": 0,
+                "x": 25163.599609375,
+                "z": 8753.900390625
+              }
+            },
+            {
+              "journal": "Return to Grand Defiler J'Narus.",
+              "kind": "give"
+            }
+          ],
+          "giver_npc": "Grand Defiler J'Narus",
+          "giver_pos": {
+            "world": 0,
+            "x": 24625.5,
+            "z": 8836.2001953125
+          }
+        }
+      ],
+      "race_name": "dark_elf",
+      "class_name": "necromancer"
+    },
+    "dark_elf/shadowknight": {
+      "race": 2,
+      "class": 3,
+      "quests": [
+        {
+          "key": "1-20/neriak-nektulos/shadowknight/L1",
+          "name": "The Bone Bracers",
+          "min_level": 1,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "You must purchase a Bone Bracers from Merchant Perex, then report to Zethril Do'Vexis.",
+              "kind": "talk",
+              "npc": "Zethril Do'Vexis",
+              "pos": {
+                "world": 0,
+                "x": 24664.80078125,
+                "z": 8838.5
+              }
+            },
+            {
+              "journal": "Go speak to Spiritmaster Irios.",
+              "kind": "talk",
+              "npc": "Spiritmaster Irios",
+              "pos": {
+                "world": 0,
+                "x": 24677.099609375,
+                "z": 8814.5
+              }
+            },
+            {
+              "journal": "Go speak to Coachman Lothi.",
+              "kind": "talk"
+            }
+          ],
+          "giver_npc": "Zethril Do'Vexis",
+          "giver_pos": {
+            "world": 0,
+            "x": 24664.80078125,
+            "z": 8838.5
+          }
+        },
+        {
+          "key": "1-20/neriak-nektulos/shadowknight/L3",
+          "name": "Proving Yourself",
+          "min_level": 3,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "Return two ruined snake scale to Sythonis U'Dedne.",
+              "kind": "give",
+              "npc": "Sythonis U'Dedne",
+              "pos": {
+                "world": 0,
+                "x": 24631.19921875,
+                "z": 8836.400390625
+              }
+            }
+          ],
+          "giver_npc": "Sythonis U'Dedne",
+          "giver_pos": {
+            "world": 0,
+            "x": 24631.19921875,
+            "z": 8836.400390625
+          }
+        },
+        {
+          "key": "1-20/neriak-nektulos/shadowknight/L4",
+          "name": "New Gear",
+          "min_level": 4,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "Buy an iron ore and a wooden shaft from Merchant Rokar. Hunt for 1 chipped raven beak. Return to Sythonis U'Dedne.",
+              "kind": "talk",
+              "npc": "Sythonis U'Dedne",
+              "pos": {
+                "world": 0,
+                "x": 24631.19921875,
+                "z": 8836.400390625
+              }
+            },
+            {
+              "journal": "Hunt for a torn fire bat wing found just North of Neriak, in the barren mountains. Return to Sythonis U'Dedne.",
+              "kind": "talk",
+              "npc": "Sythonis U'Dedne",
+              "pos": {
+                "world": 0,
+                "x": 24631.19921875,
+                "z": 8836.400390625
+              }
+            }
+          ],
+          "giver_npc": "Sythonis U'Dedne",
+          "giver_pos": {
+            "world": 0,
+            "x": 24631.19921875,
+            "z": 8836.400390625
+          }
+        },
+        {
+          "key": "1-20/neriak-nektulos/shadowknight/L7",
+          "name": "Frog Legs for Grobb",
+          "min_level": 7,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "Speak to Waysender Ti`Thox just south of Blind Fish Tavern to travel to Grobb, seek out Chef Blignart.",
+              "kind": "talk",
+              "npc": "Chef Blignart",
+              "pos": {
+                "world": 0,
+                "x": 25300.30078125,
+                "z": 31564.19921875
+              }
+            },
+            {
+              "journal": "Hunt crabs near Grobb and retrieve two crab legs for Chef Blignart.",
+              "kind": "talk",
+              "npc": "Chef Blignart",
+              "pos": {
+                "world": 0,
+                "x": 25300.30078125,
+                "z": 31564.19921875
+              }
+            },
+            {
+              "journal": "Ask Waysender Zapgit to send yoo back to Neriak.",
+              "kind": "talk",
+              "npc": "Zethril Do'Vexis",
+              "pos": {
+                "world": 0,
+                "x": 24664.80078125,
+                "z": 8838.5
+              }
+            }
+          ],
+          "giver_npc": "Zethril Do'Vexis",
+          "giver_pos": {
+            "world": 0,
+            "x": 24664.80078125,
+            "z": 8838.5
+          }
+        },
+        {
+          "key": "1-20/neriak-nektulos/shadowknight/L10",
+          "name": "Jarek's Creation",
+          "min_level": 10,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "Travel to the red hut on the River Saren west of Neriak and speak to Jarek N`Toxis.",
+              "kind": "reach",
+              "npc": "Jarek N`Toxis",
+              "pos": {
+                "world": 0,
+                "x": 24162.30078125,
+                "z": 9576.7998046875
+              }
+            }
+          ],
+          "giver_npc": "Zethril Do'Vexis",
+          "giver_pos": {
+            "world": 0,
+            "x": 24664.80078125,
+            "z": 8838.5
+          }
+        },
+        {
+          "key": "1-20/neriak-nektulos/shadowknight/L13",
+          "name": "Lady Furess's Packages",
+          "min_level": 13,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "Report to Lady Furess U'Dedne at the House U'Dedne.",
+              "kind": "talk",
+              "npc": "Lady Furess U'Dedne",
+              "pos": {
+                "world": 0,
+                "x": 25103.69921875,
+                "z": 8765.900390625
+              }
+            },
+            {
+              "journal": "Speak to Waysender Ti`Thox for a teleport to Freeport. Purchase an antique bracelet, then report to Nalzik.",
+              "kind": "talk",
+              "npc": "Nalzik P'Thek",
+              "pos": {
+                "world": 0,
+                "x": 25461.80078125,
+                "z": 15700.099609375
+              }
+            },
+            {
+              "journal": "Speak to Waysender Abodai to return to Neriak.",
+              "kind": "talk",
+              "npc": "Lady Furess U'Dedne",
+              "pos": {
+                "world": 0,
+                "x": 25103.69921875,
+                "z": 8765.900390625
+              }
+            },
+            {
+              "journal": "Go to Dragoon V`Ghen, stationed at the tower north of Neriak. Ask him for his brother's whereabouts.",
+              "kind": "reach",
+              "npc": "Dragoon V`Ghen",
+              "pos": {
+                "world": 0,
+                "x": 25236.400390625,
+                "z": 8464.099609375
+              }
+            },
+            {
+              "journal": "Wait in the red hut near Dragoon V'Ghen's tower. Retrieve Lady U'Dedne's special package from Velraen and return it to her.",
+              "kind": "talk",
+              "npc": "Lady Furess U'Dedne",
+              "pos": {
+                "world": 0,
+                "x": 25103.69921875,
+                "z": 8765.900390625
+              }
+            },
+            {
+              "journal": "Go to Waysender Ti`Thox, obtain travel to Freeport and report to Nalzik.",
+              "kind": "reach",
+              "npc": "Nalzik P'Thek",
+              "pos": {
+                "world": 0,
+                "x": 25461.80078125,
+                "z": 15700.099609375
+              }
+            },
+            {
+              "journal": "Speak to Waysender Abodai to return back to Lady U'Dedne.",
+              "kind": "talk",
+              "npc": "Lady Furess U'Dedne",
+              "pos": {
+                "world": 0,
+                "x": 25103.69921875,
+                "z": 8765.900390625
+              }
+            },
+            {
+              "journal": "Report to Seloxia V'Thoth.",
+              "kind": "talk",
+              "npc": "Seloxia V'Thoth",
+              "pos": {
+                "world": 0,
+                "x": 24668.400390625,
+                "z": 8829.7998046875
+              }
+            }
+          ],
+          "giver_npc": "Seloxia V'Thoth",
+          "giver_pos": {
+            "world": 0,
+            "x": 24668.400390625,
+            "z": 8829.7998046875
+          }
+        },
+        {
+          "key": "1-20/neriak-nektulos/shadowknight/L15",
+          "name": "The Lantern of Ages",
+          "min_level": 15,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "Report to Zelthil J'Narus in the House J`Narus.",
+              "kind": "talk",
+              "npc": "Zelthil J'Narus",
+              "pos": {
+                "world": 0,
+                "x": 25163.599609375,
+                "z": 8753.900390625
+              }
+            },
+            {
+              "journal": "Purchase the Lantern of Ages from Merchant Gilgash in Freeport and return to Zelthil J\"Narus.",
+              "kind": "talk",
+              "npc": "Zelthil J'Narus",
+              "pos": {
+                "world": 0,
+                "x": 25163.599609375,
+                "z": 8753.900390625
+              }
+            },
+            {
+              "journal": "Slay lost thoughts on the Crest of the Duelists and retrieve a gem of deception and return it to Zelthil J'Narus.",
+              "kind": "kill",
+              "npc": "Zelthil J'Narus",
+              "pos": {
+                "world": 0,
+                "x": 25163.599609375,
+                "z": 8753.900390625
+              }
+            },
+            {
+              "journal": "Head to the standing stones south of Neriak. Retrieve an eye of an oriote raven and return it to Zelthil J`Narus.",
+              "kind": "talk",
+              "npc": "Zelthil J'Narus",
+              "pos": {
+                "world": 0,
+                "x": 25163.599609375,
+                "z": 8753.900390625
+              }
+            },
+            {
+              "journal": "Deliver the Enchanted Lantern of Ages to Lady Furess U'Dedne.",
+              "kind": "give",
+              "npc": "Lady Furess U'Dedne",
+              "pos": {
+                "world": 0,
+                "x": 25103.69921875,
+                "z": 8765.900390625
+              }
+            },
+            {
+              "journal": "Return to Zelthil J'Narus.",
+              "kind": "give",
+              "npc": "Zelthil J'Narus",
+              "pos": {
+                "world": 0,
+                "x": 25163.599609375,
+                "z": 8753.900390625
+              }
+            },
+            {
+              "journal": "Report to Seloxia V'Thoth.",
+              "kind": "talk"
+            }
+          ],
+          "giver_npc": "Seloxia V'Thoth",
+          "giver_pos": {
+            "world": 0,
+            "x": 24668.400390625,
+            "z": 8829.7998046875
+          }
+        },
+        {
+          "key": "1-20/neriak-nektulos/shadowknight/L20",
+          "name": "Zelthil's Errand",
+          "min_level": 20,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "Report to Zelthil J'Narus.",
+              "kind": "talk",
+              "npc": "Zelthil J'Narus",
+              "pos": {
+                "world": 0,
+                "x": 25163.599609375,
+                "z": 8753.900390625
+              }
+            },
+            {
+              "journal": "Travel to Fort Seriak and speak to Quartermaster T'Nak about the artifact.",
+              "kind": "reach",
+              "npc": "Quartermaster T'Nak",
+              "pos": {
+                "world": 0,
+                "x": 21734.099609375,
+                "z": 8390.7998046875
+              }
+            },
+            {
+              "journal": "Speak to Quartermaster T'Nak when you have the 1000 tunar.",
+              "kind": "talk",
+              "npc": "Quartermaster T'Nak",
+              "pos": {
+                "world": 0,
+                "x": 21734.099609375,
+                "z": 8390.7998046875
+              }
+            },
+            {
+              "journal": "Find the courier along the River Saren near Collonridge. Deliver the artifact to Zelthil J'Narus.",
+              "kind": "reach",
+              "npc": "Zelthil J'Narus",
+              "pos": {
+                "world": 0,
+                "x": 25163.599609375,
+                "z": 8753.900390625
+              }
+            },
+            {
+              "journal": "Go to Collonridge Cemetery and Castle Felstar, slay the groundskeepers and retrieve the bones for Zelthil.",
+              "kind": "loot",
+              "npc": "Zelthil J'Narus",
+              "pos": {
+                "world": 0,
+                "x": 25163.599609375,
+                "z": 8753.900390625
+              }
+            },
+            {
+              "journal": "Return to Seloxia V'Thoth.",
+              "kind": "give",
+              "npc": "Seloxia V'Thoth",
+              "pos": {
+                "world": 0,
+                "x": 24668.400390625,
+                "z": 8829.7998046875
+              }
+            }
+          ],
+          "giver_npc": "Seloxia V'Thoth",
+          "giver_pos": {
+            "world": 0,
+            "x": 24668.400390625,
+            "z": 8829.7998046875
+          }
+        }
+      ],
+      "race_name": "dark_elf",
+      "class_name": "shadowknight"
     }
   }
 }
