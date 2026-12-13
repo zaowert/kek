@@ -5707,11 +5707,21 @@
             {
               "journal": "Ask Waysender Zapgit to send yoo back to Neriak.",
               "kind": "talk",
-              "npc": "Waysender Zapgit",
+              "npc": "Grand Defiler J'Narus",
               "pos": {
                 "world": 0,
-                "x": 25436.30078125,
-                "z": 31347.30078125
+                "x": 24625.5,
+                "z": 8836.2001953125
+              }
+            },
+            {
+              "journal": "Travel to the red hut on the River Saren west of Neriak and speak to Jarek N`Toxis.",
+              "kind": "reach",
+              "npc": "Jarek N`Toxis",
+              "pos": {
+                "world": 0,
+                "x": 24162.30078125,
+                "z": 9576.7998046875
               }
             }
           ],
@@ -6467,11 +6477,11 @@
             {
               "journal": "Kill lizardman outcast, return scale",
               "kind": "kill",
-              "npc": "lizardman outcast",
+              "npc": "Lizardman Outcast",
               "pos": {
                 "world": 1,
-                "x": 8314.7998046875,
-                "z": 7627.10009765625
+                "x": 8420.5,
+                "z": 7722.7001953125
               }
             }
           ],
