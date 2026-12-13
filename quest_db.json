@@ -6224,6 +6224,24 @@
             "x": 24668.400390625,
             "z": 8829.7998046875
           }
+        },
+        {
+          "key": "live:purchase-three-vials-of-gypsy-blood-from-quatzi",
+          "name": "Purchase three vials of gypsy blood from Quat...",
+          "min_level": 30,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "Purchase three vials of gypsy blood from Quatzi in Oasis.",
+              "kind": "talk"
+            }
+          ],
+          "giver_npc": "Count Luvincius",
+          "giver_pos": {
+            "world": 0,
+            "x": 20997.19921875,
+            "z": 25467.900390625
+          }
         }
       ],
       "race_name": "dark_elf",
