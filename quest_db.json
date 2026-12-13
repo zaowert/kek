@@ -2223,8 +2223,8 @@
     },
     "Starcrab": {
       "world": 0,
-      "x": 25642.099609375,
-      "z": 30071.80078125
+      "x": 25633.400390625,
+      "z": 30072.30078125
     },
     "Sythonis U'Dedne": {
       "world": 0,
@@ -2363,8 +2363,8 @@
     },
     "decaying zombie": {
       "world": 0,
-      "x": 24618.099609375,
-      "z": 8820
+      "x": 24619.099609375,
+      "z": 8822.2001953125
     },
     "emberflies": {
       "world": 0,
@@ -2394,7 +2394,7 @@
     "ghoul servant": {
       "world": 0,
       "x": 24633.400390625,
-      "z": 8825.5
+      "z": 8843.2001953125
     },
     "giant beetle": {
       "world": 0,
@@ -2823,8 +2823,8 @@
     },
     "lizardman outcast": {
       "world": 1,
-      "x": 8325.2001953125,
-      "z": 7625.2998046875
+      "x": 8314.7998046875,
+      "z": 7627.10009765625
     },
     "Gungar Guglar": {
       "world": 0,
@@ -5722,11 +5722,11 @@
             {
               "journal": "Ask Waysender Zapgit to send yoo back to Neriak.",
               "kind": "talk",
-              "npc": "Waysender Zapgit",
+              "npc": "Grand Defiler J'Narus",
               "pos": {
                 "world": 0,
-                "x": 25436.30078125,
-                "z": 31347.30078125
+                "x": 24625.5,
+                "z": 8836.2001953125
               }
             },
             {
@@ -6647,12 +6647,12 @@
             },
             {
               "journal": "Hunt for a torn fire bat wing found just North of Neriak, in the barren mountains. Return to Sorceress X'Lottl.",
-              "kind": "kill",
-              "npc": "fire bat",
+              "kind": "talk",
+              "npc": "Sorceress X'Lottl",
               "pos": {
                 "world": 0,
-                "x": 25070.69921875,
-                "z": 8979.5
+                "x": 24968.19921875,
+                "z": 8747.099609375
               }
             }
           ],
@@ -6692,11 +6692,11 @@
             {
               "journal": "Ask Waysender Zapgit to send yoo back to Neriak.",
               "kind": "talk",
-              "npc": "Sorceress X'Lottl",
+              "npc": "Waysender Zapgit",
               "pos": {
                 "world": 0,
-                "x": 24968.19921875,
-                "z": 8747.099609375
+                "x": 25436.30078125,
+                "z": 31347.30078125
               }
             }
           ],
