@@ -1988,6 +1988,16 @@
                 "x": 19352.80078125,
                 "z": 7745.2998046875
               }
+            },
+            {
+              "journal": "Return to the area where you found the blue-ribboned snake and slay a brown recluse. Dolby needs recluse spider silk.",
+              "kind": "kill",
+              "npc": "brown recluse",
+              "pos": {
+                "world": 0,
+                "x": 19472.5,
+                "z": 5264
+              }
             }
           ],
           "giver_npc": "Dolby",
