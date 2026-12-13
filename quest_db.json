@@ -5820,7 +5820,13 @@
           "steps": [
             {
               "journal": "Purchase three vials of gypsy blood from Quatzi in Oasis.",
-              "kind": "talk"
+              "kind": "talk",
+              "npc": "Quatzi",
+              "pos": {
+                "world": 0,
+                "x": 20953.599609375,
+                "z": 25419.5
+              }
             }
           ],
           "giver_npc": "Count Luvincius",
