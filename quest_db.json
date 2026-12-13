@@ -2823,13 +2823,18 @@
     },
     "lizardman outcast": {
       "world": 1,
-      "x": 8325.2001953125,
-      "z": 7625.2998046875
+      "x": 8314.7998046875,
+      "z": 7627.10009765625
     },
     "Gungar Guglar": {
       "world": 0,
       "x": 24931.80078125,
       "z": 31052.30078125
+    },
+    "Tracker Jugl": {
+      "world": 0,
+      "x": 24979.19921875,
+      "z": 31082.900390625
     }
   },
   "classes": {
@@ -6394,6 +6399,20 @@
                 "x": 24931.80078125,
                 "z": 31052.30078125
               }
+            },
+            {
+              "journal": "Find Tracker Jugl in the basher camp.",
+              "kind": "talk",
+              "npc": "Tracker Jugl",
+              "pos": {
+                "world": 0,
+                "x": 24979.19921875,
+                "z": 31082.900390625
+              }
+            },
+            {
+              "journal": "Find Ambassadors near the Guk Entrance.",
+              "kind": "talk"
             }
           ],
           "giver_npc": "Count Luvincius",
