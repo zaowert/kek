@@ -2190,6 +2190,26 @@
                 "x": 19352.80078125,
                 "z": 7745.2998046875
               }
+            },
+            {
+              "journal": "Follow the river south from Dolby. Slay a zapper bug and return to Dolby with it's zapper stinger.",
+              "kind": "kill",
+              "npc": "Dolby",
+              "pos": {
+                "world": 0,
+                "x": 19352.80078125,
+                "z": 7745.2998046875
+              }
+            },
+            {
+              "journal": "Go to Grocer Peltham in Tethelin and purchase a clay mixing vial. Return to Dolby.",
+              "kind": "reach",
+              "npc": "Dolby",
+              "pos": {
+                "world": 0,
+                "x": 19352.80078125,
+                "z": 7745.2998046875
+              }
             }
           ],
           "giver_npc": "Dolby",
