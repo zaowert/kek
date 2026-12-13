@@ -2755,6 +2755,11 @@
       "world": 0,
       "x": 12521.900390625,
       "z": 21076
+    },
+    "Muniel": {
+      "world": 0,
+      "x": 23430.900390625,
+      "z": 19607.19921875
     }
   },
   "classes": {
@@ -5398,6 +5403,30 @@
             "world": 0,
             "x": 24770.19921875,
             "z": 8814.7998046875
+          }
+        },
+        {
+          "key": "live:kill-jolin-tofeph-at-the-top-of-the-tower-near-t",
+          "name": "Kill Jolin Tofeph at the top of the tower nea...",
+          "min_level": 30,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "Kill Jolin Tofeph at the top of the tower near the coachman in Muniel's Tea Garden.",
+              "kind": "kill",
+              "npc": "Muniel",
+              "pos": {
+                "world": 0,
+                "x": 23430.900390625,
+                "z": 19607.19921875
+              }
+            }
+          ],
+          "giver_npc": "Belran Nightrift",
+          "giver_pos": {
+            "world": 0,
+            "x": 12521.900390625,
+            "z": 21076
           }
         }
       ],
