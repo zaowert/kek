@@ -2823,8 +2823,8 @@
     },
     "lizardman outcast": {
       "world": 1,
-      "x": 8314.7998046875,
-      "z": 7627.10009765625
+      "x": 8325.2001953125,
+      "z": 7625.2998046875
     },
     "Gungar Guglar": {
       "world": 0,
@@ -5965,7 +5965,17 @@
             },
             {
               "journal": "Return to The Count in the Tower of Oasis.",
-              "kind": "give"
+              "kind": "give",
+              "npc": "Count Luvincius",
+              "pos": {
+                "world": 0,
+                "x": 20997.19921875,
+                "z": 25467.900390625
+              }
+            },
+            {
+              "journal": "Kill Gut Ripper in Alseop's Wall and bring proof to The Count.",
+              "kind": "kill"
             }
           ],
           "giver_npc": "Count Luvincius",
