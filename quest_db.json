@@ -5985,7 +5985,13 @@
             },
             {
               "journal": "Kill Gut Ripper in Alseop's Wall and bring proof to The Count.",
-              "kind": "kill"
+              "kind": "kill",
+              "npc": "Gut Ripper",
+              "pos": {
+                "world": 0,
+                "x": 12941.099609375,
+                "z": 16474.900390625
+              }
             }
           ],
           "giver_npc": "Count Luvincius",
