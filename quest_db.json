@@ -2845,6 +2845,16 @@
       "world": 0,
       "x": 25097,
       "z": 27165.5
+    },
+    "Armorer Kelmer": {
+      "world": 0,
+      "x": 25097.30078125,
+      "z": 27189.30078125
+    },
+    "Armorer Swiler": {
+      "world": 0,
+      "x": 25097.30078125,
+      "z": 27186.19921875
     }
   },
   "classes": {
@@ -6436,7 +6446,17 @@
             },
             {
               "journal": "Find Ambassadors near the Guk Entrance.",
-              "kind": "talk"
+              "kind": "talk",
+              "npc": "Gungar Guglar",
+              "pos": {
+                "world": 0,
+                "x": 24931.80078125,
+                "z": 31052.30078125
+              }
+            },
+            {
+              "journal": "Return to The Count in the Tower of Oasis.",
+              "kind": "give"
             }
           ],
           "giver_npc": "Count Luvincius",
