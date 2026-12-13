@@ -6626,6 +6626,40 @@
             {
               "journal": "Search for the Stone to the North and West.",
               "kind": "talk"
+            },
+            {
+              "journal": "Vision complete, return to Gunthak",
+              "kind": "talk",
+              "npc": "Gunthak",
+              "pos": {
+                "world": 1,
+                "x": 8735.5,
+                "z": 7345.10009765625
+              }
+            }
+          ],
+          "giver_npc": "Gunthak",
+          "giver_pos": {
+            "world": 1,
+            "x": 8735.5,
+            "z": 7345.10009765625
+          }
+        },
+        {
+          "key": "1-20/oggok/shaman/L10",
+          "name": "Nothard's Message",
+          "min_level": 10,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "Kill hobgoblin skulk, return scarf",
+              "kind": "kill",
+              "npc": "hobgoblin skulk",
+              "pos": {
+                "world": 1,
+                "x": 8274.599609375,
+                "z": 7595.89990234375
+              }
             }
           ],
           "giver_npc": "Gunthak",
