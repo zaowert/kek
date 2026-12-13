@@ -2775,6 +2775,11 @@
       "world": 0,
       "x": 25188.599609375,
       "z": 27224.69921875
+    },
+    "Dragoon X`Talin": {
+      "world": 0,
+      "x": 23002.5,
+      "z": 8457.2998046875
     }
   },
   "classes": {
@@ -6562,6 +6567,30 @@
                 "world": 0,
                 "x": 25004.5,
                 "z": 8754.099609375
+              }
+            }
+          ],
+          "giver_npc": "Dominary K'Jartan",
+          "giver_pos": {
+            "world": 0,
+            "x": 25004.5,
+            "z": 8754.099609375
+          }
+        },
+        {
+          "key": "1-20/neriak-nektulos/enchanter/L10",
+          "name": "The Burnished Staff",
+          "min_level": 10,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "Head north along the river Saren. Find the manned watchtower on the river's north side. Speak to Dragoon X`Talin.",
+              "kind": "talk",
+              "npc": "Dragoon X`Talin",
+              "pos": {
+                "world": 0,
+                "x": 23002.5,
+                "z": 8457.2998046875
               }
             }
           ],
