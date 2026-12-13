@@ -1,0 +1,3771 @@
+{
+  "version": 1,
+  "npcs": {
+    "Aalean Marcum": {
+      "world": 0,
+      "x": 18878.099609375,
+      "z": 6586.2998046875
+    },
+    "Acolyte Kistlael": {
+      "world": 0,
+      "x": 19148.19921875,
+      "z": 6278.89990234375
+    },
+    "Acolyte Lalial": {
+      "world": 0,
+      "x": 19146,
+      "z": 6299.10009765625
+    },
+    "Acolyte of Bristlebane": {
+      "world": 0,
+      "x": 24674.099609375,
+      "z": 11795.400390625
+    },
+    "Adrwyiel Niteshyre": {
+      "world": 0,
+      "x": 19183.400390625,
+      "z": 6329.7998046875
+    },
+    "Agent Cythani": {
+      "world": 0,
+      "x": 25300,
+      "z": 8900.400390625
+    },
+    "Agent Verithax": {
+      "world": 0,
+      "x": 25296.80078125,
+      "z": 8897.2001953125
+    },
+    "Ammathor Lithkin": {
+      "world": 0,
+      "x": 4213.60009765625,
+      "z": 17080.099609375
+    },
+    "Arch Bishop Erah": {
+      "world": 0,
+      "x": 4730.7998046875,
+      "z": 21600.80078125
+    },
+    "Arion Redmoon": {
+      "world": 0,
+      "x": 19489.19921875,
+      "z": 7032.10009765625
+    },
+    "Armorer Juss": {
+      "world": 0,
+      "x": 16979.80078125,
+      "z": 15250
+    },
+    "Ayerin Lifespring": {
+      "world": 0,
+      "x": 18347.19921875,
+      "z": 7323.60009765625
+    },
+    "Banker Cordin": {
+      "world": 0,
+      "x": 25348,
+      "z": 15473.900390625
+    },
+    "Banker Finerius": {
+      "world": 0,
+      "x": 18283.900390625,
+      "z": 7394.10009765625
+    },
+    "Banker Gladewalker": {
+      "world": 0,
+      "x": 18283.400390625,
+      "z": 7397.7998046875
+    },
+    "Banker Golder": {
+      "world": 0,
+      "x": 16861,
+      "z": 15301.900390625
+    },
+    "Banker Snivel": {
+      "world": 0,
+      "x": 4458.7998046875,
+      "z": 17164.099609375
+    },
+    "Bellia Silkspinner": {
+      "world": 0,
+      "x": 19186.400390625,
+      "z": 6326.5
+    },
+    "Bishop Felkahn": {
+      "world": 0,
+      "x": 4755.2998046875,
+      "z": 21535.400390625
+    },
+    "Blacksmith Algesh": {
+      "world": 0,
+      "x": 4639.89990234375,
+      "z": 21546.900390625
+    },
+    "Blacksmith Khord": {
+      "world": 0,
+      "x": 16862.5,
+      "z": 15325
+    },
+    "Bowyer Koll": {
+      "world": 0,
+      "x": 25334,
+      "z": 15738.900390625
+    },
+    "Bowyer Lylora": {
+      "world": 0,
+      "x": 19290,
+      "z": 6607.2998046875
+    },
+    "Bowyer Oakbranch": {
+      "world": 0,
+      "x": 16794.400390625,
+      "z": 15297.7001953125
+    },
+    "Bowyer Oaktale": {
+      "world": 0,
+      "x": 19153.400390625,
+      "z": 6656.7998046875
+    },
+    "Brother Pendle": {
+      "world": 0,
+      "x": 6344,
+      "z": 16440.599609375
+    },
+    "Brother Zigbar": {
+      "world": 0,
+      "x": 20947.5,
+      "z": 6732.89990234375
+    },
+    "Captain Maehler": {
+      "world": 0,
+      "x": 16989.599609375,
+      "z": 15193.2001953125
+    },
+    "Cartographer Leianya": {
+      "world": 0,
+      "x": 4500.60009765625,
+      "z": 21554.80078125
+    },
+    "Casalandria Lyssia": {
+      "world": 0,
+      "x": 18888.599609375,
+      "z": 6541.5
+    },
+    "Celedonicus": {
+      "world": 0,
+      "x": 4547.10009765625,
+      "z": 17098.80078125
+    },
+    "Chemist Kalden": {
+      "world": 0,
+      "x": 18902,
+      "z": 6548.7998046875
+    },
+    "Coachman Billfer": {
+      "world": 0,
+      "x": 4813.39990234375,
+      "z": 17143.5
+    },
+    "Coachman Boblon": {
+      "world": 0,
+      "x": 24640.80078125,
+      "z": 11864.5
+    },
+    "Coachman Darva": {
+      "world": 0,
+      "x": 13603.2001953125,
+      "z": 14762.7001953125
+    },
+    "Coachman Galdah": {
+      "world": 0,
+      "x": 4858.60009765625,
+      "z": 21458.69921875
+    },
+    "Coachman Lothi": {
+      "world": 0,
+      "x": 24925.400390625,
+      "z": 9429.400390625
+    },
+    "Coachman Quicksteed": {
+      "world": 0,
+      "x": 16780.80078125,
+      "z": 15356.2001953125
+    },
+    "Coachman Rizkar": {
+      "world": 0,
+      "x": 23463.599609375,
+      "z": 6489.39990234375
+    },
+    "Coachman Ronks": {
+      "world": 0,
+      "x": 25273.69921875,
+      "z": 15719.099609375
+    },
+    "Coachman Thirtreel": {
+      "world": 0,
+      "x": 19482.30078125,
+      "z": 7043.7998046875
+    },
+    "Coachman Zaris": {
+      "world": 0,
+      "x": 18425.69921875,
+      "z": 7494.7001953125
+    },
+    "Coachwoman Holly": {
+      "world": 0,
+      "x": 12527.7998046875,
+      "z": 18760.69921875
+    },
+    "Craigwold": {
+      "world": 0,
+      "x": 25240.30078125,
+      "z": 15738.099609375
+    },
+    "Crusader Crylesti": {
+      "world": 0,
+      "x": 18961.19921875,
+      "z": 6375.39990234375
+    },
+    "Crusader Kalinon": {
+      "world": 0,
+      "x": 18982,
+      "z": 6396.7001953125
+    },
+    "Crusader Nelinal": {
+      "world": 0,
+      "x": 19025.599609375,
+      "z": 6353.2001953125
+    },
+    "Cryptic Stranger": {
+      "world": 0,
+      "x": 13589.099609375,
+      "z": 14721.7998046875
+    },
+    "Dawnseer Mistwelder": {
+      "world": 0,
+      "x": 18342.30078125,
+      "z": 7318.2001953125
+    },
+    "Dazarin U'Enzil": {
+      "world": 0,
+      "x": 25306.599609375,
+      "z": 8886.7001953125
+    },
+    "Deathfist pawn": {
+      "world": 0,
+      "x": 24371.400390625,
+      "z": 15813
+    },
+    "Desh the Harvester": {
+      "world": 0,
+      "x": 4684.5,
+      "z": 21729.599609375
+    },
+    "Diviner Yamballi": {
+      "world": 0,
+      "x": 4828.2998046875,
+      "z": 21440.599609375
+    },
+    "Dockmaster Endol": {
+      "world": 0,
+      "x": 25402.900390625,
+      "z": 15816.099609375
+    },
+    "Dockmaster Killeron": {
+      "world": 2,
+      "x": 9079.7998046875,
+      "z": 4307
+    },
+    "Dockmaster Thinda": {
+      "world": 0,
+      "x": 4449.10009765625,
+      "z": 21527.400390625
+    },
+    "Dockmaster Yarnning": {
+      "world": 0,
+      "x": 25395.69921875,
+      "z": 15762.099609375
+    },
+    "Dolby": {
+      "world": 0,
+      "x": 19352.80078125,
+      "z": 7745.2998046875
+    },
+    "Dteven Savis": {
+      "world": 0,
+      "x": 25226.099609375,
+      "z": 15720.7001953125
+    },
+    "Duchess Olinda Melnorn": {
+      "world": 0,
+      "x": 7093,
+      "z": 17020.400390625
+    },
+    "Duke Geoff Melnorn": {
+      "world": 0,
+      "x": 7097,
+      "z": 17020.400390625
+    },
+    "Duke Morthalis": {
+      "world": 0,
+      "x": 4691.2998046875,
+      "z": 21710.099609375
+    },
+    "Dunn McCabe": {
+      "world": 0,
+      "x": 16757.30078125,
+      "z": 15329.900390625
+    },
+    "Dushaun Anju": {
+      "world": 0,
+      "x": 4718.7001953125,
+      "z": 21289.19921875
+    },
+    "Dusty Shoeman": {
+      "world": 0,
+      "x": 16788.900390625,
+      "z": 15380.400390625
+    },
+    "Elina's Note": {
+      "world": 0,
+      "x": 7095.2998046875,
+      "z": 17033.5
+    },
+    "Engineer Bauddley": {
+      "world": 0,
+      "x": 4487.60009765625,
+      "z": 21447.099609375
+    },
+    "Engineer Kleetle": {
+      "world": 0,
+      "x": 4517.2001953125,
+      "z": 21434.19921875
+    },
+    "Enraged Earth": {
+      "world": 0,
+      "x": 5835,
+      "z": 21367.30078125
+    },
+    "Fayspires Announcements": {
+      "world": 0,
+      "x": 19314.30078125,
+      "z": 6727.2998046875
+    },
+    "Felath K'Dorr": {
+      "world": 0,
+      "x": 25303.30078125,
+      "z": 8877
+    },
+    "Felthion Lightleaf": {
+      "world": 0,
+      "x": 18130.69921875,
+      "z": 7240.5
+    },
+    "Feral Spirit": {
+      "world": 0,
+      "x": 25013.5,
+      "z": 12376.599609375
+    },
+    "Fethinar Silspin": {
+      "world": 0,
+      "x": 18892.80078125,
+      "z": 6572.10009765625
+    },
+    "Fibble Gearcharmer": {
+      "world": 0,
+      "x": 20938.80078125,
+      "z": 6792.7001953125
+    },
+    "Fire Elementaling": {
+      "world": 0,
+      "x": 24372.30078125,
+      "z": 16233
+    },
+    "Freeport Announcements": {
+      "world": 0,
+      "x": 25305.599609375,
+      "z": 15748.400390625
+    },
+    "Frostfell Stocking": {
+      "world": 0,
+      "x": 4792.7001953125,
+      "z": 17092
+    },
+    "Ganron Blackart": {
+      "world": 0,
+      "x": 7017.5,
+      "z": 21125.099609375
+    },
+    "Ghelwin Lightweaver": {
+      "world": 0,
+      "x": 18910.5,
+      "z": 6544.39990234375
+    },
+    "Gligbin Gearcharmer": {
+      "world": 0,
+      "x": 23659.30078125,
+      "z": 6306.2001953125
+    },
+    "Greyson": {
+      "world": 0,
+      "x": 4781.2001953125,
+      "z": 17106.69921875
+    },
+    "Grocer Peltham": {
+      "world": 0,
+      "x": 18383.599609375,
+      "z": 7466.89990234375
+    },
+    "Guard Swiftbranch": {
+      "world": 0,
+      "x": 18129.69921875,
+      "z": 7198.2001953125
+    },
+    "Guard Windrider": {
+      "world": 0,
+      "x": 18147.599609375,
+      "z": 7204.10009765625
+    },
+    "Guardian Moongazer": {
+      "world": 0,
+      "x": 18980.80078125,
+      "z": 6370.2998046875
+    },
+    "Guardian Springcaller": {
+      "world": 0,
+      "x": 18999.400390625,
+      "z": 6351.60009765625
+    },
+    "Guildmaster Kriyn": {
+      "world": 0,
+      "x": 25287,
+      "z": 8873.7998046875
+    },
+    "Gullio Porter": {
+      "world": 0,
+      "x": 4463.2998046875,
+      "z": 21564.900390625
+    },
+    "Haltak V'Ghen": {
+      "world": 0,
+      "x": 25303,
+      "z": 8889.2001953125
+    },
+    "Harbormaster Jerah": {
+      "world": 2,
+      "x": 9115.5,
+      "z": 4347.2001953125
+    },
+    "Helisia Thorncarver": {
+      "world": 0,
+      "x": 18131.19921875,
+      "z": 7239.5
+    },
+    "Holana Golwave": {
+      "world": 0,
+      "x": 4550.2001953125,
+      "z": 17092.599609375
+    },
+    "Hurtems": {
+      "world": 0,
+      "x": 25314.69921875,
+      "z": 15753
+    },
+    "Indoran Veshiue": {
+      "world": 0,
+      "x": 4721.2998046875,
+      "z": 21663.80078125
+    },
+    "Initiate Firebringer": {
+      "world": 0,
+      "x": 18878.80078125,
+      "z": 6530.89990234375
+    },
+    "Investigator Ishal": {
+      "world": 0,
+      "x": 16948.19921875,
+      "z": 15252.400390625
+    },
+    "Itheria Silverwind": {
+      "world": 0,
+      "x": 18969.900390625,
+      "z": 6387.60009765625
+    },
+    "Jackson Little": {
+      "world": 0,
+      "x": 16935.5,
+      "z": 15248
+    },
+    "Jenny Sweethy": {
+      "world": 0,
+      "x": 4557.39990234375,
+      "z": 17092.80078125
+    },
+    "Johandar Elthiron": {
+      "world": 0,
+      "x": 19024.80078125,
+      "z": 6377.2001953125
+    },
+    "Jojo Maclickin": {
+      "world": 0,
+      "x": 4302.60009765625,
+      "z": 17099.599609375
+    },
+    "Keeper Asimoz": {
+      "world": 0,
+      "x": 4482.7001953125,
+      "z": 21702
+    },
+    "Keeper Etherson": {
+      "world": 0,
+      "x": 19160.400390625,
+      "z": 6306.89990234375
+    },
+    "Keeper Ilishan": {
+      "world": 0,
+      "x": 4506.89990234375,
+      "z": 21707.30078125
+    },
+    "Keeper Tyreal": {
+      "world": 0,
+      "x": 19189,
+      "z": 6313.89990234375
+    },
+    "Klyin Pinebramble": {
+      "world": 0,
+      "x": 18298.400390625,
+      "z": 7316.39990234375
+    },
+    "Lirinia Starfire": {
+      "world": 0,
+      "x": 18346.30078125,
+      "z": 7324
+    },
+    "Lora Greyson": {
+      "world": 0,
+      "x": 4790.7998046875,
+      "z": 17100.900390625
+    },
+    "Lord Yardley": {
+      "world": 0,
+      "x": 10851.900390625,
+      "z": 16854.19921875
+    },
+    "Lutherian Dawnsinger": {
+      "world": 0,
+      "x": 19162.5,
+      "z": 6326.60009765625
+    },
+    "Lyriam Kaelean": {
+      "world": 0,
+      "x": 18896.099609375,
+      "z": 6557.7001953125
+    },
+    "Malan V'Ghern": {
+      "world": 0,
+      "x": 25293.19921875,
+      "z": 8877.900390625
+    },
+    "Master Delar": {
+      "world": 0,
+      "x": 4565,
+      "z": 21707.30078125
+    },
+    "Master Micha": {
+      "world": 0,
+      "x": 23616.80078125,
+      "z": 6123.89990234375
+    },
+    "Master Rayne": {
+      "world": 0,
+      "x": 4191.7998046875,
+      "z": 21513.69921875
+    },
+    "Master T`an Chen": {
+      "world": 0,
+      "x": 5588.7001953125,
+      "z": 17623.5
+    },
+    "Mazanda P'Fhel": {
+      "world": 0,
+      "x": 25293.900390625,
+      "z": 8880.7998046875
+    },
+    "Mephiloth G'Norr": {
+      "world": 0,
+      "x": 25287,
+      "z": 8880.2998046875
+    },
+    "Merchant Brezzler": {
+      "world": 0,
+      "x": 23616.599609375,
+      "z": 6172.60009765625
+    },
+    "Merchant Charlie": {
+      "world": 0,
+      "x": 16950.19921875,
+      "z": 15234.2001953125
+    },
+    "Merchant Colsh": {
+      "world": 0,
+      "x": 4666.5,
+      "z": 21692.5
+    },
+    "Merchant Coridon": {
+      "world": 0,
+      "x": 25297.19921875,
+      "z": 15526.400390625
+    },
+    "Merchant Darial": {
+      "world": 0,
+      "x": 18351.69921875,
+      "z": 7320.39990234375
+    },
+    "Merchant Diamondoak": {
+      "world": 0,
+      "x": 18279.5,
+      "z": 7346.7001953125
+    },
+    "Merchant Dolson": {
+      "world": 0,
+      "x": 25415.599609375,
+      "z": 15615.2001953125
+    },
+    "Merchant Dorene": {
+      "world": 0,
+      "x": 4542.7001953125,
+      "z": 17102.80078125
+    },
+    "Merchant Dranst": {
+      "world": 0,
+      "x": 4766.10009765625,
+      "z": 21647.19921875
+    },
+    "Merchant Efreya": {
+      "world": 0,
+      "x": 18281,
+      "z": 7353
+    },
+    "Merchant Elwarn": {
+      "world": 0,
+      "x": 19005,
+      "z": 6375.89990234375
+    },
+    "Merchant Fair": {
+      "world": 0,
+      "x": 4560.7001953125,
+      "z": 17111.30078125
+    },
+    "Merchant Felicia": {
+      "world": 0,
+      "x": 4169.2998046875,
+      "z": 21588.19921875
+    },
+    "Merchant Ferra": {
+      "world": 0,
+      "x": 4769.2001953125,
+      "z": 21639
+    },
+    "Merchant Flamedart": {
+      "world": 0,
+      "x": 16883.80078125,
+      "z": 15321.099609375
+    },
+    "Merchant Galia": {
+      "world": 0,
+      "x": 4654.5,
+      "z": 21727.5
+    },
+    "Merchant Galtent": {
+      "world": 0,
+      "x": 25479.19921875,
+      "z": 15702.7998046875
+    },
+    "Merchant Gelsper": {
+      "world": 0,
+      "x": 4540.2998046875,
+      "z": 17107.099609375
+    },
+    "Merchant Gilgash": {
+      "world": 0,
+      "x": 25476,
+      "z": 15707.7998046875
+    },
+    "Merchant Grener": {
+      "world": 0,
+      "x": 19234.5,
+      "z": 6594.7998046875
+    },
+    "Merchant Grizzar": {
+      "world": 0,
+      "x": 25300.599609375,
+      "z": 15525.400390625
+    },
+    "Merchant Hanna": {
+      "world": 0,
+      "x": 4871.39990234375,
+      "z": 21430.900390625
+    },
+    "Merchant Helifax": {
+      "world": 0,
+      "x": 18863.900390625,
+      "z": 6577.60009765625
+    },
+    "Merchant Hossoj": {
+      "world": 0,
+      "x": 4512.89990234375,
+      "z": 21697.69921875
+    },
+    "Merchant Kelindira": {
+      "world": 0,
+      "x": 18374.80078125,
+      "z": 7380.39990234375
+    },
+    "Merchant Kluesh": {
+      "world": 0,
+      "x": 4706.5,
+      "z": 21570.80078125
+    },
+    "Merchant Kole": {
+      "world": 0,
+      "x": 5650.60009765625,
+      "z": 17591.900390625
+    },
+    "Merchant Kyrilion": {
+      "world": 0,
+      "x": 18887.80078125,
+      "z": 6533.60009765625
+    },
+    "Merchant Loramal": {
+      "world": 0,
+      "x": 18133.19921875,
+      "z": 7244.39990234375
+    },
+    "Merchant Lunna": {
+      "world": 0,
+      "x": 4696.2998046875,
+      "z": 21645.30078125
+    },
+    "Merchant Lythel": {
+      "world": 0,
+      "x": 18888.400390625,
+      "z": 6581.2998046875
+    },
+    "Merchant Marith": {
+      "world": 0,
+      "x": 4713,
+      "z": 21662
+    },
+    "Merchant Mausen": {
+      "world": 0,
+      "x": 25479.099609375,
+      "z": 15710.5
+    },
+    "Merchant Mianda": {
+      "world": 0,
+      "x": 25298.599609375,
+      "z": 15525.400390625
+    },
+    "Merchant Nezzka": {
+      "world": 0,
+      "x": 25296,
+      "z": 8905
+    },
+    "Merchant Ninny": {
+      "world": 0,
+      "x": 4845.2001953125,
+      "z": 21368.5
+    },
+    "Merchant Ophena": {
+      "world": 0,
+      "x": 18895.099609375,
+      "z": 6577
+    },
+    "Merchant Phalden": {
+      "world": 0,
+      "x": 4701.2998046875,
+      "z": 21639.19921875
+    },
+    "Merchant Phalk": {
+      "world": 0,
+      "x": 4662.2998046875,
+      "z": 21728.80078125
+    },
+    "Merchant Pythena": {
+      "world": 0,
+      "x": 18870.69921875,
+      "z": 6581.60009765625
+    },
+    "Merchant Ravnous": {
+      "world": 0,
+      "x": 25475.900390625,
+      "z": 15704.599609375
+    },
+    "Merchant Redbarj": {
+      "world": 0,
+      "x": 18344,
+      "z": 7324.7998046875
+    },
+    "Merchant S'Ulon": {
+      "world": 0,
+      "x": 25295.30078125,
+      "z": 8879.5
+    },
+    "Merchant Shansha": {
+      "world": 0,
+      "x": 4649.10009765625,
+      "z": 21715.099609375
+    },
+    "Merchant Shudan": {
+      "world": 0,
+      "x": 4474.89990234375,
+      "z": 21465
+    },
+    "Merchant Sinder": {
+      "world": 0,
+      "x": 18127.80078125,
+      "z": 7239.2001953125
+    },
+    "Merchant Skysparkle": {
+      "world": 0,
+      "x": 18221.099609375,
+      "z": 7296.10009765625
+    },
+    "Merchant Strongroot": {
+      "world": 0,
+      "x": 16855.69921875,
+      "z": 15323.599609375
+    },
+    "Merchant Sunlyre": {
+      "world": 0,
+      "x": 19014.599609375,
+      "z": 6366.39990234375
+    },
+    "Merchant Sunstring": {
+      "world": 0,
+      "x": 18126.900390625,
+      "z": 7248.39990234375
+    },
+    "Merchant Thellon": {
+      "world": 0,
+      "x": 4486.39990234375,
+      "z": 17168.30078125
+    },
+    "Merchant Undalla": {
+      "world": 0,
+      "x": 18995.099609375,
+      "z": 6385.39990234375
+    },
+    "Merchant Verona": {
+      "world": 0,
+      "x": 25318.900390625,
+      "z": 15551.099609375
+    },
+    "Merchant Vr'Extitrus": {
+      "world": 0,
+      "x": 25302.30078125,
+      "z": 8873.900390625
+    },
+    "Merchant Winterwind": {
+      "world": 0,
+      "x": 16851,
+      "z": 15322.2001953125
+    },
+    "Merchant Yesam": {
+      "world": 0,
+      "x": 25310.69921875,
+      "z": 15617.599609375
+    },
+    "Merchant Yulan": {
+      "world": 0,
+      "x": 4660.10009765625,
+      "z": 21695.900390625
+    },
+    "Merchant Yulia": {
+      "world": 0,
+      "x": 25303,
+      "z": 15525.599609375
+    },
+    "Mergmar": {
+      "world": 0,
+      "x": 4414.2998046875,
+      "z": 17341.80078125
+    },
+    "Mote of Transport": {
+      "world": 0,
+      "x": 4515.39990234375,
+      "z": 21707.400390625
+    },
+    "Myrona Grengim": {
+      "world": 0,
+      "x": 16973.099609375,
+      "z": 15251.599609375
+    },
+    "Naerlik": {
+      "world": 0,
+      "x": 4323.5,
+      "z": 17728.400390625
+    },
+    "Nasehir rogue": {
+      "world": 0,
+      "x": 24355,
+      "z": 16224
+    },
+    "Nightshade Pinchbell": {
+      "world": 0,
+      "x": 25253.80078125,
+      "z": 8881.5
+    },
+    "Nizen Flangletoggle": {
+      "world": 0,
+      "x": 25018.5,
+      "z": 9128.5
+    },
+    "Olauf": {
+      "world": 0,
+      "x": 4409,
+      "z": 17104.30078125
+    },
+    "Overseer Evief": {
+      "world": 0,
+      "x": 19420,
+      "z": 5555.2001953125
+    },
+    "Pell Ashby": {
+      "world": 0,
+      "x": 25250.5,
+      "z": 15765.400390625
+    },
+    "Phispha T'Marse": {
+      "world": 0,
+      "x": 25290.900390625,
+      "z": 8874.7998046875
+    },
+    "Pothlin Navellyan": {
+      "world": 0,
+      "x": 19250.599609375,
+      "z": 6468.7998046875
+    },
+    "Priest Elgares": {
+      "world": 0,
+      "x": 19149.5,
+      "z": 6289.7998046875
+    },
+    "Priest Lighthand": {
+      "world": 0,
+      "x": 19210.30078125,
+      "z": 6297.7001953125
+    },
+    "Priestess Lorithial": {
+      "world": 0,
+      "x": 19143,
+      "z": 6289.7001953125
+    },
+    "Priestess Misona": {
+      "world": 0,
+      "x": 19203.599609375,
+      "z": 6296.7001953125
+    },
+    "Professor Blacklake": {
+      "world": 0,
+      "x": 18870,
+      "z": 6588.7998046875
+    },
+    "Professor Earthbearer": {
+      "world": 0,
+      "x": 18869.69921875,
+      "z": 6526.7998046875
+    },
+    "Professor Skysign": {
+      "world": 0,
+      "x": 18888.400390625,
+      "z": 6588
+    },
+    "Psahn": {
+      "world": 0,
+      "x": 16943,
+      "z": 15223.2001953125
+    },
+    "Pudding Grubbin": {
+      "world": 0,
+      "x": 4289.89990234375,
+      "z": 17082.69921875
+    },
+    "Quartermaster Nimb": {
+      "world": 0,
+      "x": 16797.400390625,
+      "z": 15297.7001953125
+    },
+    "Quill Gingerknot": {
+      "world": 0,
+      "x": 4513.7001953125,
+      "z": 21555.5
+    },
+    "Ralisal Treeglow": {
+      "world": 0,
+      "x": 18122.099609375,
+      "z": 7250
+    },
+    "Rat": {
+      "world": 0,
+      "x": 4242.2998046875,
+      "z": 17446.099609375
+    },
+    "Rathei Slaerin": {
+      "world": 0,
+      "x": 25461.30078125,
+      "z": 15709.599609375
+    },
+    "Ravarld": {
+      "world": 0,
+      "x": 16983.099609375,
+      "z": 15237.7998046875
+    },
+    "Reek": {
+      "world": 0,
+      "x": 20888.5,
+      "z": 6764.39990234375
+    },
+    "Retainer Alishai": {
+      "world": 0,
+      "x": 4689.7998046875,
+      "z": 21692.69921875
+    },
+    "Rolethan Arvelinan": {
+      "world": 0,
+      "x": 19017.599609375,
+      "z": 6340.39990234375
+    },
+    "Rory Redface": {
+      "world": 0,
+      "x": 6270.2001953125,
+      "z": 16148.2001953125
+    },
+    "Samuel Lianal": {
+      "world": 0,
+      "x": 4406.5,
+      "z": 17163.900390625
+    },
+    "Santa": {
+      "world": 0,
+      "x": 4695.2998046875,
+      "z": 21384.099609375
+    },
+    "Scholar Venn Aldric": {
+      "world": 0,
+      "x": 4841.2001953125,
+      "z": 21398.5
+    },
+    "Scholar of Shadows": {
+      "world": 0,
+      "x": 4681.60009765625,
+      "z": 21692.900390625
+    },
+    "Senator Grace Ilara": {
+      "world": 0,
+      "x": 4692,
+      "z": 21643.5
+    },
+    "Senator Grace Kasem": {
+      "world": 0,
+      "x": 4745.2998046875,
+      "z": 21663.5
+    },
+    "Senator Keliara": {
+      "world": 0,
+      "x": 4553,
+      "z": 21691.900390625
+    },
+    "Shimmering Portal": {
+      "world": 0,
+      "x": 5399.7998046875,
+      "z": 21617.599609375
+    },
+    "Silnea Aesiowe": {
+      "world": 0,
+      "x": 18909.900390625,
+      "z": 6571.89990234375
+    },
+    "Siltha": {
+      "world": 0,
+      "x": 17155.5,
+      "z": 6386.2001953125
+    },
+    "Sir Lothwin Galiel": {
+      "world": 0,
+      "x": 18982.69921875,
+      "z": 6353.39990234375
+    },
+    "Sisya Starglimmer": {
+      "world": 0,
+      "x": 18301.19921875,
+      "z": 7312.7998046875
+    },
+    "Sivrendesh": {
+      "world": 0,
+      "x": 25302.599609375,
+      "z": 15556.099609375
+    },
+    "Slezar Y'Ton": {
+      "world": 0,
+      "x": 25308.400390625,
+      "z": 8872.2998046875
+    },
+    "Smithy Galu": {
+      "world": 0,
+      "x": 4866.60009765625,
+      "z": 21417.400390625
+    },
+    "Smithy Quailinthas": {
+      "world": 0,
+      "x": 19157.099609375,
+      "z": 6657.2998046875
+    },
+    "Smithy Walun": {
+      "world": 0,
+      "x": 4863.89990234375,
+      "z": 21421.69921875
+    },
+    "Smithy Xren": {
+      "world": 0,
+      "x": 4864,
+      "z": 21433.30078125
+    },
+    "Spiritmaster Elinos": {
+      "world": 0,
+      "x": 18946.599609375,
+      "z": 6576.7001953125
+    },
+    "Spiritmaster Hausen": {
+      "world": 0,
+      "x": 16792.900390625,
+      "z": 15332.5
+    },
+    "Spiritmaster Helshah": {
+      "world": 0,
+      "x": 4768.2998046875,
+      "z": 21567
+    },
+    "Spiritmaster Imaryn": {
+      "world": 0,
+      "x": 25187,
+      "z": 15599
+    },
+    "Spiritmaster Kaolo": {
+      "world": 0,
+      "x": 4192.2998046875,
+      "z": 21540.599609375
+    },
+    "Spiritmaster Keyston": {
+      "world": 0,
+      "x": 4508,
+      "z": 21700.400390625
+    },
+    "Spiritmaster Lo": {
+      "world": 0,
+      "x": 5660.60009765625,
+      "z": 17586.400390625
+    },
+    "Spiritmaster Muselender": {
+      "world": 0,
+      "x": 19151.5,
+      "z": 6357.7998046875
+    },
+    "Spiritmaster Phendar": {
+      "world": 0,
+      "x": 4659,
+      "z": 21706.099609375
+    },
+    "Spiritmaster Tiladinya": {
+      "world": 0,
+      "x": 18128.900390625,
+      "z": 7237.2001953125
+    },
+    "Spiritmaster Tintal": {
+      "world": 0,
+      "x": 19054.900390625,
+      "z": 6400.89990234375
+    },
+    "Spiritmaster Xoln": {
+      "world": 0,
+      "x": 25286.30078125,
+      "z": 8905.599609375
+    },
+    "Sprocket Jinglegob": {
+      "world": 0,
+      "x": 23612.30078125,
+      "z": 6292.5
+    },
+    "Statue": {
+      "world": 0,
+      "x": 7088.2998046875,
+      "z": 17066
+    },
+    "Student Pinen": {
+      "world": 0,
+      "x": 19123.099609375,
+      "z": 6603.7998046875
+    },
+    "Stumbling Earth": {
+      "world": 0,
+      "x": 5885.7998046875,
+      "z": 21415.099609375
+    },
+    "Tailor Bariston": {
+      "world": 0,
+      "x": 25334.80078125,
+      "z": 15735.2998046875
+    },
+    "Tailor Dend": {
+      "world": 0,
+      "x": 4719.39990234375,
+      "z": 21284.900390625
+    },
+    "Tailor Farlake": {
+      "world": 0,
+      "x": 19231.900390625,
+      "z": 6596.7998046875
+    },
+    "Tailor Sinthios": {
+      "world": 0,
+      "x": 19165.80078125,
+      "z": 6616.2001953125
+    },
+    "Tarantula": {
+      "world": 0,
+      "x": 4776.39990234375,
+      "z": 13309.2998046875
+    },
+    "Tessarina Starshimmer": {
+      "world": 0,
+      "x": 19175.400390625,
+      "z": 6310
+    },
+    "Tethelin Announcements": {
+      "world": 0,
+      "x": 18391.80078125,
+      "z": 7525.7998046875
+    },
+    "Thal Twisp": {
+      "world": 0,
+      "x": 17197.099609375,
+      "z": 6446.2998046875
+    },
+    "Thrush Baird": {
+      "world": 0,
+      "x": 4553.7998046875,
+      "z": 17118.900390625
+    },
+    "Tobin Wickett": {
+      "world": 0,
+      "x": 4437.7001953125,
+      "z": 17044.19921875
+    },
+    "Torenia Eaglesong": {
+      "world": 0,
+      "x": 18129.19921875,
+      "z": 7247.39990234375
+    },
+    "Twinkle Nettlenose": {
+      "world": 0,
+      "x": 19477.69921875,
+      "z": 7038.10009765625
+    },
+    "Udrik Lazow": {
+      "world": 0,
+      "x": 16993.599609375,
+      "z": 15222.5
+    },
+    "Ulana Stillmind": {
+      "world": 0,
+      "x": 4697.10009765625,
+      "z": 21647.099609375
+    },
+    "Vaelian Wyndsorrow": {
+      "world": 0,
+      "x": 18888.80078125,
+      "z": 6527.89990234375
+    },
+    "Vaelma Starbolt": {
+      "world": 0,
+      "x": 19179.599609375,
+      "z": 6284.89990234375
+    },
+    "Venathorn": {
+      "world": 0,
+      "x": 19123.599609375,
+      "z": 6610.7998046875
+    },
+    "Warder Bladecaller": {
+      "world": 0,
+      "x": 18393.099609375,
+      "z": 7479.60009765625
+    },
+    "Waysender Abodai": {
+      "world": 0,
+      "x": 25405.400390625,
+      "z": 15781
+    },
+    "Waysender Ilganis": {
+      "world": 0,
+      "x": 4631.60009765625,
+      "z": 21282.400390625
+    },
+    "Waysender Naelarie": {
+      "world": 0,
+      "x": 4414.10009765625,
+      "z": 17191.900390625
+    },
+    "Waysender Skyweaver": {
+      "world": 0,
+      "x": 18298.599609375,
+      "z": 7313.2001953125
+    },
+    "Werlib Quackook": {
+      "world": 0,
+      "x": 23778.19921875,
+      "z": 6097.5
+    },
+    "William Corufost": {
+      "world": 0,
+      "x": 25416,
+      "z": 15602
+    },
+    "Wilwalt": {
+      "world": 0,
+      "x": 4631.5,
+      "z": 19475.69921875
+    },
+    "Yalie Keylotta": {
+      "world": 0,
+      "x": 16992.900390625,
+      "z": 15227.7998046875
+    },
+    "Yazlin F'Tir": {
+      "world": 0,
+      "x": 25284.900390625,
+      "z": 8879.5
+    },
+    "Yeoman Lorne": {
+      "world": 0,
+      "x": 13578.7001953125,
+      "z": 14758.400390625
+    },
+    "Zaraznia": {
+      "world": 0,
+      "x": 4358.7998046875,
+      "z": 17046.69921875
+    },
+    "Zenilor E'Torik": {
+      "world": 0,
+      "x": 25293.900390625,
+      "z": 8875.900390625
+    },
+    "Zulan Sunshield": {
+      "world": 0,
+      "x": 4730.7998046875,
+      "z": 21656.099609375
+    },
+    "ant harvester": {
+      "world": 0,
+      "x": 24643.30078125,
+      "z": 15748
+    },
+    "banded kingsnake": {
+      "world": 0,
+      "x": 4804.10009765625,
+      "z": 20708.19921875
+    },
+    "bandit": {
+      "world": 0,
+      "x": 7204.60009765625,
+      "z": 16185.7998046875
+    },
+    "bat": {
+      "world": 0,
+      "x": 19254.80078125,
+      "z": 6793.7998046875
+    },
+    "blue-ribboned snake": {
+      "world": 0,
+      "x": 19526.900390625,
+      "z": 5287.39990234375
+    },
+    "crab": {
+      "world": 0,
+      "x": 25136,
+      "z": 16702
+    },
+    "cracktooth matron": {
+      "world": 0,
+      "x": 25074.099609375,
+      "z": 12502.7001953125
+    },
+    "crypt rat": {
+      "world": 0,
+      "x": 20052.599609375,
+      "z": 7059.2001953125
+    },
+    "dark portal": {
+      "world": 0,
+      "x": 7041.89990234375,
+      "z": 16276.599609375
+    },
+    "decaying skeleton": {
+      "world": 0,
+      "x": 25015,
+      "z": 16655.19921875
+    },
+    "desert madman": {
+      "world": 0,
+      "x": 25097.80078125,
+      "z": 16759.19921875
+    },
+    "diseased rat": {
+      "world": 0,
+      "x": 19696.599609375,
+      "z": 6284.7001953125
+    },
+    "dragonflies": {
+      "world": 0,
+      "x": 24482.80078125,
+      "z": 15670.400390625
+    },
+    "dwarven artisan": {
+      "world": 0,
+      "x": 19401.400390625,
+      "z": 5555.89990234375
+    },
+    "dwarven mason": {
+      "world": 0,
+      "x": 19428.599609375,
+      "z": 5523.7001953125
+    },
+    "firebeetle": {
+      "world": 0,
+      "x": 4717.10009765625,
+      "z": 17133.69921875
+    },
+    "fireflies": {
+      "world": 0,
+      "x": 19537.400390625,
+      "z": 7026.39990234375
+    },
+    "giant wasp": {
+      "world": 0,
+      "x": 5402.89990234375,
+      "z": 19425.900390625
+    },
+    "grass snake": {
+      "world": 0,
+      "x": 4725.60009765625,
+      "z": 17114.19921875
+    },
+    "grass viper": {
+      "world": 0,
+      "x": 4688.10009765625,
+      "z": 17086.80078125
+    },
+    "grave rat": {
+      "world": 0,
+      "x": 24357.400390625,
+      "z": 17710.900390625
+    },
+    "gravewort": {
+      "world": 0,
+      "x": 6636.2998046875,
+      "z": 19539.599609375
+    },
+    "hatchling": {
+      "world": 0,
+      "x": 19386.69921875,
+      "z": 7003.7998046875
+    },
+    "hatebone ruffian": {
+      "world": 0,
+      "x": 19903.5,
+      "z": 7974.60009765625
+    },
+    "hatebone thief": {
+      "world": 0,
+      "x": 19695.900390625,
+      "z": 7995.89990234375
+    },
+    "highwayman": {
+      "world": 0,
+      "x": 24277.19921875,
+      "z": 15753.900390625
+    },
+    "horn beetle": {
+      "world": 0,
+      "x": 4699.5,
+      "z": 21045.900390625
+    },
+    "large bat": {
+      "world": 0,
+      "x": 19631.19921875,
+      "z": 6297.2001953125
+    },
+    "large rat": {
+      "world": 0,
+      "x": 4718.10009765625,
+      "z": 21098.69921875
+    },
+    "large spider": {
+      "world": 0,
+      "x": 4690.2001953125,
+      "z": 20441
+    },
+    "lioness cub": {
+      "world": 0,
+      "x": 5903.7998046875,
+      "z": 21255
+    },
+    "mindwhipper": {
+      "world": 0,
+      "x": 20827.80078125,
+      "z": 7195.2001953125
+    },
+    "mindwhipper drone": {
+      "world": 0,
+      "x": 20929.900390625,
+      "z": 7048.5
+    },
+    "moss snake": {
+      "world": 0,
+      "x": 25250.900390625,
+      "z": 13373.2998046875
+    },
+    "orc arsonist": {
+      "world": 0,
+      "x": 19324.5,
+      "z": 7937.7998046875
+    },
+    "orc chemist": {
+      "world": 0,
+      "x": 19284.900390625,
+      "z": 7883.5
+    },
+    "orc defender": {
+      "world": 0,
+      "x": 24816.19921875,
+      "z": 12103
+    },
+    "orc lockpicker": {
+      "world": 0,
+      "x": 18962.30078125,
+      "z": 7823.39990234375
+    },
+    "orc spiritist": {
+      "world": 0,
+      "x": 19309,
+      "z": 7845.7001953125
+    },
+    "piranha": {
+      "world": 0,
+      "x": 7118.7001953125,
+      "z": 16969.099609375
+    },
+    "poacher": {
+      "world": 0,
+      "x": 4309.2998046875,
+      "z": 17752.30078125
+    },
+    "primeval elemental": {
+      "world": 0,
+      "x": 4202.39990234375,
+      "z": 21586.599609375
+    },
+    "rat": {
+      "world": 0,
+      "x": 19213.69921875,
+      "z": 6827.7998046875
+    },
+    "rogue lion": {
+      "world": 0,
+      "x": 5744.5,
+      "z": 20955.19921875
+    },
+    "sand skipper": {
+      "world": 0,
+      "x": 24579.30078125,
+      "z": 17642.5
+    },
+    "scavenger": {
+      "world": 0,
+      "x": 24808.80078125,
+      "z": 15891.400390625
+    },
+    "signpost": {
+      "world": 0,
+      "x": 4348.2998046875,
+      "z": 17164.900390625
+    },
+    "skeleton": {
+      "world": 0,
+      "x": 24161.099609375,
+      "z": 16514.69921875
+    },
+    "sparkflies": {
+      "world": 0,
+      "x": 19231.5,
+      "z": 6868.10009765625
+    },
+    "spider": {
+      "world": 0,
+      "x": 19558.69921875,
+      "z": 6485.7998046875
+    },
+    "spike beetle": {
+      "world": 0,
+      "x": 4616.5,
+      "z": 21019.599609375
+    },
+    "sunbaked rock": {
+      "world": 0,
+      "x": 5751.60009765625,
+      "z": 21282.599609375
+    },
+    "tarantula": {
+      "world": 0,
+      "x": 20949.099609375,
+      "z": 7007.2998046875
+    },
+    "tree snake": {
+      "world": 0,
+      "x": 19692.19921875,
+      "z": 6303.89990234375
+    },
+    "wolf": {
+      "world": 0,
+      "x": 20906.80078125,
+      "z": 6882.7998046875
+    },
+    "wolf rat": {
+      "world": 0,
+      "x": 6737.39990234375,
+      "z": 16119.7998046875
+    },
+    "young badger": {
+      "world": 0,
+      "x": 4685.60009765625,
+      "z": 17085.599609375
+    },
+    "young lion": {
+      "world": 0,
+      "x": 6138.5,
+      "z": 21155.80078125
+    },
+    "zapper bug": {
+      "world": 0,
+      "x": 19217.80078125,
+      "z": 8405.5
+    }
+  },
+  "classes": {
+    "dark_elf/rogue": {
+      "race": 2,
+      "class": 6,
+      "quests": [
+        {
+          "key": "1-20/neriak-nektulos/rogue/L1",
+          "name": "The Thug Scarf",
+          "min_level": 1,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "You must purchase the Thug's Scarf from Haltek V'Ghen, then report to Guildmaster Kriyn.",
+              "kind": "talk",
+              "npc": "Guildmaster Kriyn",
+              "pos": {
+                "world": 0,
+                "x": 25287,
+                "z": 8873.7998046875
+              }
+            },
+            {
+              "journal": "Go speak to Spiritmaster Xoln.",
+              "kind": "talk",
+              "npc": "Spiritmaster Xoln",
+              "pos": {
+                "world": 0,
+                "x": 25286.30078125,
+                "z": 8905.599609375
+              }
+            },
+            {
+              "journal": "Go speak to Coachman Lothi.",
+              "kind": "talk",
+              "npc": "Coachman Lothi",
+              "pos": {
+                "world": 0,
+                "x": 24925.400390625,
+                "z": 9429.400390625
+              }
+            },
+            {
+              "journal": "Return to Kriyn.",
+              "kind": "give",
+              "npc": "Guildmaster Kriyn",
+              "pos": {
+                "world": 0,
+                "x": 25287,
+                "z": 8873.7998046875
+              }
+            }
+          ],
+          "giver_npc": "Guildmaster Kriyn",
+          "giver_pos": {
+            "world": 0,
+            "x": 25287,
+            "z": 8873.7998046875
+          }
+        },
+        {
+          "key": "1-20/neriak-nektulos/rogue/L3",
+          "name": "Proving Yourself",
+          "min_level": 3,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "Return two broken raven feathers to Agent Cythani.",
+              "kind": "give",
+              "npc": "Agent Cythani",
+              "pos": {
+                "world": 0,
+                "x": 25300,
+                "z": 8900.400390625
+              }
+            }
+          ],
+          "giver_npc": "Agent Cythani",
+          "giver_pos": {
+            "world": 0,
+            "x": 25300,
+            "z": 8900.400390625
+          }
+        }
+      ],
+      "race_name": "dark_elf",
+      "class_name": "rogue"
+    },
+    "elf/bard": {
+      "race": 1,
+      "class": 5,
+      "quests": [
+        {
+          "key": "1-20/tethelin/bard/L1",
+          "name": "The Songweaver's Tunic",
+          "min_level": 1,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "You must purchase a Songweaver's Tunic from Merchant Loramal, then report to Felthion Lightleaf.",
+              "kind": "talk",
+              "npc": "Felthion Lightleaf",
+              "pos": {
+                "world": 0,
+                "x": 18130.69921875,
+                "z": 7240.5
+              }
+            },
+            {
+              "journal": "Go speak to Spiritmaster Tiladinya.",
+              "kind": "talk",
+              "npc": "Spiritmaster Tiladinya",
+              "pos": {
+                "world": 0,
+                "x": 18128.900390625,
+                "z": 7237.2001953125
+              }
+            },
+            {
+              "journal": "Go speak to Coachman Zaris.",
+              "kind": "talk",
+              "npc": "Coachman Zaris",
+              "pos": {
+                "world": 0,
+                "x": 18425.69921875,
+                "z": 7494.7001953125
+              }
+            },
+            {
+              "journal": "Return to Felthion Lightleaf.",
+              "kind": "give",
+              "npc": "Felthion Lightleaf",
+              "pos": {
+                "world": 0,
+                "x": 18130.69921875,
+                "z": 7240.5
+              }
+            },
+            {
+              "journal": "Return two damaged firefly wing to Felthion Lightleaf.",
+              "kind": "give",
+              "npc": "Felthion Lightleaf",
+              "pos": {
+                "world": 0,
+                "x": 18130.69921875,
+                "z": 7240.5
+              }
+            }
+          ],
+          "giver_npc": "Torenia Eaglesong",
+          "giver_pos": {
+            "world": 0,
+            "x": 18129.19921875,
+            "z": 7247.39990234375
+          }
+        },
+        {
+          "key": "1-20/tethelin/bard/L4",
+          "name": "A Bard's Weapon",
+          "min_level": 4,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "Buy a leather strip and an iron ore from Merchant Efreya. Hunt for 1 cracked rat claw and 1 sliver of bat meat.",
+              "kind": "talk",
+              "npc": "Helisia Thorncarver",
+              "pos": {
+                "world": 0,
+                "x": 18131.19921875,
+                "z": 7239.5
+              }
+            }
+          ],
+          "giver_npc": "Helisia Thorncarver",
+          "giver_pos": {
+            "world": 0,
+            "x": 18131.19921875,
+            "z": 7239.5
+          }
+        },
+        {
+          "key": "1-20/tethelin/bard/L5",
+          "name": "Elddar Seeds",
+          "min_level": 5,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "Obtain the Elddar seed from a hatebone thief, at his camp, near the mountain southeast of the lake. Return to Torenia.",
+              "kind": "loot",
+              "npc": "Torenia Eaglesong",
+              "pos": {
+                "world": 0,
+                "x": 18129.19921875,
+                "z": 7247.39990234375
+              }
+            }
+          ],
+          "giver_npc": "Torenia Eaglesong",
+          "giver_pos": {
+            "world": 0,
+            "x": 18129.19921875,
+            "z": 7247.39990234375
+          }
+        },
+        {
+          "key": "1-20/tethelin/bard/L7",
+          "name": "The Lockpicker",
+          "min_level": 7,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "Hunt down the orc lockpicker near the bridge by the shore south of the lake. Bring Torenia Eaglesong the silver bank key.",
+              "kind": "talk",
+              "npc": "orc lockpicker",
+              "pos": {
+                "world": 0,
+                "x": 18684.900390625,
+                "z": 7767.10009765625
+              }
+            }
+          ],
+          "giver_npc": "Torenia Eaglesong",
+          "giver_pos": {
+            "world": 0,
+            "x": 18129.19921875,
+            "z": 7247.39990234375
+          }
+        },
+        {
+          "key": "1-20/tethelin/bard/L10",
+          "name": "Dolby's Mallet",
+          "min_level": 10,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "Find Dolby near the bridge at the southern point of Winter's Deep, the elves great lake. He needs help with orcs in the area.",
+              "kind": "talk",
+              "npc": "Dolby",
+              "pos": {
+                "world": 0,
+                "x": 19352.80078125,
+                "z": 7745.2998046875
+              }
+            },
+            {
+              "journal": "Retrieve a mallet from an orc arsonist, and some metal flakes from an orc chemist. Return to Dolby.",
+              "kind": "talk",
+              "npc": "Dolby",
+              "pos": {
+                "world": 0,
+                "x": 19352.80078125,
+                "z": 7745.2998046875
+              }
+            },
+            {
+              "journal": "Bring the mallet and the metal flakes to Torenia for further inspection.",
+              "kind": "give",
+              "npc": "Torenia Eaglesong",
+              "pos": {
+                "world": 0,
+                "x": 18129.19921875,
+                "z": 7247.39990234375
+              }
+            },
+            {
+              "journal": "Bring the mallet, the metal flakes and Torenias letter to Dolby for further inspection.",
+              "kind": "give",
+              "npc": "Dolby",
+              "pos": {
+                "world": 0,
+                "x": 19352.80078125,
+                "z": 7745.2998046875
+              }
+            },
+            {
+              "journal": "Dolby needs you to retrieve a needed component. Go to Grocer Peltham in Tethelin and purchase a bag of X1219 dust.",
+              "kind": "talk",
+              "npc": "Dolby",
+              "pos": {
+                "world": 0,
+                "x": 19352.80078125,
+                "z": 7745.2998046875
+              }
+            }
+          ],
+          "giver_npc": "Torenia Eaglesong",
+          "giver_pos": {
+            "world": 0,
+            "x": 18129.19921875,
+            "z": 7247.39990234375
+          }
+        },
+        {
+          "key": "1-20/tethelin/bard/L13",
+          "name": "Dolby's Ingredients",
+          "min_level": 13,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "Find and retrieve a venom sack from a blue ribboned snake. Return to Dolby.",
+              "kind": "talk",
+              "npc": "Dolby",
+              "pos": {
+                "world": 0,
+                "x": 19352.80078125,
+                "z": 7745.2998046875
+              }
+            }
+          ],
+          "giver_npc": "Dolby",
+          "giver_pos": {
+            "world": 0,
+            "x": 19352.80078125,
+            "z": 7745.2998046875
+          }
+        }
+      ],
+      "race_name": "elf",
+      "class_name": "bard"
+    },
+    "elf/cleric": {
+      "race": 1,
+      "class": 9,
+      "quests": [
+        {
+          "key": "1-20/fayspire/cleric/L1",
+          "name": "Nature's Mantle",
+          "min_level": 1,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "You must purchase a Natures Mantle from Priestess Misona, then find Priest Elgares.",
+              "kind": "talk",
+              "npc": "Priest Elgares",
+              "pos": {
+                "world": 0,
+                "x": 19149.5,
+                "z": 6289.7998046875
+              }
+            },
+            {
+              "journal": "Go speak to Spiritmaster Muselender.",
+              "kind": "talk",
+              "npc": "Spiritmaster Muselender",
+              "pos": {
+                "world": 0,
+                "x": 19151.5,
+                "z": 6357.7998046875
+              }
+            },
+            {
+              "journal": "Go speak to Coachman Thirtreel.",
+              "kind": "talk",
+              "npc": "Coachman Thirtreel",
+              "pos": {
+                "world": 0,
+                "x": 19482.30078125,
+                "z": 7043.7998046875
+              }
+            },
+            {
+              "journal": "Return to Priest Elgares.",
+              "kind": "give",
+              "npc": "Priest Elgares",
+              "pos": {
+                "world": 0,
+                "x": 19149.5,
+                "z": 6289.7998046875
+              }
+            }
+          ],
+          "giver_npc": "Tessarina Starshimmer",
+          "giver_pos": {
+            "world": 0,
+            "x": 19175.400390625,
+            "z": 6310
+          }
+        },
+        {
+          "key": "1-20/fayspire/cleric/L3",
+          "name": "Sparkfly Wings",
+          "min_level": 3,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "Return two damaged firefly wing to Priest Lighthand.",
+              "kind": "give",
+              "npc": "Priest Lighthand",
+              "pos": {
+                "world": 0,
+                "x": 19210.30078125,
+                "z": 6297.7001953125
+              }
+            }
+          ],
+          "giver_npc": "Priest Lighthand",
+          "giver_pos": {
+            "world": 0,
+            "x": 19210.30078125,
+            "z": 6297.7001953125
+          }
+        },
+        {
+          "key": "1-20/fayspire/cleric/L4",
+          "name": "Bellia's Weapon",
+          "min_level": 4,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "Purchase a leather strip, and an iron ore, then hunt for 2 cracked rat claws. Return to Bellia.",
+              "kind": "talk",
+              "npc": "Bellia Silkspinner",
+              "pos": {
+                "world": 0,
+                "x": 19186.400390625,
+                "z": 6326.5
+              }
+            },
+            {
+              "journal": "Show your new weapon to Priest Elgares for inspection.",
+              "kind": "show",
+              "npc": "Tessarina Starshimmer",
+              "pos": {
+                "world": 0,
+                "x": 19175.400390625,
+                "z": 6310
+              }
+            },
+            {
+              "journal": "Obtain the Elddar tome from a hatebone thief, at his camp, near the road southeast of Fayspires. Return to Tessarina.",
+              "kind": "loot",
+              "npc": "Tessarina Starshimmer",
+              "pos": {
+                "world": 0,
+                "x": 19175.400390625,
+                "z": 6310
+              }
+            }
+          ],
+          "giver_npc": "Bellia Silkspinner",
+          "giver_pos": {
+            "world": 0,
+            "x": 19186.400390625,
+            "z": 6326.5
+          }
+        },
+        {
+          "key": "1-20/fayspire/cleric/L7",
+          "name": "The Bank Key",
+          "min_level": 7,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "Hunt down the orc lockpicker near the bridge by the shore in the south. Bring Tessarina Starshimmer the silver bank key.",
+              "kind": "talk",
+              "npc": "orc lockpicker",
+              "pos": {
+                "world": 0,
+                "x": 18684.900390625,
+                "z": 7767.10009765625
+              }
+            }
+          ],
+          "giver_npc": "Tessarina Starshimmer",
+          "giver_pos": {
+            "world": 0,
+            "x": 19175.400390625,
+            "z": 6310
+          }
+        },
+        {
+          "key": "1-20/fayspire/cleric/L10",
+          "name": "Dolby's Mallet",
+          "min_level": 10,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "Find Dolby near the bridge at the southern point of Winter's Deep, the elves great lake. He needs help with orcs in the area.",
+              "kind": "talk",
+              "npc": "Dolby",
+              "pos": {
+                "world": 0,
+                "x": 19352.80078125,
+                "z": 7745.2998046875
+              }
+            }
+          ],
+          "giver_npc": "Tessarina Starshimmer",
+          "giver_pos": {
+            "world": 0,
+            "x": 19175.400390625,
+            "z": 6310
+          }
+        },
+        {
+          "key": "1-20/fayspire/cleric/L13",
+          "name": "Dolby's Ingredients",
+          "min_level": 13,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "Find and retrieve a venom sack from a blue ribboned snake. Return to Dolby.",
+              "kind": "talk",
+              "npc": "Dolby",
+              "pos": {
+                "world": 0,
+                "x": 19352.80078125,
+                "z": 7745.2998046875
+              }
+            }
+          ],
+          "giver_npc": "Dolby",
+          "giver_pos": {
+            "world": 0,
+            "x": 19352.80078125,
+            "z": 7745.2998046875
+          }
+        }
+      ],
+      "race_name": "elf",
+      "class_name": "cleric"
+    },
+    "elf/enchanter": {
+      "race": 1,
+      "class": 12,
+      "quests": [
+        {
+          "key": "1-20/fayspire/enchanter/L2",
+          "name": "Bound to Fayspire",
+          "min_level": 2,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "Go speak to Coachman Thirtreel.",
+              "kind": "talk",
+              "npc": "Coachman Thirtreel",
+              "pos": {
+                "world": 0,
+                "x": 19482.30078125,
+                "z": 7043.7998046875
+              }
+            },
+            {
+              "journal": "Return to Professor Earthbearer.",
+              "kind": "give",
+              "npc": "Professor Earthbearer",
+              "pos": {
+                "world": 0,
+                "x": 18869.69921875,
+                "z": 6526.7998046875
+              }
+            },
+            {
+              "journal": "Return two ruined snake scales to Professor Earthbearer.",
+              "kind": "give"
+            }
+          ]
+        },
+        {
+          "key": "1-20/fayspire/enchanter/L4",
+          "name": "Salithal's Staff",
+          "min_level": 4,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "Buy a leather strip, and a bough of wood, then hunt for 2 ruined bat wings. Return to Ghelwin.",
+              "kind": "talk",
+              "npc": "Ghelwin Lightweaver",
+              "pos": {
+                "world": 0,
+                "x": 18910.5,
+                "z": 6544.39990234375
+              }
+            },
+            {
+              "journal": "Show your new weapon to Professor Earthbearer for inspection.",
+              "kind": "show",
+              "npc": "Professor Earthbearer",
+              "pos": {
+                "world": 0,
+                "x": 18869.69921875,
+                "z": 6526.7998046875
+              }
+            }
+          ],
+          "giver_npc": "Ghelwin Lightweaver",
+          "giver_pos": {
+            "world": 0,
+            "x": 18910.5,
+            "z": 6544.39990234375
+          }
+        },
+        {
+          "key": "1-20/fayspire/enchanter/L5",
+          "name": "Elddar Seeds",
+          "min_level": 5,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "Obtain the Elddar tome from a hatebone thief, at his camp, near the road southeast of Fayspires. Return to Casalandria Lyssia.",
+              "kind": "loot"
+            }
+          ],
+          "giver_npc": "Casalandria Lyssia",
+          "giver_pos": {
+            "world": 0,
+            "x": 18888.599609375,
+            "z": 6541.5
+          }
+        }
+      ],
+      "race_name": "elf",
+      "class_name": "enchanter"
+    },
+    "elf/paladin": {
+      "race": 1,
+      "class": 2,
+      "quests": [
+        {
+          "key": "1-20/fayspire/paladin/L1",
+          "name": "The Crusader's Tunic",
+          "min_level": 1,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "You must purchase a Crusader's Tunic from Merchant Elwarn, then find Itheria Silverwind.",
+              "kind": "talk",
+              "npc": "Itheria Silverwind",
+              "pos": {
+                "world": 0,
+                "x": 18969.900390625,
+                "z": 6387.60009765625
+              }
+            },
+            {
+              "journal": "Go speak to Spiritmaster Tintal.",
+              "kind": "talk",
+              "npc": "Spiritmaster Tintal",
+              "pos": {
+                "world": 0,
+                "x": 19054.900390625,
+                "z": 6400.89990234375
+              }
+            },
+            {
+              "journal": "Go speak to Coachman Thirtreel.",
+              "kind": "talk",
+              "npc": "Coachman Thirtreel",
+              "pos": {
+                "world": 0,
+                "x": 19482.30078125,
+                "z": 7043.7998046875
+              }
+            },
+            {
+              "journal": "Return to Itheria Silverwind.",
+              "kind": "give",
+              "npc": "Itheria Silverwind",
+              "pos": {
+                "world": 0,
+                "x": 18969.900390625,
+                "z": 6387.60009765625
+              }
+            }
+          ],
+          "giver_npc": "Sir Lothwin Galiel",
+          "giver_pos": {
+            "world": 0,
+            "x": 18982.69921875,
+            "z": 6353.39990234375
+          }
+        },
+        {
+          "key": "1-20/fayspire/paladin/L4",
+          "name": "Johandar's Sword",
+          "min_level": 4,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "Purchase a leather strip, and an iron ore, then hunt for 1 flattened tarantula eye. Return to Johandar.",
+              "kind": "talk",
+              "npc": "Johandar Elthiron",
+              "pos": {
+                "world": 0,
+                "x": 19024.80078125,
+                "z": 6377.2001953125
+              }
+            },
+            {
+              "journal": "You should now show your new weapon to Itheria Silverwind for inspection.",
+              "kind": "talk",
+              "npc": "Itheria Silverwind",
+              "pos": {
+                "world": 0,
+                "x": 18969.900390625,
+                "z": 6387.60009765625
+              }
+            }
+          ],
+          "giver_npc": "Johandar Elthiron",
+          "giver_pos": {
+            "world": 0,
+            "x": 19024.80078125,
+            "z": 6377.2001953125
+          }
+        },
+        {
+          "key": "1-20/fayspire/paladin/L5",
+          "name": "Elddar Seeds",
+          "min_level": 5,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "Obtain the Elddar Seed from a hatebone thief, at his camp, near the road southeast of Fayspires. Return to Sir Lothwin.",
+              "kind": "loot",
+              "npc": "Sir Lothwin Galiel",
+              "pos": {
+                "world": 0,
+                "x": 18982.69921875,
+                "z": 6353.39990234375
+              }
+            }
+          ],
+          "giver_npc": "Sir Lothwin Galiel",
+          "giver_pos": {
+            "world": 0,
+            "x": 18982.69921875,
+            "z": 6353.39990234375
+          }
+        },
+        {
+          "key": "1-20/fayspire/paladin/L7",
+          "name": "The Bank Keys",
+          "min_level": 7,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "Hunt down the orc lockpicker near the bridge by the shore in the south. Bring Sir Lothwin Galiel the silver bank key.",
+              "kind": "talk",
+              "npc": "Sir Lothwin Galiel",
+              "pos": {
+                "world": 0,
+                "x": 18982.69921875,
+                "z": 6353.39990234375
+              }
+            }
+          ],
+          "giver_npc": "Sir Lothwin Galiel",
+          "giver_pos": {
+            "world": 0,
+            "x": 18982.69921875,
+            "z": 6353.39990234375
+          }
+        },
+        {
+          "key": "1-20/fayspire/paladin/L10",
+          "name": "Hammer and Flint",
+          "min_level": 10,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "Find Dolby near the bridge at the southern point of Winter's Deep, the elves great lake. He needs help with orcs in the area.",
+              "kind": "talk",
+              "npc": "Dolby",
+              "pos": {
+                "world": 0,
+                "x": 19352.80078125,
+                "z": 7745.2998046875
+              }
+            }
+          ],
+          "giver_npc": "Sir Lothwin Galiel",
+          "giver_pos": {
+            "world": 0,
+            "x": 18982.69921875,
+            "z": 6353.39990234375
+          }
+        },
+        {
+          "key": "1-20/fayspire/paladin/L13",
+          "name": "Dolby's Ingredients",
+          "min_level": 13,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "Find and retrieve a venom sack from a blue ribboned snake. Return to Dolby.",
+              "kind": "talk",
+              "npc": "Dolby",
+              "pos": {
+                "world": 0,
+                "x": 19352.80078125,
+                "z": 7745.2998046875
+              }
+            }
+          ],
+          "giver_npc": "Dolby",
+          "giver_pos": {
+            "world": 0,
+            "x": 19352.80078125,
+            "z": 7745.2998046875
+          }
+        }
+      ],
+      "race_name": "elf",
+      "class_name": "paladin"
+    },
+    "elf/wizard": {
+      "race": 1,
+      "class": 13,
+      "quests": [
+        {
+          "key": "1-20/fayspire/wizard/L1",
+          "name": "Robe of the Initiate",
+          "min_level": 1,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "You must purchase a Gray Robe from Initiate Firebringer, then report to Professor Blacklake.",
+              "kind": "talk",
+              "npc": "Professor Blacklake",
+              "pos": {
+                "world": 0,
+                "x": 18870,
+                "z": 6588.7998046875
+              }
+            },
+            {
+              "journal": "Go speak to Spiritmaster Elinos.",
+              "kind": "talk",
+              "npc": "Spiritmaster Elinos",
+              "pos": {
+                "world": 0,
+                "x": 18946.599609375,
+                "z": 6576.7001953125
+              }
+            },
+            {
+              "journal": "Go speak to Coachman Thirtreel.",
+              "kind": "talk",
+              "npc": "Coachman Thirtreel",
+              "pos": {
+                "world": 0,
+                "x": 19482.30078125,
+                "z": 7043.7998046875
+              }
+            },
+            {
+              "journal": "Return to Professor Blacklake.",
+              "kind": "give",
+              "npc": "Professor Blacklake",
+              "pos": {
+                "world": 0,
+                "x": 18870,
+                "z": 6588.7998046875
+              }
+            },
+            {
+              "journal": "Return two strands of rat fur to Professor Blacklake.",
+              "kind": "give",
+              "npc": "Professor Blacklake",
+              "pos": {
+                "world": 0,
+                "x": 18870,
+                "z": 6588.7998046875
+              }
+            }
+          ],
+          "giver_npc": "Lyriam Kaelean",
+          "giver_pos": {
+            "world": 0,
+            "x": 18896.099609375,
+            "z": 6557.7001953125
+          }
+        },
+        {
+          "key": "1-20/fayspire/wizard/L4",
+          "name": "Ghelwin's Staff",
+          "min_level": 4,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "Get Ghelwin a bough of wood from Lylora the Bowyer, a leather strip from Merchant Grener, and 2 cracked snake fangs.",
+              "kind": "talk",
+              "npc": "Ghelwin Lightweaver",
+              "pos": {
+                "world": 0,
+                "x": 18910.5,
+                "z": 6544.39990234375
+              }
+            }
+          ],
+          "giver_npc": "Ghelwin Lightweaver",
+          "giver_pos": {
+            "world": 0,
+            "x": 18910.5,
+            "z": 6544.39990234375
+          }
+        },
+        {
+          "key": "1-20/fayspire/wizard/L5",
+          "name": "Elddar Seeds",
+          "min_level": 5,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "Obtain the Elddar Tome from a hatebone thief, at his camp, near the road southeast of Fayspires. Return to Lyriam.",
+              "kind": "loot",
+              "npc": "Lyriam Kaelean",
+              "pos": {
+                "world": 0,
+                "x": 18896.099609375,
+                "z": 6557.7001953125
+              }
+            }
+          ],
+          "giver_npc": "Lyriam Kaelean",
+          "giver_pos": {
+            "world": 0,
+            "x": 18896.099609375,
+            "z": 6557.7001953125
+          }
+        },
+        {
+          "key": "1-20/fayspire/wizard/L7",
+          "name": "The Wasp of Kara",
+          "min_level": 7,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "Deliver the note from Lyriam to Werlib Quackook on the north side of Klick'Anon, in the Mechanamagical College.",
+              "kind": "give",
+              "npc": "Werlib Quackook",
+              "pos": {
+                "world": 0,
+                "x": 23778.19921875,
+                "z": 6097.5
+              }
+            },
+            {
+              "journal": "On your return trip to Fayspires, go to Kara Village and talk to Brother Zigbar.",
+              "kind": "talk",
+              "npc": "Brother Zigbar",
+              "pos": {
+                "world": 0,
+                "x": 20988.80078125,
+                "z": 6740.7001953125
+              }
+            }
+          ],
+          "giver_npc": "Lyriam Kaelean",
+          "giver_pos": {
+            "world": 0,
+            "x": 18896.099609375,
+            "z": 6557.7001953125
+          }
+        },
+        {
+          "key": "1-20/fayspire/wizard/L10",
+          "name": "Fibble's Device",
+          "min_level": 10,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "Find Fibble Gearcharmer in Kara Village and offer him whatever aid he needs.",
+              "kind": "talk",
+              "npc": "Fibble Gearcharmer",
+              "pos": {
+                "world": 0,
+                "x": 20938.80078125,
+                "z": 6792.7001953125
+              }
+            },
+            {
+              "journal": "3 orc thieves robbed Fibble near the hill just south of the mindwhipper hive. Find the orcs and retrieve Fibble's device.",
+              "kind": "talk",
+              "npc": "Fibble Gearcharmer",
+              "pos": {
+                "world": 0,
+                "x": 20938.80078125,
+                "z": 6792.7001953125
+              }
+            },
+            {
+              "journal": "Travel to Klick 'Anon and find Gligbin Gearcharmer, near the inn. Ask him to fix Fibble's device.",
+              "kind": "reach",
+              "npc": "Gligbin Gearcharmer",
+              "pos": {
+                "world": 0,
+                "x": 23659.30078125,
+                "z": 6306.2001953125
+              }
+            },
+            {
+              "journal": "Bring Gligbin 197 tunar and resin, used by orc witchdoctors, who dwell deep in the orc lair southeast of Winter's Deep Lake.",
+              "kind": "give",
+              "npc": "Gligbin Gearcharmer",
+              "pos": {
+                "world": 0,
+                "x": 23659.30078125,
+                "z": 6306.2001953125
+              }
+            },
+            {
+              "journal": "Return the fixed device to Fibble Gearcharmer.",
+              "kind": "give",
+              "npc": "Fibble Gearcharmer",
+              "pos": {
+                "world": 0,
+                "x": 20938.80078125,
+                "z": 6792.7001953125
+              }
+            },
+            {
+              "journal": "Take the note from Fibble and return to Lyriam Kaelean.",
+              "kind": "talk",
+              "npc": "Lyriam Kaelean",
+              "pos": {
+                "world": 0,
+                "x": 18896.099609375,
+                "z": 6557.7001953125
+              }
+            }
+          ],
+          "giver_npc": "Lyriam Kaelean",
+          "giver_pos": {
+            "world": 0,
+            "x": 18896.099609375,
+            "z": 6557.7001953125
+          }
+        },
+        {
+          "key": "1-20/fayspire/wizard/L13",
+          "name": "Siltha's Collection",
+          "min_level": 13,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "In a small town northwest of Tethelin is an elf named Siltha who needs help with some odd tasks.",
+              "kind": "talk",
+              "npc": "Siltha",
+              "pos": {
+                "world": 0,
+                "x": 17155.5,
+                "z": 6386.2001953125
+              }
+            },
+            {
+              "journal": "Siltha needs you to slay royal guard wasps in the hive and bring her 4 of their wings as proof of the deed.",
+              "kind": "kill",
+              "npc": "Siltha",
+              "pos": {
+                "world": 0,
+                "x": 17155.5,
+                "z": 6386.2001953125
+              }
+            }
+          ],
+          "giver_npc": "Lyriam Kaelean",
+          "giver_pos": {
+            "world": 0,
+            "x": 18896.099609375,
+            "z": 6557.7001953125
+          }
+        }
+      ],
+      "race_name": "elf",
+      "class_name": "wizard"
+    },
+    "erudite/cleric": {
+      "race": 8,
+      "class": 9,
+      "quests": [
+        {
+          "key": "1-20/highbourne/cleric/L1",
+          "name": "The Silversun Ring",
+          "min_level": 1,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "Get Silversun Ring from Merchant Kluesh",
+              "kind": "talk"
+            }
+          ],
+          "giver_npc": "Arch Bishop Erah",
+          "giver_pos": {
+            "world": 0,
+            "x": 4730.7998046875,
+            "z": 21600.80078125
+          }
+        },
+        {
+          "key": "1-20/highbourne/cleric/L2",
+          "name": "Bound to Highbourne",
+          "min_level": 2,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "Visit Spiritmaster Helshah, then Coachman Galdah",
+              "kind": "talk",
+              "npc": "Spiritmaster Helshah",
+              "pos": {
+                "world": 0,
+                "x": 4768.2998046875,
+                "z": 21567
+              }
+            },
+            {
+              "journal": "Speak to Coachman Galdah at the stables, then return to Arch Bishop Erah.",
+              "kind": "talk",
+              "npc": "Coachman Galdah",
+              "pos": {
+                "world": 0,
+                "x": 4858.60009765625,
+                "z": 21458.69921875
+              }
+            },
+            {
+              "journal": "Return to Arch Bishop Erah in the guild hall.",
+              "kind": "give",
+              "npc": "Arch Bishop Erah",
+              "pos": {
+                "world": 0,
+                "x": 4730.7998046875,
+                "z": 21600.80078125
+              }
+            }
+          ],
+          "giver_npc": "Arch Bishop Erah",
+          "giver_pos": {
+            "world": 0,
+            "x": 4730.7998046875,
+            "z": 21600.80078125
+          }
+        },
+        {
+          "key": "1-20/highbourne/cleric/L3",
+          "name": "Damaged Firefly Wings",
+          "min_level": 3,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "Collect 2 damaged dragonfly wings",
+              "kind": "loot"
+            }
+          ],
+          "giver_npc": "Bishop Felkahn",
+          "giver_pos": {
+            "world": 0,
+            "x": 4755.2998046875,
+            "z": 21535.400390625
+          }
+        },
+        {
+          "key": "1-20/fayspire/cleric/L4",
+          "name": "Bellia's Weapon",
+          "min_level": 4,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "Collect iron ore, leather strip, cracked rat claw",
+              "kind": "loot",
+              "npc": "Bishop Felkahn",
+              "pos": {
+                "world": 0,
+                "x": 4755.2998046875,
+                "z": 21535.400390625
+              }
+            }
+          ],
+          "giver_npc": "Bishop Felkahn",
+          "giver_pos": {
+            "world": 0,
+            "x": 4755.2998046875,
+            "z": 21535.400390625
+          }
+        },
+        {
+          "key": "1-20/highbourne/cleric/L5",
+          "name": "The Poison Sack",
+          "min_level": 5,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "Kill banded kingsnake, return poison sac",
+              "kind": "kill",
+              "npc": "Bishop Felkahn",
+              "pos": {
+                "world": 0,
+                "x": 4755.2998046875,
+                "z": 21535.400390625
+              }
+            }
+          ],
+          "giver_npc": "Bishop Felkahn",
+          "giver_pos": {
+            "world": 0,
+            "x": 4755.2998046875,
+            "z": 21535.400390625
+          }
+        },
+        {
+          "key": "1-20/highbourne/cleric/L7",
+          "name": "The Horn of Silence",
+          "min_level": 7,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "Speak to Dushaun Anju about goblin threat",
+              "kind": "talk",
+              "npc": "Dushaun Anju",
+              "pos": {
+                "world": 0,
+                "x": 4718.7001953125,
+                "z": 21289.19921875
+              }
+            },
+            {
+              "journal": "Hunt for Nubja outside Highbourne's gates. Return the Horn of Silence to Dushaun Anju.",
+              "kind": "talk",
+              "npc": "Dushaun Anju",
+              "pos": {
+                "world": 0,
+                "x": 4718.7001953125,
+                "z": 21289.19921875
+              }
+            }
+          ],
+          "giver_npc": "Bishop Felkahn",
+          "giver_pos": {
+            "world": 0,
+            "x": 4755.2998046875,
+            "z": 21535.400390625
+          }
+        },
+        {
+          "key": "1-20/highbourne/cleric/L10",
+          "name": "Rory Redface's Ring",
+          "min_level": 10,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "Bring 300 tunar to Duke Geoff Melnorn in Hagley",
+              "kind": "give",
+              "npc": "Duke Geoff Melnorn",
+              "pos": {
+                "world": 0,
+                "x": 7096.2001953125,
+                "z": 17016.099609375
+              }
+            }
+          ],
+          "giver_npc": "Bishop Felkahn",
+          "giver_pos": {
+            "world": 0,
+            "x": 4755.2998046875,
+            "z": 21535.400390625
+          }
+        },
+        {
+          "key": "1-20/highbourne/cleric/L13",
+          "name": "The Thieves of Blakedown",
+          "min_level": 13,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "Speak to Lord Yardley in Blakedown about criminals",
+              "kind": "talk",
+              "npc": "Lord Yardley",
+              "pos": {
+                "world": 0,
+                "x": 10851.900390625,
+                "z": 16854.19921875
+              }
+            }
+          ],
+          "giver_npc": "Bishop Felkahn",
+          "giver_pos": {
+            "world": 0,
+            "x": 4755.2998046875,
+            "z": 21535.400390625
+          }
+        }
+      ],
+      "race_name": "erudite",
+      "class_name": "cleric"
+    },
+    "erudite/enchanter": {
+      "race": 8,
+      "class": 12,
+      "quests": [
+        {
+          "key": "1-20/highbourne/enchanter/L1",
+          "name": "The Keeper's Robe",
+          "min_level": 1,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "Get Keeper's Robe from Merchant Hossoj",
+              "kind": "talk",
+              "npc": "Master Delar",
+              "pos": {
+                "world": 0,
+                "x": 4565,
+                "z": 21707.30078125
+              }
+            },
+            {
+              "journal": "Get bound by Spiritmaster Keyston, sign ledger with Coachman Galdah",
+              "kind": "talk",
+              "npc": "Spiritmaster Keyston",
+              "pos": {
+                "world": 0,
+                "x": 4508,
+                "z": 21700.400390625
+              }
+            },
+            {
+              "journal": "Sign ledger with Coachman Galdah on east side",
+              "kind": "talk",
+              "npc": "Coachman Galdah",
+              "pos": {
+                "world": 0,
+                "x": 4858.60009765625,
+                "z": 21458.69921875
+              }
+            },
+            {
+              "journal": "Report completion to Master Delar",
+              "kind": "talk",
+              "npc": "Master Delar",
+              "pos": {
+                "world": 0,
+                "x": 4565,
+                "z": 21707.30078125
+              }
+            }
+          ],
+          "giver_npc": "Master Delar",
+          "giver_pos": {
+            "world": 0,
+            "x": 4565,
+            "z": 21707.30078125
+          }
+        }
+      ],
+      "race_name": "erudite",
+      "class_name": "enchanter"
+    },
+    "erudite/necromancer": {
+      "race": 8,
+      "class": 11,
+      "quests": [
+        {
+          "key": "1-20/highbourne/necromancer/L1",
+          "name": "A Tattered Robe",
+          "min_level": 1,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "Get Tattered Robe from Merchant Shansha",
+              "kind": "talk",
+              "npc": "Retainer Alishai",
+              "pos": {
+                "world": 0,
+                "x": 4689.7998046875,
+                "z": 21692.69921875
+              }
+            }
+          ],
+          "giver_npc": "Retainer Alishai",
+          "giver_pos": {
+            "world": 0,
+            "x": 4689.7998046875,
+            "z": 21692.69921875
+          }
+        },
+        {
+          "key": "1-20/highbourne/necromancer/L2",
+          "name": "Bound to Highbourne",
+          "min_level": 2,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "Visit Spiritmaster Phendar, then Coachman Galdah",
+              "kind": "talk",
+              "npc": "Spiritmaster Phendar",
+              "pos": {
+                "world": 0,
+                "x": 4659,
+                "z": 21706.099609375
+              }
+            },
+            {
+              "journal": "Sign ledger with Coachman Galdah on east side",
+              "kind": "talk"
+            }
+          ],
+          "giver_npc": "Retainer Alishai",
+          "giver_pos": {
+            "world": 0,
+            "x": 4689.7998046875,
+            "z": 21692.69921875
+          }
+        },
+        {
+          "key": "1-20/highbourne/necromancer/L4",
+          "name": "The Staff of Necromancy",
+          "min_level": 4,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "Collect cracked rat claw, leather strip, wooden shaft",
+              "kind": "loot",
+              "npc": "Retainer Alishai",
+              "pos": {
+                "world": 0,
+                "x": 4689.7998046875,
+                "z": 21692.69921875
+              }
+            }
+          ],
+          "giver_npc": "Retainer Alishai",
+          "giver_pos": {
+            "world": 0,
+            "x": 4689.7998046875,
+            "z": 21692.69921875
+          }
+        },
+        {
+          "key": "1-20/highbourne/necromancer/L5",
+          "name": "The Poison Sac",
+          "min_level": 5,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "Kill banded kingsnake, return poison sac",
+              "kind": "kill",
+              "npc": "Duke Morthalis",
+              "pos": {
+                "world": 0,
+                "x": 4691.2998046875,
+                "z": 21710.099609375
+              }
+            }
+          ],
+          "giver_npc": "Duke Morthalis",
+          "giver_pos": {
+            "world": 0,
+            "x": 4691.2998046875,
+            "z": 21710.099609375
+          }
+        },
+        {
+          "key": "1-20/highbourne/necromancer/L7",
+          "name": "The Hollow Lion Fang",
+          "min_level": 7,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "Kill rogue lions, return hollow fang",
+              "kind": "kill"
+            }
+          ],
+          "giver_npc": "Retainer Alishai",
+          "giver_pos": {
+            "world": 0,
+            "x": 4689.7998046875,
+            "z": 21692.69921875
+          }
+        },
+        {
+          "key": "1-20/highbourne/necromancer/L10",
+          "name": "The Traitor Ganron",
+          "min_level": 10,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "Kill skeletal dogs in ruins, return bones",
+              "kind": "kill",
+              "npc": "Retainer Alishai",
+              "pos": {
+                "world": 0,
+                "x": 4689.7998046875,
+                "z": 21692.69921875
+              }
+            },
+            {
+              "journal": "Kill Ganron Blackart in ravines, return necklace",
+              "kind": "kill",
+              "npc": "Ganron Blackart",
+              "pos": {
+                "world": 0,
+                "x": 7017.5,
+                "z": 21125.099609375
+              }
+            }
+          ],
+          "giver_npc": "Retainer Alishai",
+          "giver_pos": {
+            "world": 0,
+            "x": 4689.7998046875,
+            "z": 21692.69921875
+          }
+        },
+        {
+          "key": "live:harvest-gravewort-from-melton-graveyard-at-night",
+          "name": "Harvest gravewort from Melton Graveyard at night",
+          "min_level": 15,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "Harvest gravewort from Melton Graveyard at night",
+              "kind": "talk",
+              "npc": "gravewort",
+              "pos": {
+                "world": 0,
+                "x": 6636.2998046875,
+                "z": 19539.599609375
+              }
+            }
+          ],
+          "giver_npc": "Duke Morthalis",
+          "giver_pos": {
+            "world": 0,
+            "x": 4691.2998046875,
+            "z": 21710.099609375
+          }
+        }
+      ],
+      "race_name": "erudite",
+      "class_name": "necromancer"
+    },
+    "erudite/paladin": {
+      "race": 8,
+      "class": 2,
+      "quests": [
+        {
+          "key": "1-20/highbourne/paladin/L1",
+          "name": "The Recruit Belt",
+          "min_level": 1,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "Purchase a recruit's belt from Merchant Kluesh, then return to Zulan Sunshield.",
+              "kind": "talk",
+              "npc": "Zulan Sunshield",
+              "pos": {
+                "world": 0,
+                "x": 4730.7998046875,
+                "z": 21656.099609375
+              }
+            },
+            {
+              "journal": "Speak to Spiritmaster Helshah on the east side of the city.",
+              "kind": "talk",
+              "npc": "Spiritmaster Helshah",
+              "pos": {
+                "world": 0,
+                "x": 4768.2998046875,
+                "z": 21567
+              }
+            },
+            {
+              "journal": "Speak to Coachman Galdah at the stables, then return to Zulan Sunshield.",
+              "kind": "talk",
+              "npc": "Coachman Galdah",
+              "pos": {
+                "world": 0,
+                "x": 4858.60009765625,
+                "z": 21458.69921875
+              }
+            },
+            {
+              "journal": "Return to Zulan Sunshield in the guild hall.",
+              "kind": "give",
+              "npc": "Zulan Sunshield",
+              "pos": {
+                "world": 0,
+                "x": 4730.7998046875,
+                "z": 21656.099609375
+              }
+            }
+          ],
+          "giver_npc": "Zulan Sunshield",
+          "giver_pos": {
+            "world": 0,
+            "x": 4730.7998046875,
+            "z": 21656.099609375
+          }
+        },
+        {
+          "key": "1-20/highbourne/paladin/L3",
+          "name": "Decaying Rat Bones",
+          "min_level": 3,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "Slay decaying rats and return 1 undead rat bone to Ulana Stillmind.",
+              "kind": "kill",
+              "npc": "Ulana Stillmind",
+              "pos": {
+                "world": 0,
+                "x": 4697.10009765625,
+                "z": 21647.099609375
+              }
+            }
+          ],
+          "giver_npc": "Ulana Stillmind",
+          "giver_pos": {
+            "world": 0,
+            "x": 4697.10009765625,
+            "z": 21647.099609375
+          }
+        },
+        {
+          "key": "1-20/highbourne/paladin/L4",
+          "name": "The Recruit's Shortsword",
+          "min_level": 4,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "Gather beetle leg segment, leather strip, and iron ore for Ulana Stillmind.",
+              "kind": "loot",
+              "npc": "Ulana Stillmind",
+              "pos": {
+                "world": 0,
+                "x": 4697.10009765625,
+                "z": 21647.099609375
+              }
+            }
+          ],
+          "giver_npc": "Ulana Stillmind",
+          "giver_pos": {
+            "world": 0,
+            "x": 4697.10009765625,
+            "z": 21647.099609375
+          }
+        },
+        {
+          "key": "1-20/highbourne/paladin/L5",
+          "name": "The Poison Sac",
+          "min_level": 5,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "Slay a banded kingsnake and return its poison sac to Ulana Stillmind.",
+              "kind": "kill",
+              "npc": "Ulana Stillmind",
+              "pos": {
+                "world": 0,
+                "x": 4697.10009765625,
+                "z": 21647.099609375
+              }
+            }
+          ],
+          "giver_npc": "Ulana Stillmind",
+          "giver_pos": {
+            "world": 0,
+            "x": 4697.10009765625,
+            "z": 21647.099609375
+          }
+        },
+        {
+          "key": "1-20/highbourne/paladin/L7",
+          "name": "The Horn of Silence",
+          "min_level": 7,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "Speak to Dushaun Anju at the city entrance.",
+              "kind": "talk",
+              "npc": "Dushaun Anju",
+              "pos": {
+                "world": 0,
+                "x": 4718.7001953125,
+                "z": 21289.19921875
+              }
+            },
+            {
+              "journal": "Hunt for Nubja outside Highbourne's gates. Return the Horn of Silence to Dushaun Anju.",
+              "kind": "talk",
+              "npc": "Dushaun Anju",
+              "pos": {
+                "world": 0,
+                "x": 4718.7001953125,
+                "z": 21289.19921875
+              }
+            },
+            {
+              "journal": "Report back to Ulana Stillmind.",
+              "kind": "talk",
+              "npc": "Ulana Stillmind",
+              "pos": {
+                "world": 0,
+                "x": 4697.10009765625,
+                "z": 21647.099609375
+              }
+            },
+            {
+              "journal": "Take 300 tunar to Brother Pendle in Hagley, then return to Ulana Stillmind.",
+              "kind": "talk",
+              "npc": "Brother Pendle",
+              "pos": {
+                "world": 0,
+                "x": 6344,
+                "z": 16440.599609375
+              }
+            },
+            {
+              "journal": "Kill bandits north of Hagley until Rory Redface appears. Bring his Gaudy Ring to Brother Pendle.",
+              "kind": "kill",
+              "npc": "Brother Pendle",
+              "pos": {
+                "world": 0,
+                "x": 6344,
+                "z": 16440.599609375
+              }
+            },
+            {
+              "journal": "Return to Ulana Stillmind in Highbourne.",
+              "kind": "give",
+              "npc": "Ulana Stillmind",
+              "pos": {
+                "world": 0,
+                "x": 4697.10009765625,
+                "z": 21647.099609375
+              }
+            },
+            {
+              "journal": "Speak to Lord Yardley in Blakedown about the escaped criminals.",
+              "kind": "talk",
+              "npc": "Lord Yardley",
+              "pos": {
+                "world": 0,
+                "x": 10851.900390625,
+                "z": 16854.19921875
+              }
+            }
+          ],
+          "giver_npc": "Ulana Stillmind",
+          "giver_pos": {
+            "world": 0,
+            "x": 4697.10009765625,
+            "z": 21647.099609375
+          }
+        },
+        {
+          "key": "live:udrik-lazow-in-high-pass-hold-will-pay-for-the-a",
+          "name": "Udrik Lazow in High Pass Hold will pay for th...",
+          "min_level": 15,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "Udrik Lazow in High Pass Hold will pay for the axes, orbs and sashes of pickclaw adept brawlers and adept shamans.",
+              "kind": "talk"
+            }
+          ],
+          "giver_npc": "Udrik Lazow",
+          "giver_pos": {
+            "world": 0,
+            "x": 16993.599609375,
+            "z": 15222.5
+          }
+        }
+      ],
+      "race_name": "erudite",
+      "class_name": "paladin"
+    },
+    "erudite/wizard": {
+      "race": 8,
+      "class": 13,
+      "quests": [
+        {
+          "key": "1-20/highbourne/wizard/L1",
+          "name": "A Crimson Robe",
+          "min_level": 1,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "Get Crimson Robe from Merchant Felicia",
+              "kind": "talk",
+              "npc": "Master Rayne",
+              "pos": {
+                "world": 0,
+                "x": 4191.7998046875,
+                "z": 21513.69921875
+              }
+            },
+            {
+              "journal": "Visit Spiritmaster Kaolo, then Coachman Galdah",
+              "kind": "talk",
+              "npc": "Spiritmaster Kaolo",
+              "pos": {
+                "world": 0,
+                "x": 4192.2998046875,
+                "z": 21540.599609375
+              }
+            },
+            {
+              "journal": "Visit Coachman Galdah, then return to Master Rayne",
+              "kind": "talk",
+              "npc": "Coachman Galdah",
+              "pos": {
+                "world": 0,
+                "x": 4858.60009765625,
+                "z": 21458.69921875
+              }
+            },
+            {
+              "journal": "Report completion to Master Rayne",
+              "kind": "talk"
+            }
+          ],
+          "giver_npc": "Master Rayne",
+          "giver_pos": {
+            "world": 0,
+            "x": 4191.7998046875,
+            "z": 21513.69921875
+          }
+        }
+      ],
+      "race_name": "erudite",
+      "class_name": "wizard"
+    },
+    "human/bard": {
+      "race": 0,
+      "class": 5,
+      "quests": [
+        {
+          "key": "1-20/freeport/bard/L1",
+          "name": "The Beginner's Drum",
+          "min_level": 1,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "You must purchase a raw silk boots from Merchant Dolson, then return to William Corufost.",
+              "kind": "talk",
+              "npc": "William Corufost",
+              "pos": {
+                "world": 0,
+                "x": 25416,
+                "z": 15602
+              }
+            }
+          ],
+          "giver_npc": "William Corufost",
+          "giver_pos": {
+            "world": 0,
+            "x": 25416,
+            "z": 15602
+          }
+        },
+        {
+          "key": "1-20/freeport/bard/L2",
+          "name": "Bound to Freeport",
+          "min_level": 2,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "Go speak to Spiritmaster Imaryn.",
+              "kind": "talk",
+              "npc": "Spiritmaster Imaryn",
+              "pos": {
+                "world": 0,
+                "x": 25187,
+                "z": 15599
+              }
+            }
+          ],
+          "giver_npc": "William Corufost",
+          "giver_pos": {
+            "world": 0,
+            "x": 25416,
+            "z": 15602
+          }
+        },
+        {
+          "key": "1-20/qeynos/bard/L1",
+          "name": "The Guild's Gift",
+          "min_level": 1,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "You must purchase embroidered bracers from Merchant Dorene, then return to Thrush Baird.",
+              "kind": "talk",
+              "npc": "Thrush Baird",
+              "pos": {
+                "world": 0,
+                "x": 4553.7998046875,
+                "z": 17118.900390625
+              }
+            }
+          ],
+          "giver_npc": "Thrush Baird",
+          "giver_pos": {
+            "world": 0,
+            "x": 4553.7998046875,
+            "z": 17118.900390625
+          }
+        }
+      ],
+      "race_name": "human",
+      "class_name": "bard"
+    },
+    "human/enchanter": {
+      "race": 0,
+      "class": 12,
+      "quests": [
+        {
+          "key": "1-20/freeport/enchanter/L2",
+          "name": "Bound to Freeport",
+          "min_level": 2,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "Go speak to Coachman Ronks.",
+              "kind": "talk",
+              "npc": "Coachman Ronks",
+              "pos": {
+                "world": 0,
+                "x": 25273.69921875,
+                "z": 15719.099609375
+              }
+            },
+            {
+              "journal": "Go speak to Azlynn.",
+              "kind": "talk"
+            }
+          ]
+        }
+      ],
+      "race_name": "human",
+      "class_name": "enchanter"
+    },
+    "human/magician": {
+      "race": 0,
+      "class": 10,
+      "quests": [
+        {
+          "key": "1-20/freeport/magician/L2",
+          "name": "Bound to Freeport",
+          "min_level": 2,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "Go speak to Coachman Ronks.",
+              "kind": "talk",
+              "npc": "Coachman Ronks",
+              "pos": {
+                "world": 0,
+                "x": 25273.69921875,
+                "z": 15719.099609375
+              }
+            },
+            {
+              "journal": "Go speak to Malsis.",
+              "kind": "talk"
+            }
+          ]
+        }
+      ],
+      "race_name": "human",
+      "class_name": "magician"
+    },
+    "human/monk": {
+      "race": 0,
+      "class": 4,
+      "quests": [
+        {
+          "key": "1-20/qeynos/monk/L1",
+          "name": "The Guild's Gift",
+          "min_level": 1,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "You must purchase some prayer beads from Merchant Kole, then return to Master T'an Chen.",
+              "kind": "talk",
+              "npc": "Master T`an Chen",
+              "pos": {
+                "world": 0,
+                "x": 5588.7001953125,
+                "z": 17623.5
+              }
+            },
+            {
+              "journal": "Go speak to Spiritmaster Lo.",
+              "kind": "talk",
+              "npc": "Spiritmaster Lo",
+              "pos": {
+                "world": 0,
+                "x": 5660.5,
+                "z": 17586.400390625
+              }
+            },
+            {
+              "journal": "Go speak to Coachman Bilfer.",
+              "kind": "talk",
+              "npc": "Coachman Billfer",
+              "pos": {
+                "world": 0,
+                "x": 4813.39990234375,
+                "z": 17143.5
+              }
+            },
+            {
+              "journal": "Go speak to Master T'an Chen.",
+              "kind": "talk"
+            }
+          ],
+          "giver_npc": "Master T`an Chen",
+          "giver_pos": {
+            "world": 0,
+            "x": 5588.7001953125,
+            "z": 17623.5
+          }
+        }
+      ],
+      "race_name": "human",
+      "class_name": "monk"
+    },
+    "human/necromancer": {
+      "race": 0,
+      "class": 11,
+      "quests": [
+        {
+          "key": "1-20/freeport/necromancer/L3",
+          "name": "Dragonfly Wings",
+          "min_level": 3,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "Return two damaged dragonfly wings to Rathei Slaerin.",
+              "kind": "give",
+              "npc": "Rathei Slaerin",
+              "pos": {
+                "world": 0,
+                "x": 25461.30078125,
+                "z": 15709.599609375
+              }
+            },
+            {
+              "journal": "Buy a plain robe from Yulia and a silk cord from Yesam. Hunt for a sliver of snake meat. Return to Rathei Slaerin.",
+              "kind": "talk",
+              "npc": "Rathei Slaerin",
+              "pos": {
+                "world": 0,
+                "x": 25461.30078125,
+                "z": 15709.599609375
+              }
+            }
+          ]
+        },
+        {
+          "key": "1-20/freeport/necromancer/L5",
+          "name": "The Highwaymen",
+          "min_level": 5,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "Travel west from Freeport to find the highwaymen and retrieve from them the stolen goods. Return to Rathei Slaerin.",
+              "kind": "talk",
+              "npc": "Rathei Slaerin",
+              "pos": {
+                "world": 0,
+                "x": 25461.30078125,
+                "z": 15709.599609375
+              }
+            }
+          ],
+          "giver_npc": "Rathei Slaerin",
+          "giver_pos": {
+            "world": 0,
+            "x": 25461.30078125,
+            "z": 15709.599609375
+          }
+        }
+      ],
+      "race_name": "human",
+      "class_name": "necromancer"
+    },
+    "human/wizard": {
+      "race": 0,
+      "class": 13,
+      "quests": [
+        {
+          "key": "1-20/freeport/wizard/L1",
+          "name": "The Brass Ring",
+          "min_level": 1,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "You must purchase a brass ring from Merchant Yulia, then return to Sivrendesh.",
+              "kind": "talk"
+            }
+          ],
+          "giver_npc": "Sivrendesh",
+          "giver_pos": {
+            "world": 0,
+            "x": 25302.599609375,
+            "z": 15556.099609375
+          }
+        }
+      ],
+      "race_name": "human",
+      "class_name": "wizard"
+    }
+  }
+}
