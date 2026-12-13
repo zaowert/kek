@@ -1078,8 +1078,8 @@
     },
     "Shimmering Portal": {
       "world": 0,
-      "x": 25001.599609375,
-      "z": 8741
+      "x": 5399.7998046875,
+      "z": 21617.599609375
     },
     "Silnea Aesiowe": {
       "world": 0,
@@ -2478,8 +2478,8 @@
     },
     "centipede": {
       "world": 1,
-      "x": 8816.2998046875,
-      "z": 7293.60009765625
+      "x": 8553.7001953125,
+      "z": 6607.89990234375
     },
     "raised villager": {
       "world": 0,
@@ -2605,6 +2605,11 @@
       "world": 0,
       "x": 24997.69921875,
       "z": 8747.599609375
+    },
+    "Keeper Ulhan": {
+      "world": 0,
+      "x": 24970.599609375,
+      "z": 8740.7001953125
     }
   },
   "classes": {
@@ -6064,8 +6069,8 @@
               "npc": "centipede",
               "pos": {
                 "world": 1,
-                "x": 8816.2998046875,
-                "z": 7293.60009765625
+                "x": 8553.7001953125,
+                "z": 6607.89990234375
               }
             }
           ],
@@ -6229,6 +6234,16 @@
             {
               "journal": "Return two sliver of bat meat to Enchanter T'Crit.",
               "kind": "give",
+              "npc": "Enchanter T'Crit",
+              "pos": {
+                "world": 0,
+                "x": 24969.19921875,
+                "z": 8757.7001953125
+              }
+            },
+            {
+              "journal": "Buy cloth yard and spool of common thread from Merchant Kertal. Hunt for 1 fractured firefly thorax. Bring to Enchanter T'Crit.",
+              "kind": "talk",
               "npc": "Enchanter T'Crit",
               "pos": {
                 "world": 0,
