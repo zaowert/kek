@@ -2770,6 +2770,11 @@
       "world": 0,
       "x": 25395.19921875,
       "z": 15797.7998046875
+    },
+    "Counselor Du'Klot": {
+      "world": 0,
+      "x": 25188.599609375,
+      "z": 27224.69921875
     }
   },
   "classes": {
@@ -6541,7 +6546,23 @@
           "steps": [
             {
               "journal": "Speak to Waysender Ti`Thox just south of Blind Fish Tavern to travel to Hazinak. Once there, talk to Counselor Du'Klot.",
-              "kind": "talk"
+              "kind": "talk",
+              "npc": "Counselor Du'Klot",
+              "pos": {
+                "world": 0,
+                "x": 25188.599609375,
+                "z": 27224.69921875
+              }
+            },
+            {
+              "journal": "Return to Dominary K'Jartan with the scroll.",
+              "kind": "give",
+              "npc": "Dominary K'Jartan",
+              "pos": {
+                "world": 0,
+                "x": 25004.5,
+                "z": 8754.099609375
+              }
             }
           ],
           "giver_npc": "Dominary K'Jartan",
