@@ -6111,6 +6111,16 @@
                 "x": 24925.400390625,
                 "z": 9429.400390625
               }
+            },
+            {
+              "journal": "Return to Dominary K'Jartan.",
+              "kind": "give",
+              "npc": "Dominary K'Jartan",
+              "pos": {
+                "world": 0,
+                "x": 25004.5,
+                "z": 8754.099609375
+              }
             }
           ],
           "giver_npc": "Dominary K'Jartan",
