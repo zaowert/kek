@@ -1463,8 +1463,8 @@
     },
     "grass viper": {
       "world": 0,
-      "x": 4688.10009765625,
-      "z": 17086.80078125
+      "x": 24976.5,
+      "z": 9551.2998046875
     },
     "grave rat": {
       "world": 0,
@@ -1478,8 +1478,8 @@
     },
     "hatchling": {
       "world": 0,
-      "x": 19386.69921875,
-      "z": 7003.7998046875
+      "x": 24896,
+      "z": 9478.7998046875
     },
     "hatebone ruffian": {
       "world": 0,
@@ -1608,8 +1608,8 @@
     },
     "sparkflies": {
       "world": 0,
-      "x": 19231.5,
-      "z": 6868.10009765625
+      "x": 24846.19921875,
+      "z": 9299.2001953125
     },
     "spider": {
       "world": 0,
@@ -2478,8 +2478,8 @@
     },
     "centipede": {
       "world": 1,
-      "x": 8553.7001953125,
-      "z": 6607.89990234375
+      "x": 8818.7001953125,
+      "z": 7345.89990234375
     },
     "raised villager": {
       "world": 0,
@@ -6199,8 +6199,8 @@
               "npc": "centipede",
               "pos": {
                 "world": 1,
-                "x": 8553.7001953125,
-                "z": 6607.89990234375
+                "x": 8818.7001953125,
+                "z": 7345.89990234375
               }
             },
             {
@@ -6278,11 +6278,11 @@
             {
               "journal": "Return to Sorceress X'Lottl.",
               "kind": "give",
-              "npc": "Sorceress X'Lottl",
+              "npc": "Wizard S'Kor",
               "pos": {
                 "world": 0,
-                "x": 24968.19921875,
-                "z": 8747.099609375
+                "x": 24965.30078125,
+                "z": 8745.5
               }
             },
             {
@@ -6298,11 +6298,21 @@
             {
               "journal": "Buy a cloth yard and spool of common thread from Merchant Kertal. Hunt for 1 sliver of snake meat. Return to Wizard S'Kor.",
               "kind": "talk",
-              "npc": "Wizard S'Kor",
+              "npc": "Sorceress X'Lottl",
               "pos": {
                 "world": 0,
-                "x": 24965.30078125,
-                "z": 8745.5
+                "x": 24968.19921875,
+                "z": 8747.099609375
+              }
+            },
+            {
+              "journal": "Hunt for a torn fire bat wing found just North of Neriak, in the barren mountains. Return to Sorceress X'Lottl.",
+              "kind": "talk",
+              "npc": "Sorceress X'Lottl",
+              "pos": {
+                "world": 0,
+                "x": 24968.19921875,
+                "z": 8747.099609375
               }
             }
           ],
