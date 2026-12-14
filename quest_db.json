@@ -2473,8 +2473,8 @@
     },
     "Oligan": {
       "world": 1,
-      "x": 8745.7001953125,
-      "z": 7389.39990234375
+      "x": 8714.7998046875,
+      "z": 7307.2001953125
     },
     "centipede": {
       "world": 1,
@@ -2895,6 +2895,11 @@
       "world": 0,
       "x": 25275.69921875,
       "z": 11687.2001953125
+    },
+    "Hobgoblin Vandal": {
+      "world": 1,
+      "x": 8301.2001953125,
+      "z": 7440.2998046875
     }
   },
   "classes": {
@@ -6734,6 +6739,30 @@
             "world": 1,
             "x": 8735.5,
             "z": 7345.10009765625
+          }
+        },
+        {
+          "key": "1-20/oggok/shaman/L13",
+          "name": "The Stolen Stone",
+          "min_level": 13,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "Speak to Bouncer Trod, find hobgoblin vandals",
+              "kind": "talk",
+              "npc": "Hobgoblin Vandal",
+              "pos": {
+                "world": 1,
+                "x": 8301.2001953125,
+                "z": 7440.2998046875
+              }
+            }
+          ],
+          "giver_npc": "Oligan",
+          "giver_pos": {
+            "world": 1,
+            "x": 8713.5,
+            "z": 7308.5
           }
         }
       ],
