@@ -5115,11 +5115,11 @@
             {
               "journal": "You must purchase a Nektulos Buckler from Merchant Diziria, then report to Theologist S'Tai.",
               "kind": "talk",
-              "npc": "Spiritmaster Sharun",
+              "npc": "Theologist S'Tai",
               "pos": {
                 "world": 0,
-                "x": 24831.30078125,
-                "z": 8831.2998046875
+                "x": 24770.19921875,
+                "z": 8814.7998046875
               }
             },
             {
@@ -6873,11 +6873,11 @@
             {
               "journal": "You must purchase a Black Sash from Merchant Kalosk, then report to Dominary K'Jartan.",
               "kind": "talk",
-              "npc": "Dominary K'Jartan",
+              "npc": "Spiritmaster Rendor",
               "pos": {
                 "world": 0,
-                "x": 25004.5,
-                "z": 8754.099609375
+                "x": 24994.599609375,
+                "z": 8786.599609375
               }
             },
             {
