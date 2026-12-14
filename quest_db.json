@@ -7020,5 +7020,9 @@
       "class_name": "enchanter"
     }
   },
-  "vendors": {}
+  "vendors": {
+    "thug's scarf": [
+      "Haltak V'Ghen"
+    ]
+  }
 }
