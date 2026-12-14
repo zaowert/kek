@@ -1418,8 +1418,8 @@
     },
     "desert madman": {
       "world": 0,
-      "x": 25086.80078125,
-      "z": 16740.099609375
+      "x": 24979.19921875,
+      "z": 16656.099609375
     },
     "diseased rat": {
       "world": 0,
@@ -2383,8 +2383,8 @@
     },
     "fungus cockroach": {
       "world": 0,
-      "x": 24277.599609375,
-      "z": 9483.7001953125
+      "x": 24328.19921875,
+      "z": 9502.2001953125
     },
     "ghoul captain": {
       "world": 0,
@@ -2818,8 +2818,8 @@
     },
     "enchanted armor": {
       "world": 0,
-      "x": 24979.5,
-      "z": 8764.2998046875
+      "x": 24965.900390625,
+      "z": 8754.7998046875
     },
     "lizardman outcast": {
       "world": 1,
@@ -6960,11 +6960,11 @@
             {
               "journal": "Jarek N`Toxis wants a pincer and shell from nearby insects. Report your findings back to your master.",
               "kind": "talk",
-              "npc": "Jarek N`Toxis",
+              "npc": "Sorceress X'Lottl",
               "pos": {
                 "world": 0,
-                "x": 24161.5,
-                "z": 9577
+                "x": 24968.19921875,
+                "z": 8747.099609375
               }
             }
           ],
@@ -7168,11 +7168,11 @@
             {
               "journal": "Search for Arzen by traveling north of Dragoon's X`Talin's guardtower.",
               "kind": "talk",
-              "npc": "Arzen",
+              "npc": "Dragoon X'Talin",
               "pos": {
                 "world": 0,
-                "x": 22984.599609375,
-                "z": 8303.2998046875
+                "x": 23005.900390625,
+                "z": 8458
               }
             },
             {
