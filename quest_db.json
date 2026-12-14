@@ -5798,6 +5798,16 @@
                 "x": 24162.30078125,
                 "z": 9576.7998046875
               }
+            },
+            {
+              "journal": "Jarek N`Toxis wants an antenna and shell from nearby insects. Report your findings back to your master.",
+              "kind": "talk",
+              "npc": "Jarek N`Toxis",
+              "pos": {
+                "world": 0,
+                "x": 24161.5,
+                "z": 9577
+              }
             }
           ],
           "giver_npc": "Grand Defiler J'Narus",
