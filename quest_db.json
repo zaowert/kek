@@ -6974,6 +6974,30 @@
             "x": 24968.19921875,
             "z": 8747.099609375
           }
+        },
+        {
+          "key": "1-20/neriak-nektulos/wizard/L13",
+          "name": "Lady Furess's Packages",
+          "min_level": 13,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "Report to Lady Furess U'Dedne at the House U'Dedne.",
+              "kind": "talk",
+              "npc": "Lady Furess U'Dedne",
+              "pos": {
+                "world": 0,
+                "x": 25103.69921875,
+                "z": 8765.900390625
+              }
+            }
+          ],
+          "giver_npc": "Sorceress X'Lottl",
+          "giver_pos": {
+            "world": 0,
+            "x": 24968.19921875,
+            "z": 8747.099609375
+          }
         }
       ],
       "race_name": "dark_elf",
