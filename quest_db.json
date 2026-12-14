@@ -1078,8 +1078,8 @@
     },
     "Shimmering Portal": {
       "world": 0,
-      "x": 25001.599609375,
-      "z": 8741
+      "x": 5399.7998046875,
+      "z": 21617.599609375
     },
     "Silnea Aesiowe": {
       "world": 0,
@@ -2383,8 +2383,8 @@
     },
     "fungus cockroach": {
       "world": 0,
-      "x": 24328.19921875,
-      "z": 9502.2001953125
+      "x": 24277.599609375,
+      "z": 9483.7001953125
     },
     "ghoul captain": {
       "world": 0,
@@ -2818,8 +2818,8 @@
     },
     "enchanted armor": {
       "world": 0,
-      "x": 24965.900390625,
-      "z": 8754.7998046875
+      "x": 24979.5,
+      "z": 8764.2998046875
     },
     "lizardman outcast": {
       "world": 1,
@@ -7168,11 +7168,11 @@
             {
               "journal": "Search for Arzen by traveling north of Dragoon's X`Talin's guardtower.",
               "kind": "talk",
-              "npc": "Dragoon X'Talin",
+              "npc": "Arzen",
               "pos": {
                 "world": 0,
-                "x": 23005.900390625,
-                "z": 8458
+                "x": 22984.599609375,
+                "z": 8303.2998046875
               }
             },
             {
