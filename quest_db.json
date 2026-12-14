@@ -6868,11 +6868,11 @@
             {
               "journal": "You must purchase a Black Sash from Merchant Kalosk, then report to Dominary K'Jartan.",
               "kind": "talk",
-              "npc": "Dominary K'Jartan",
+              "npc": "Spiritmaster Rendor",
               "pos": {
                 "world": 0,
-                "x": 25004.5,
-                "z": 8754.099609375
+                "x": 24994.599609375,
+                "z": 8786.599609375
               }
             },
             {
@@ -7023,6 +7023,9 @@
   "vendors": {
     "thug's scarf": [
       "Haltak V'Ghen"
+    ],
+    "black sash": [
+      "Merchant Kalosk"
     ]
   }
 }
