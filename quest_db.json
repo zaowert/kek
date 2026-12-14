@@ -6960,11 +6960,11 @@
             {
               "journal": "Jarek N`Toxis wants a pincer and shell from nearby insects. Report your findings back to your master.",
               "kind": "talk",
-              "npc": "Jarek N`Toxis",
+              "npc": "Sorceress X'Lottl",
               "pos": {
                 "world": 0,
-                "x": 24161.5,
-                "z": 9577
+                "x": 24968.19921875,
+                "z": 8747.099609375
               }
             }
           ],
