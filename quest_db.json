@@ -2875,6 +2875,11 @@
       "world": 0,
       "x": 24770.5,
       "z": 8813
+    },
+    "Commander Nothard": {
+      "world": 0,
+      "x": 25482.599609375,
+      "z": 15547
     }
   },
   "classes": {
@@ -6686,6 +6691,16 @@
                 "world": 1,
                 "x": 8274.599609375,
                 "z": 7595.89990234375
+              }
+            },
+            {
+              "journal": "Deliver message to Commander Nothard in Freeport",
+              "kind": "give",
+              "npc": "Commander Nothard",
+              "pos": {
+                "world": 0,
+                "x": 25482.599609375,
+                "z": 15547
               }
             }
           ],
