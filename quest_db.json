@@ -7094,6 +7094,16 @@
             {
               "journal": "Head north along the river Saren. Find the manned watchtower on the river's north side. Speak to Dragoon X`Talin.",
               "kind": "talk",
+              "npc": "Dragoon X'Talin",
+              "pos": {
+                "world": 0,
+                "x": 23005.900390625,
+                "z": 8458
+              }
+            },
+            {
+              "journal": "Slay the undead rats at the unmanned guard tower. Return an undead sigil to Dragoon X`Talin.",
+              "kind": "kill",
               "npc": "Dragoon X`Talin",
               "pos": {
                 "world": 0,
