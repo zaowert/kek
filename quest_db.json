@@ -5115,11 +5115,11 @@
             {
               "journal": "You must purchase a Nektulos Buckler from Merchant Diziria, then report to Theologist S'Tai.",
               "kind": "talk",
-              "npc": "Theologist S'Tai",
+              "npc": "Spiritmaster Sharun",
               "pos": {
                 "world": 0,
-                "x": 24770.19921875,
-                "z": 8814.7998046875
+                "x": 24831.30078125,
+                "z": 8831.2998046875
               }
             },
             {
@@ -7034,6 +7034,9 @@
     ],
     "pledging stone": [
       "Merchant Perex"
+    ],
+    "nektulos buckler": [
+      "Merchant Diziria"
     ]
   }
 }
