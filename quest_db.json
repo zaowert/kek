@@ -1078,8 +1078,8 @@
     },
     "Shimmering Portal": {
       "world": 0,
-      "x": 5399.7998046875,
-      "z": 21617.599609375
+      "x": 25001.599609375,
+      "z": 8741
     },
     "Silnea Aesiowe": {
       "world": 0,
@@ -6960,11 +6960,11 @@
             {
               "journal": "Jarek N`Toxis wants a pincer and shell from nearby insects. Report your findings back to your master.",
               "kind": "talk",
-              "npc": "Sorceress X'Lottl",
+              "npc": "Jarek N`Toxis",
               "pos": {
                 "world": 0,
-                "x": 24968.19921875,
-                "z": 8747.099609375
+                "x": 24161.5,
+                "z": 9577
               }
             }
           ],
