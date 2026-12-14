@@ -2900,6 +2900,11 @@
       "world": 1,
       "x": 8301.2001953125,
       "z": 7440.2998046875
+    },
+    "Courier B'Malin": {
+      "world": 0,
+      "x": 23954,
+      "z": 8613.099609375
     }
   },
   "classes": {
@@ -7094,11 +7099,11 @@
             {
               "journal": "Head north along the river Saren. Find the manned watchtower on the river's north side. Speak to Dragoon X`Talin.",
               "kind": "talk",
-              "npc": "Dragoon X'Talin",
+              "npc": "Dragoon X`Talin",
               "pos": {
                 "world": 0,
-                "x": 23005.900390625,
-                "z": 8458
+                "x": 23002.5,
+                "z": 8457.2998046875
               }
             },
             {
