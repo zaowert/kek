@@ -1077,9 +1077,9 @@
       "z": 21691.900390625
     },
     "Shimmering Portal": {
-      "world": 1,
-      "x": 8790.900390625,
-      "z": 7289.60009765625
+      "world": 0,
+      "x": 5399.7998046875,
+      "z": 21617.599609375
     },
     "Silnea Aesiowe": {
       "world": 0,
@@ -2473,8 +2473,8 @@
     },
     "Oligan": {
       "world": 1,
-      "x": 8714.7998046875,
-      "z": 7307.2001953125
+      "x": 8745.7001953125,
+      "z": 7389.39990234375
     },
     "centipede": {
       "world": 1,
@@ -6915,6 +6915,16 @@
                 "world": 0,
                 "x": 24162.30078125,
                 "z": 9576.7998046875
+              }
+            },
+            {
+              "journal": "Jarek N`Toxis wants a pincer and shell from nearby insects. Report your findings back to your master.",
+              "kind": "talk",
+              "npc": "Jarek N`Toxis",
+              "pos": {
+                "world": 0,
+                "x": 24161.5,
+                "z": 9577
               }
             }
           ],
