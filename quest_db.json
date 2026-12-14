@@ -7120,6 +7120,16 @@
                 "x": 23002.5,
                 "z": 8457.2998046875
               }
+            },
+            {
+              "journal": "Search for Arzen by traveling north of Dragoon's X`Talin's guardtower.",
+              "kind": "talk",
+              "npc": "Arzen",
+              "pos": {
+                "world": 0,
+                "x": 22984.599609375,
+                "z": 8303.2998046875
+              }
             }
           ],
           "giver_npc": "Dominary K'Jartan",
