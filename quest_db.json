@@ -7124,11 +7124,21 @@
             {
               "journal": "Search for Arzen by traveling north of Dragoon's X`Talin's guardtower.",
               "kind": "talk",
-              "npc": "Arzen",
+              "npc": "Dragoon X'Talin",
               "pos": {
                 "world": 0,
-                "x": 22984.599609375,
-                "z": 8303.2998046875
+                "x": 23005.900390625,
+                "z": 8458
+              }
+            },
+            {
+              "journal": "Return the page of Arzen's journal to Dominary K'Jartan.",
+              "kind": "give",
+              "npc": "Dominary K'Jartan",
+              "pos": {
+                "world": 0,
+                "x": 25004.5,
+                "z": 8754.099609375
               }
             }
           ],
