@@ -1077,9 +1077,9 @@
       "z": 21691.900390625
     },
     "Shimmering Portal": {
-      "world": 0,
-      "x": 5399.7998046875,
-      "z": 21617.599609375
+      "world": 1,
+      "x": 8790.900390625,
+      "z": 7289.60009765625
     },
     "Silnea Aesiowe": {
       "world": 0,
@@ -6716,6 +6716,16 @@
                 "world": 0,
                 "x": 25482.599609375,
                 "z": 15547
+              }
+            },
+            {
+              "journal": "Message delivered, return to Gunthak with reply.",
+              "kind": "talk",
+              "npc": "Gunthak",
+              "pos": {
+                "world": 1,
+                "x": 8735.5,
+                "z": 7345.10009765625
               }
             }
           ],
