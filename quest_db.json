@@ -1077,9 +1077,9 @@
       "z": 21691.900390625
     },
     "Shimmering Portal": {
-      "world": 0,
-      "x": 5399.7998046875,
-      "z": 21617.599609375
+      "world": 1,
+      "x": 8790.900390625,
+      "z": 7289.60009765625
     },
     "Silnea Aesiowe": {
       "world": 0,
@@ -2473,8 +2473,8 @@
     },
     "Oligan": {
       "world": 1,
-      "x": 8745.7001953125,
-      "z": 7389.39990234375
+      "x": 8714.7998046875,
+      "z": 7307.2001953125
     },
     "centipede": {
       "world": 1,
@@ -2910,6 +2910,11 @@
       "world": 0,
       "x": 23960.599609375,
       "z": 8660.099609375
+    },
+    "Bouncer Trod": {
+      "world": 1,
+      "x": 8582,
+      "z": 6696.89990234375
     }
   },
   "classes": {
@@ -7124,11 +7129,11 @@
             {
               "journal": "Search for Arzen by traveling north of Dragoon's X`Talin's guardtower.",
               "kind": "talk",
-              "npc": "Dragoon X'Talin",
+              "npc": "Arzen",
               "pos": {
                 "world": 0,
-                "x": 23005.900390625,
-                "z": 8458
+                "x": 22984.599609375,
+                "z": 8303.2998046875
               }
             },
             {
