@@ -2913,8 +2913,8 @@
     },
     "Bouncer Trod": {
       "world": 1,
-      "x": 8582,
-      "z": 6696.89990234375
+      "x": 8588.099609375,
+      "z": 6692.60009765625
     }
   },
   "classes": {
@@ -6775,11 +6775,21 @@
             {
               "journal": "Speak to Bouncer Trod, find hobgoblin vandals",
               "kind": "talk",
-              "npc": "Hobgoblin Vandal",
+              "npc": "Bouncer Trod",
               "pos": {
                 "world": 1,
-                "x": 8301.2001953125,
-                "z": 7440.2998046875
+                "x": 8589.7001953125,
+                "z": 6692.89990234375
+              }
+            },
+            {
+              "journal": "Find Hobgoblins, take what they stole back to Oligan.",
+              "kind": "talk",
+              "npc": "Oligan",
+              "pos": {
+                "world": 1,
+                "x": 8714.7998046875,
+                "z": 7307.2001953125
               }
             }
           ],
