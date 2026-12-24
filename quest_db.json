@@ -5584,11 +5584,11 @@
             {
               "journal": "Kill Jolin Tofeph at the top of the tower near the coachman in Muniel's Tea Garden.",
               "kind": "kill",
-              "npc": "Muniel",
+              "npc": "Jolin Tofeph",
               "pos": {
                 "world": 0,
-                "x": 23430.900390625,
-                "z": 19607.19921875
+                "x": 23324.099609375,
+                "z": 19671.599609375
               }
             }
           ],
