@@ -2930,6 +2930,11 @@
       "world": 0,
       "x": 23324.099609375,
       "z": 19671.599609375
+    },
+    "sand rider": {
+      "world": 0,
+      "x": 21893,
+      "z": 18541.900390625
     }
   },
   "classes": {
@@ -5584,11 +5589,11 @@
             {
               "journal": "Kill Jolin Tofeph at the top of the tower near the coachman in Muniel's Tea Garden.",
               "kind": "kill",
-              "npc": "Jolin Tofeph",
+              "npc": "Muniel",
               "pos": {
                 "world": 0,
-                "x": 23324.099609375,
-                "z": 19671.599609375
+                "x": 23430.900390625,
+                "z": 19607.19921875
               }
             }
           ],
