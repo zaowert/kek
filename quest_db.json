@@ -2938,13 +2938,13 @@
     },
     "Deathfist champion": {
       "world": 0,
-      "x": 21306.099609375,
-      "z": 18836.30078125
+      "x": 21424.19921875,
+      "z": 18756.5
     },
     "Deathfist cleric": {
       "world": 0,
-      "x": 21321.900390625,
-      "z": 18829.599609375
+      "x": 21315.400390625,
+      "z": 18830.400390625
     },
     "Deathfist prophet": {
       "world": 0,
@@ -5604,11 +5604,11 @@
             {
               "journal": "Kill Jolin Tofeph at the top of the tower near the coachman in Muniel's Tea Garden.",
               "kind": "kill",
-              "npc": "Muniel",
+              "npc": "Jolin Tofeph",
               "pos": {
                 "world": 0,
-                "x": 23430.900390625,
-                "z": 19607.19921875
+                "x": 23324.099609375,
+                "z": 19671.599609375
               }
             }
           ],
