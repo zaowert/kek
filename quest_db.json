@@ -4701,11 +4701,11 @@
             {
               "journal": "Slay decaying rats and return 1 undead rat bone to Ulana Stillmind.",
               "kind": "kill",
-              "npc": "decaying rat",
+              "npc": "Ulana Stillmind",
               "pos": {
                 "world": 0,
-                "x": 5167.5,
-                "z": 21193.30078125
+                "x": 4697.10009765625,
+                "z": 21647.099609375
               }
             }
           ],
