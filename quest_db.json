@@ -2393,8 +2393,8 @@
     },
     "ghoul servant": {
       "world": 0,
-      "x": 24633.400390625,
-      "z": 8825.5
+      "x": 24641.099609375,
+      "z": 8841.900390625
     },
     "giant beetle": {
       "world": 0,
@@ -6234,6 +6234,16 @@
                 "world": 0,
                 "x": 24925.400390625,
                 "z": 9429.400390625
+              }
+            },
+            {
+              "journal": "Return to Zethril Do'Vexis.",
+              "kind": "give",
+              "npc": "Zethril Do'Vexis",
+              "pos": {
+                "world": 0,
+                "x": 24664.80078125,
+                "z": 8838.5
               }
             }
           ],
