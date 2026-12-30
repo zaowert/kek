@@ -2950,6 +2950,11 @@
       "world": 0,
       "x": 21308.30078125,
       "z": 18836.099609375
+    },
+    "Spiritmaster Jolan": {
+      "world": 0,
+      "x": 4493.39990234375,
+      "z": 17069.900390625
     }
   },
   "classes": {
@@ -4961,6 +4966,30 @@
                 "world": 0,
                 "x": 4553.7998046875,
                 "z": 17118.900390625
+              }
+            }
+          ],
+          "giver_npc": "Thrush Baird",
+          "giver_pos": {
+            "world": 0,
+            "x": 4553.7998046875,
+            "z": 17118.900390625
+          }
+        },
+        {
+          "key": "1-20/qeynos/bard/L2",
+          "name": "The Spiritmaster and the Coachman",
+          "min_level": 2,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "Go speak to Spiritmaster Jolan.",
+              "kind": "talk",
+              "npc": "Spiritmaster Jolan",
+              "pos": {
+                "world": 0,
+                "x": 4493.39990234375,
+                "z": 17069.900390625
               }
             }
           ],
@@ -7250,6 +7279,9 @@
     ],
     "nektulos buckler": [
       "Merchant Diziria"
+    ],
+    "embroidered bracers": [
+      "Merchant Dorene"
     ]
   }
 }
