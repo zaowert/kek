@@ -6228,7 +6228,13 @@
             },
             {
               "journal": "Go speak to Coachman Lothi.",
-              "kind": "talk"
+              "kind": "talk",
+              "npc": "Coachman Lothi",
+              "pos": {
+                "world": 0,
+                "x": 24925.400390625,
+                "z": 9429.400390625
+              }
             }
           ],
           "giver_npc": "Zethril Do'Vexis",
