@@ -2960,6 +2960,11 @@
       "world": 0,
       "x": 4466.39990234375,
       "z": 17076.099609375
+    },
+    "Trench the blade": {
+      "world": 0,
+      "x": 4460.7001953125,
+      "z": 17075.099609375
     }
   },
   "classes": {
@@ -7280,6 +7285,38 @@
       ],
       "race_name": "dark_elf",
       "class_name": "enchanter"
+    },
+    "human/rogue": {
+      "race": 0,
+      "class": 6,
+      "quests": [
+        {
+          "key": "1-20/qeynos/rogue/L1",
+          "name": "The Guild's Gift",
+          "min_level": 1,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "You must purchase a cutpurse shoes from Merchant Biggs, then return to Snyde Cragsmear.",
+              "kind": "talk",
+              "npc": "Snyde Cragsmear",
+              "pos": {
+                "world": 0,
+                "x": 4466.39990234375,
+                "z": 17076.099609375
+              }
+            }
+          ],
+          "giver_npc": "Snyde Cragsmear",
+          "giver_pos": {
+            "world": 0,
+            "x": 4466.39990234375,
+            "z": 17076.099609375
+          }
+        }
+      ],
+      "race_name": "human",
+      "class_name": "rogue"
     }
   },
   "vendors": {
