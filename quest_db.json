@@ -5396,7 +5396,13 @@
           "steps": [
             {
               "journal": "Speak to Waysender Ti`Thox just south of Blind Fish Tavern to travel to Hazinak. Once there, talk to Denouncer R'Noxt.",
-              "kind": "talk"
+              "kind": "talk",
+              "npc": "Denouncer R'Noxt",
+              "pos": {
+                "world": 0,
+                "x": 25213.19921875,
+                "z": 27171.5
+              }
             }
           ],
           "giver_npc": "Theologist S'Tai",
