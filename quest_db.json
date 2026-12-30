@@ -2393,8 +2393,8 @@
     },
     "ghoul servant": {
       "world": 0,
-      "x": 24633.400390625,
-      "z": 8825.5
+      "x": 24641.099609375,
+      "z": 8841.900390625
     },
     "giant beetle": {
       "world": 0,
@@ -7407,6 +7407,9 @@
     ],
     "iron ore": [
       "Merchant Rokar"
+    ],
+    "bone bracers": [
+      "Merchant Perex"
     ]
   }
 }
