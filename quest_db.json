@@ -4996,6 +4996,16 @@
                 "x": 4493.39990234375,
                 "z": 17069.900390625
               }
+            },
+            {
+              "journal": "Go speak to Coachman Billfer.",
+              "kind": "talk",
+              "npc": "Coachman Billfer",
+              "pos": {
+                "world": 0,
+                "x": 4813.39990234375,
+                "z": 17143.5
+              }
             }
           ],
           "giver_npc": "Thrush Baird",
