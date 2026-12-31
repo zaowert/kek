@@ -1373,8 +1373,8 @@
     },
     "banded kingsnake": {
       "world": 0,
-      "x": 5271.89990234375,
-      "z": 20990.80078125
+      "x": 4804.10009765625,
+      "z": 20708.19921875
     },
     "bandit": {
       "world": 0,
@@ -1503,8 +1503,8 @@
     },
     "large bat": {
       "world": 0,
-      "x": 24498.099609375,
-      "z": 15943.2001953125
+      "x": 19631.19921875,
+      "z": 6297.2001953125
     },
     "large rat": {
       "world": 0,
@@ -1513,8 +1513,8 @@
     },
     "large spider": {
       "world": 0,
-      "x": 24507.80078125,
-      "z": 15906.900390625
+      "x": 4690.2001953125,
+      "z": 20441
     },
     "lioness cub": {
       "world": 0,
@@ -1618,8 +1618,8 @@
     },
     "spike beetle": {
       "world": 0,
-      "x": 4592.89990234375,
-      "z": 21072.099609375
+      "x": 4616.5,
+      "z": 21019.599609375
     },
     "sunbaked rock": {
       "world": 0,
@@ -2968,8 +2968,8 @@
     },
     "decaying rat": {
       "world": 0,
-      "x": 4705.89990234375,
-      "z": 21082.900390625
+      "x": 5167.5,
+      "z": 21193.30078125
     },
     "ant worker": {
       "world": 0,
@@ -3298,8 +3298,8 @@
     },
     "drakeflies": {
       "world": 0,
-      "x": 4702.7998046875,
-      "z": 21089.80078125
+      "x": 4723.2001953125,
+      "z": 21084.69921875
     },
     "Smithy Wella": {
       "world": 0,
@@ -4542,11 +4542,11 @@
             {
               "journal": "Get Silversun Ring from Merchant Kluesh",
               "kind": "talk",
-              "npc": "Merchant Kluesh",
+              "npc": "Arch Bishop Erah",
               "pos": {
                 "world": 0,
-                "x": 4706.5,
-                "z": 21570.80078125
+                "x": 4730.7998046875,
+                "z": 21600.80078125
               }
             }
           ],
@@ -4658,11 +4658,11 @@
             {
               "journal": "Kill banded kingsnake, return poison sac",
               "kind": "kill",
-              "npc": "Bishop Felkahn",
+              "npc": "banded kingsnake",
               "pos": {
                 "world": 0,
-                "x": 4755.2998046875,
-                "z": 21535.400390625
+                "x": 4804.10009765625,
+                "z": 20708.19921875
               }
             }
           ],
@@ -5072,11 +5072,11 @@
             {
               "journal": "Slay decaying rats and return 1 undead rat bone to Ulana Stillmind.",
               "kind": "kill",
-              "npc": "decaying rat",
+              "npc": "Ulana Stillmind",
               "pos": {
                 "world": 0,
-                "x": 4705.89990234375,
-                "z": 21082.900390625
+                "x": 4697.10009765625,
+                "z": 21647.099609375
               }
             }
           ],
@@ -5120,11 +5120,11 @@
             {
               "journal": "Slay a banded kingsnake and return its poison sac to Ulana Stillmind.",
               "kind": "kill",
-              "npc": "banded kingsnake",
+              "npc": "Ulana Stillmind",
               "pos": {
                 "world": 0,
-                "x": 5271.89990234375,
-                "z": 20990.80078125
+                "x": 4697.10009765625,
+                "z": 21647.099609375
               }
             }
           ],
