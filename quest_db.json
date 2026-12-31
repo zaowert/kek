@@ -5706,6 +5706,16 @@
                 "x": 25103.400390625,
                 "z": 8773.7001953125
               }
+            },
+            {
+              "journal": "You will find Tharn at the Pilgrim's Inn west of Freeport, along the trade road. Return any item of value to Denouncer V'Thoth.",
+              "kind": "talk",
+              "npc": "Denouncer V'Thoth",
+              "pos": {
+                "world": 0,
+                "x": 24791.099609375,
+                "z": 8810.900390625
+              }
             }
           ],
           "giver_npc": "Denouncer V'Thoth",
@@ -6196,11 +6206,11 @@
             {
               "journal": "Speak to Waysender Abodai to return to Neriak.",
               "kind": "talk",
-              "npc": "Lady Furess U'Dedne",
+              "npc": "Waysender Abodai",
               "pos": {
                 "world": 0,
-                "x": 25103.69921875,
-                "z": 8765.900390625
+                "x": 25405.400390625,
+                "z": 15781
               }
             },
             {
@@ -7362,11 +7372,11 @@
             {
               "journal": "Speak to Waysender Abodai to return to Neriak.",
               "kind": "talk",
-              "npc": "Waysender Abodai",
+              "npc": "Lady Furess U'Dedne",
               "pos": {
                 "world": 0,
-                "x": 25405.400390625,
-                "z": 15781
+                "x": 25103.69921875,
+                "z": 8765.900390625
               }
             },
             {
