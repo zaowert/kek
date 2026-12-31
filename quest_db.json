@@ -468,8 +468,8 @@
     },
     "Hurtems": {
       "world": 0,
-      "x": 25314.69921875,
-      "z": 15753
+      "x": 25314.099609375,
+      "z": 15739.099609375
     },
     "Indoran Veshiue": {
       "world": 0,
@@ -1393,8 +1393,8 @@
     },
     "crab": {
       "world": 0,
-      "x": 25136,
-      "z": 16702
+      "x": 25170.900390625,
+      "z": 16598.19921875
     },
     "cracktooth matron": {
       "world": 0,
@@ -3100,6 +3100,11 @@
       "world": 0,
       "x": 24513.5,
       "z": 9643.2998046875
+    },
+    "Guard Duzth": {
+      "world": 0,
+      "x": 25039,
+      "z": 9483.2998046875
     }
   },
   "classes": {
@@ -7167,22 +7172,22 @@
             },
             {
               "journal": "Hunt crabs near Grobb and retrieve two crab legs for Chef Blignart.",
-              "kind": "talk",
-              "npc": "Chef Blignart",
+              "kind": "kill",
+              "npc": "crab",
               "pos": {
                 "world": 0,
-                "x": 25300.30078125,
-                "z": 31564.19921875
+                "x": 25170.900390625,
+                "z": 16598.19921875
               }
             },
             {
               "journal": "Ask Waysender Zapgit to send yoo back to Neriak.",
               "kind": "talk",
-              "npc": "Waysender Zapgit",
+              "npc": "Sorceress X'Lottl",
               "pos": {
                 "world": 0,
-                "x": 25436.30078125,
-                "z": 31347.30078125
+                "x": 24968.19921875,
+                "z": 8747.099609375
               }
             }
           ],
