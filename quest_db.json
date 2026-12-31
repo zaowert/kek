@@ -1383,8 +1383,8 @@
     },
     "bat": {
       "world": 0,
-      "x": 4674.60009765625,
-      "z": 17163.900390625
+      "x": 19254.80078125,
+      "z": 6793.7998046875
     },
     "blue-ribboned snake": {
       "world": 0,
@@ -1648,8 +1648,8 @@
     },
     "young badger": {
       "world": 0,
-      "x": 4602.5,
-      "z": 17060.400390625
+      "x": 4685.60009765625,
+      "z": 17085.599609375
     },
     "young lion": {
       "world": 0,
@@ -2968,8 +2968,8 @@
     },
     "decaying rat": {
       "world": 0,
-      "x": 5167.5,
-      "z": 21193.30078125
+      "x": 4580.2001953125,
+      "z": 21037.5
     },
     "ant worker": {
       "world": 0,
@@ -5036,11 +5036,11 @@
             {
               "journal": "Slay decaying rats and return 1 undead rat bone to Ulana Stillmind.",
               "kind": "kill",
-              "npc": "Ulana Stillmind",
+              "npc": "decaying rat",
               "pos": {
                 "world": 0,
-                "x": 4697.10009765625,
-                "z": 21647.099609375
+                "x": 4580.2001953125,
+                "z": 21037.5
               }
             }
           ],
