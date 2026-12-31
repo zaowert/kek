@@ -1418,8 +1418,8 @@
     },
     "desert madman": {
       "world": 0,
-      "x": 25097.69921875,
-      "z": 16686.5
+      "x": 25139,
+      "z": 16764.599609375
     },
     "diseased rat": {
       "world": 0,
@@ -1468,8 +1468,8 @@
     },
     "grave rat": {
       "world": 0,
-      "x": 24154.30078125,
-      "z": 16507
+      "x": 24357.400390625,
+      "z": 17710.900390625
     },
     "gravewort": {
       "world": 0,
@@ -3215,6 +3215,11 @@
       "world": 0,
       "x": 23431.19921875,
       "z": 19601
+    },
+    "tame crocodile": {
+      "world": 0,
+      "x": 25510,
+      "z": 17430.80078125
     }
   },
   "classes": {
@@ -6251,11 +6256,11 @@
             {
               "journal": "Speak to Waysender Abodai to return to Neriak.",
               "kind": "talk",
-              "npc": "Waysender Abodai",
+              "npc": "Lady Furess U'Dedne",
               "pos": {
                 "world": 0,
-                "x": 25405.400390625,
-                "z": 15781
+                "x": 25103.69921875,
+                "z": 8765.900390625
               }
             },
             {
@@ -6291,11 +6296,11 @@
             {
               "journal": "Speak to Waysender Abodai to return back to Lady U'Dedne.",
               "kind": "talk",
-              "npc": "Waysender Abodai",
+              "npc": "Lady Furess U'Dedne",
               "pos": {
                 "world": 0,
-                "x": 25405.400390625,
-                "z": 15781
+                "x": 25103.69921875,
+                "z": 8765.900390625
               }
             },
             {
@@ -7457,11 +7462,11 @@
             {
               "journal": "Speak to Waysender Abodai to return to Neriak.",
               "kind": "talk",
-              "npc": "Lady Furess U'Dedne",
+              "npc": "Waysender Abodai",
               "pos": {
                 "world": 0,
-                "x": 25103.69921875,
-                "z": 8765.900390625
+                "x": 25405.400390625,
+                "z": 15781
               }
             },
             {
@@ -7511,11 +7516,11 @@
             {
               "journal": "Speak to Waysender Abodai to return back to Lady U'Dedne.",
               "kind": "talk",
-              "npc": "Lady Furess U'Dedne",
+              "npc": "Waysender Abodai",
               "pos": {
                 "world": 0,
-                "x": 25103.69921875,
-                "z": 8765.900390625
+                "x": 25405.400390625,
+                "z": 15781
               }
             },
             {
@@ -7759,11 +7764,11 @@
             {
               "journal": "Go to the Double Daggers Inn (NE of main hall) and speak with the owner, Forgun E`Phet, who is on the inn's main floor.",
               "kind": "reach",
-              "npc": "Forgun E'Phet",
+              "npc": "Forgun E`Phet",
               "pos": {
                 "world": 0,
                 "x": 25315.599609375,
-                "z": 8735.400390625
+                "z": 8735.5
               }
             },
             {
