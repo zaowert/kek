@@ -6211,11 +6211,11 @@
             {
               "journal": "Speak to Waysender Abodai to return to Neriak.",
               "kind": "talk",
-              "npc": "Lady Furess U'Dedne",
+              "npc": "Waysender Abodai",
               "pos": {
                 "world": 0,
-                "x": 25103.69921875,
-                "z": 8765.900390625
+                "x": 25405.400390625,
+                "z": 15781
               }
             },
             {
@@ -7377,11 +7377,11 @@
             {
               "journal": "Speak to Waysender Abodai to return to Neriak.",
               "kind": "talk",
-              "npc": "Waysender Abodai",
+              "npc": "Lady Furess U'Dedne",
               "pos": {
                 "world": 0,
-                "x": 25405.400390625,
-                "z": 15781
+                "x": 25103.69921875,
+                "z": 8765.900390625
               }
             },
             {
@@ -7393,6 +7393,10 @@
                 "x": 25236.400390625,
                 "z": 8464.099609375
               }
+            },
+            {
+              "journal": "Wait in the red hut near Dragoon V'Ghen's tower. Retrieve Lady U'Dedne's special package from Velraen and return it to her.",
+              "kind": "talk"
             }
           ],
           "giver_npc": "Sorceress X'Lottl",
