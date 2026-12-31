@@ -7558,11 +7558,11 @@
             {
               "journal": "Go to the Double Daggers Inn (NE of main hall) and speak with the owner, Forgun E`Phet, who is on the inn's main floor.",
               "kind": "reach",
-              "npc": "Forgun E`Phet",
+              "npc": "Forgun E'Phet",
               "pos": {
                 "world": 0,
                 "x": 25315.599609375,
-                "z": 8735.5
+                "z": 8735.400390625
               }
             },
             {
@@ -7578,6 +7578,16 @@
             {
               "journal": "Return to Durinex U'Dedne.",
               "kind": "give",
+              "npc": "Durinex U'Dedne",
+              "pos": {
+                "world": 0,
+                "x": 25103.400390625,
+                "z": 8773.7001953125
+              }
+            },
+            {
+              "journal": "Purchase the Sea of Chains book from Merchant Gilgash in Freeport. Take the book to Durinex U'Dedne.",
+              "kind": "talk",
               "npc": "Durinex U'Dedne",
               "pos": {
                 "world": 0,
