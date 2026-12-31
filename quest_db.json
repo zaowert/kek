@@ -468,8 +468,8 @@
     },
     "Hurtems": {
       "world": 0,
-      "x": 25314.69921875,
-      "z": 15753
+      "x": 25314.099609375,
+      "z": 15739.099609375
     },
     "Indoran Veshiue": {
       "world": 0,
@@ -1393,8 +1393,8 @@
     },
     "crab": {
       "world": 0,
-      "x": 25136,
-      "z": 16702
+      "x": 25154.80078125,
+      "z": 16676
     },
     "cracktooth matron": {
       "world": 0,
@@ -2048,8 +2048,8 @@
     },
     "Nasehir wizard": {
       "world": 0,
-      "x": 24361.80078125,
-      "z": 16258.400390625
+      "x": 24327.19921875,
+      "z": 16185.7001953125
     },
     "Necromancer D'Unarr": {
       "world": 0,
@@ -2353,8 +2353,8 @@
     },
     "dark elf raider": {
       "world": 0,
-      "x": 25272.5,
-      "z": 9796.099609375
+      "x": 25332,
+      "z": 9775.400390625
     },
     "darkclaw crab": {
       "world": 0,
@@ -2383,8 +2383,8 @@
     },
     "fungus cockroach": {
       "world": 0,
-      "x": 24277.599609375,
-      "z": 9483.7001953125
+      "x": 24308.80078125,
+      "z": 9449.7001953125
     },
     "ghoul captain": {
       "world": 0,
@@ -2523,8 +2523,8 @@
     },
     "Stone Golem": {
       "world": 0,
-      "x": 25005.5,
-      "z": 8755.099609375
+      "x": 25004.599609375,
+      "z": 8757.099609375
     },
     "Dominary K'Jartan": {
       "world": 0,
@@ -3083,8 +3083,8 @@
     },
     "cave minnow": {
       "world": 0,
-      "x": 25130.400390625,
-      "z": 8943.7998046875
+      "x": 25117.5,
+      "z": 8954.5
     },
     "Ehalk T'Mak": {
       "world": 0,
@@ -7212,22 +7212,22 @@
             },
             {
               "journal": "Hunt crabs near Grobb and retrieve two crab legs for Chef Blignart.",
-              "kind": "talk",
-              "npc": "Chef Blignart",
+              "kind": "kill",
+              "npc": "crab",
               "pos": {
                 "world": 0,
-                "x": 25300.30078125,
-                "z": 31564.19921875
+                "x": 25170.900390625,
+                "z": 16598.19921875
               }
             },
             {
               "journal": "Ask Waysender Zapgit to send yoo back to Neriak.",
               "kind": "talk",
-              "npc": "Waysender Zapgit",
+              "npc": "Sorceress X'Lottl",
               "pos": {
                 "world": 0,
-                "x": 25436.30078125,
-                "z": 31347.30078125
+                "x": 24968.19921875,
+                "z": 8747.099609375
               }
             }
           ],
@@ -7445,11 +7445,11 @@
             {
               "journal": "Head north along the river Saren. Find the manned watchtower on the river's north side. Speak to Dragoon X`Talin.",
               "kind": "talk",
-              "npc": "Dragoon X'Talin",
+              "npc": "Dragoon X`Talin",
               "pos": {
                 "world": 0,
-                "x": 23005.900390625,
-                "z": 8458
+                "x": 23002.5,
+                "z": 8457.2998046875
               }
             },
             {
