@@ -4497,11 +4497,11 @@
             {
               "journal": "Get Silversun Ring from Merchant Kluesh",
               "kind": "talk",
-              "npc": "Arch Bishop Erah",
+              "npc": "Merchant Kluesh",
               "pos": {
                 "world": 0,
-                "x": 4730.7998046875,
-                "z": 21600.80078125
+                "x": 4706.5,
+                "z": 21570.80078125
               }
             }
           ],
@@ -5021,11 +5021,11 @@
             {
               "journal": "Slay decaying rats and return 1 undead rat bone to Ulana Stillmind.",
               "kind": "kill",
-              "npc": "Ulana Stillmind",
+              "npc": "decaying rat",
               "pos": {
                 "world": 0,
-                "x": 4697.10009765625,
-                "z": 21647.099609375
+                "x": 5167.5,
+                "z": 21193.30078125
               }
             }
           ],
