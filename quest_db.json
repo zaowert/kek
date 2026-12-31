@@ -3225,6 +3225,11 @@
       "world": 0,
       "x": 4465.89990234375,
       "z": 17072.19921875
+    },
+    "Crow Darkstride": {
+      "world": 0,
+      "x": 4461.5,
+      "z": 17081.69921875
     }
   },
   "classes": {
@@ -4427,11 +4432,11 @@
             {
               "journal": "Get Silversun Ring from Merchant Kluesh",
               "kind": "talk",
-              "npc": "Arch Bishop Erah",
+              "npc": "Merchant Kluesh",
               "pos": {
                 "world": 0,
-                "x": 4730.7998046875,
-                "z": 21600.80078125
+                "x": 4706.5,
+                "z": 21570.80078125
               }
             }
           ],
