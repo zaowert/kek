@@ -3290,6 +3290,11 @@
       "world": 0,
       "x": 4463.2998046875,
       "z": 17101.099609375
+    },
+    "Merchant Haster": {
+      "world": 0,
+      "x": 4432.10009765625,
+      "z": 17162.80078125
     }
   },
   "classes": {
@@ -8013,6 +8018,30 @@
                 "world": 0,
                 "x": 4461.5,
                 "z": 17081.69921875
+              }
+            }
+          ],
+          "giver_npc": "Crow Darkstride",
+          "giver_pos": {
+            "world": 0,
+            "x": 4461.5,
+            "z": 17081.69921875
+          }
+        },
+        {
+          "key": "1-20/qeynos/rogue/L4",
+          "name": "An Ivory Dirk",
+          "min_level": 4,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "Buy an ivory from Merchant Haster and a bar of iron ore from Smithy Wella, hunt for a drained poison sac and return to Crow.",
+              "kind": "talk",
+              "npc": "Merchant Haster",
+              "pos": {
+                "world": 0,
+                "x": 4432.10009765625,
+                "z": 17162.80078125
               }
             }
           ],
