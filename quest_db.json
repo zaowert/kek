@@ -1508,8 +1508,8 @@
     },
     "large rat": {
       "world": 0,
-      "x": 4651.39990234375,
-      "z": 16974.599609375
+      "x": 4718.10009765625,
+      "z": 21098.69921875
     },
     "large spider": {
       "world": 0,
@@ -5414,11 +5414,35 @@
             {
               "journal": "Buy 1 leather strip from Tailor Nissa. Buy 1 iron ore from Smithy Wella. Hunt for 1 shredded badger hide. See Jenny Sweethy.",
               "kind": "talk",
-              "npc": "Smithy Wella",
+              "npc": "Jenny Sweethy",
               "pos": {
                 "world": 0,
-                "x": 4277.39990234375,
-                "z": 17229.80078125
+                "x": 4557.39990234375,
+                "z": 17092.80078125
+              }
+            }
+          ],
+          "giver_npc": "Jenny Sweethy",
+          "giver_pos": {
+            "world": 0,
+            "x": 4557.39990234375,
+            "z": 17092.80078125
+          }
+        },
+        {
+          "key": "1-20/qeynos/bard/L5",
+          "name": "A Muddy Paw",
+          "min_level": 5,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "Obtain a muddy paw. Darkpaw gnolls are north of the fields of Qeynos. Return to Jenny Sweethy.",
+              "kind": "loot",
+              "npc": "Jenny Sweethy",
+              "pos": {
+                "world": 0,
+                "x": 4557.39990234375,
+                "z": 17092.80078125
               }
             }
           ],
@@ -8076,11 +8100,11 @@
             {
               "journal": "Buy an ivory from Merchant Haster and a bar of iron ore from Smithy Wella, hunt for a drained poison sac and return to Crow.",
               "kind": "talk",
-              "npc": "Crow Darkstride",
+              "npc": "Merchant Haster",
               "pos": {
                 "world": 0,
-                "x": 4461.5,
-                "z": 17081.69921875
+                "x": 4432.10009765625,
+                "z": 17162.80078125
               }
             }
           ],
