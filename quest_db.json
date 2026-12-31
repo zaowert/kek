@@ -468,8 +468,8 @@
     },
     "Hurtems": {
       "world": 0,
-      "x": 25339.80078125,
-      "z": 15751.2998046875
+      "x": 25314.099609375,
+      "z": 15739.099609375
     },
     "Indoran Veshiue": {
       "world": 0,
@@ -1393,8 +1393,8 @@
     },
     "crab": {
       "world": 0,
-      "x": 25136,
-      "z": 16702
+      "x": 25154.80078125,
+      "z": 16676
     },
     "cracktooth matron": {
       "world": 0,
@@ -2048,8 +2048,8 @@
     },
     "Nasehir wizard": {
       "world": 0,
-      "x": 24361.80078125,
-      "z": 16258.400390625
+      "x": 24327.19921875,
+      "z": 16185.7001953125
     },
     "Necromancer D'Unarr": {
       "world": 0,
@@ -3083,8 +3083,8 @@
     },
     "cave minnow": {
       "world": 0,
-      "x": 25130.400390625,
-      "z": 8943.7998046875
+      "x": 25117.5,
+      "z": 8954.5
     },
     "Ehalk T'Mak": {
       "world": 0,
@@ -5532,11 +5532,11 @@
             {
               "journal": "Speak to Dockmaster D'Eleth to return to Freeport, then Waysender Abodai to return to Neriak. Return to Theologist S'Tai.",
               "kind": "talk",
-              "npc": "Theologist S'Tai",
+              "npc": "Dockmaster D'Eleth",
               "pos": {
                 "world": 0,
-                "x": 24770.19921875,
-                "z": 8814.7998046875
+                "x": 25296.5,
+                "z": 27248.099609375
               }
             }
           ],
@@ -7197,22 +7197,22 @@
             },
             {
               "journal": "Hunt crabs near Grobb and retrieve two crab legs for Chef Blignart.",
-              "kind": "talk",
-              "npc": "Chef Blignart",
+              "kind": "kill",
+              "npc": "crab",
               "pos": {
                 "world": 0,
-                "x": 25300.30078125,
-                "z": 31564.19921875
+                "x": 25170.900390625,
+                "z": 16598.19921875
               }
             },
             {
               "journal": "Ask Waysender Zapgit to send yoo back to Neriak.",
               "kind": "talk",
-              "npc": "Waysender Zapgit",
+              "npc": "Sorceress X'Lottl",
               "pos": {
                 "world": 0,
-                "x": 25436.30078125,
-                "z": 31347.30078125
+                "x": 24968.19921875,
+                "z": 8747.099609375
               }
             }
           ],
