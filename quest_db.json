@@ -3280,6 +3280,16 @@
       "world": 0,
       "x": 4650,
       "z": 17179.80078125
+    },
+    "Merchant Donder": {
+      "world": 0,
+      "x": 4468.5,
+      "z": 17072.19921875
+    },
+    "Merchant Hitch": {
+      "world": 0,
+      "x": 4463.2998046875,
+      "z": 17101.099609375
     }
   },
   "classes": {
@@ -7963,6 +7973,30 @@
             "world": 0,
             "x": 4466.39990234375,
             "z": 17076.099609375
+          }
+        },
+        {
+          "key": "1-20/qeynos/rogue/L3",
+          "name": "A Test of Strength",
+          "min_level": 3,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "Return two smashed badger eyes to Crow Darkstride.",
+              "kind": "give",
+              "npc": "Crow Darkstride",
+              "pos": {
+                "world": 0,
+                "x": 4461.5,
+                "z": 17081.69921875
+              }
+            }
+          ],
+          "giver_npc": "Crow Darkstride",
+          "giver_pos": {
+            "world": 0,
+            "x": 4461.5,
+            "z": 17081.69921875
           }
         }
       ],
