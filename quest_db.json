@@ -1418,8 +1418,8 @@
     },
     "desert madman": {
       "world": 0,
-      "x": 24966.19921875,
-      "z": 16773.19921875
+      "x": 25097.69921875,
+      "z": 16686.5
     },
     "diseased rat": {
       "world": 0,
@@ -1468,8 +1468,8 @@
     },
     "grave rat": {
       "world": 0,
-      "x": 24357.400390625,
-      "z": 17710.900390625
+      "x": 24154.30078125,
+      "z": 16507
     },
     "gravewort": {
       "world": 0,
@@ -6241,11 +6241,11 @@
             {
               "journal": "Speak to Waysender Abodai to return to Neriak.",
               "kind": "talk",
-              "npc": "Lady Furess U'Dedne",
+              "npc": "Waysender Abodai",
               "pos": {
                 "world": 0,
-                "x": 25103.69921875,
-                "z": 8765.900390625
+                "x": 25405.400390625,
+                "z": 15781
               }
             },
             {
@@ -7447,11 +7447,11 @@
             {
               "journal": "Speak to Waysender Abodai to return to Neriak.",
               "kind": "talk",
-              "npc": "Waysender Abodai",
+              "npc": "Lady Furess U'Dedne",
               "pos": {
                 "world": 0,
-                "x": 25405.400390625,
-                "z": 15781
+                "x": 25103.69921875,
+                "z": 8765.900390625
               }
             },
             {
@@ -7789,11 +7789,11 @@
             {
               "journal": "You will find Efram at the Pilgrim's Inn west of Freeport, along the trade road. Return Dominary K'Jartan's item of value.",
               "kind": "talk",
-              "npc": "Dominary K'Jartan",
+              "npc": "Efram",
               "pos": {
                 "world": 0,
-                "x": 25004.5,
-                "z": 8754.099609375
+                "x": 23407.5,
+                "z": 14475.7001953125
               }
             }
           ],
