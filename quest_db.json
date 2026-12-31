@@ -8299,6 +8299,16 @@
                 "x": 6126.39990234375,
                 "z": 16455.900390625
               }
+            },
+            {
+              "journal": "Deliver the note from Dilana to Snyde Cragsmear.",
+              "kind": "give",
+              "npc": "Dilana",
+              "pos": {
+                "world": 0,
+                "x": 6126.39990234375,
+                "z": 16455.900390625
+              }
             }
           ],
           "giver_npc": "Snyde Cragsmear",
