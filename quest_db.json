@@ -4432,11 +4432,11 @@
             {
               "journal": "Get Silversun Ring from Merchant Kluesh",
               "kind": "talk",
-              "npc": "Arch Bishop Erah",
+              "npc": "Merchant Kluesh",
               "pos": {
                 "world": 0,
-                "x": 4730.7998046875,
-                "z": 21600.80078125
+                "x": 4706.5,
+                "z": 21570.80078125
               }
             }
           ],
