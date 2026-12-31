@@ -1393,8 +1393,8 @@
     },
     "crab": {
       "world": 0,
-      "x": 25152.5,
-      "z": 16674.900390625
+      "x": 25098.19921875,
+      "z": 16743.69921875
     },
     "cracktooth matron": {
       "world": 0,
@@ -2348,8 +2348,8 @@
     },
     "crow": {
       "world": 0,
-      "x": 25188,
-      "z": 9716.5
+      "x": 25017.30078125,
+      "z": 9535.099609375
     },
     "dark elf raider": {
       "world": 0,
@@ -2383,8 +2383,8 @@
     },
     "fungus cockroach": {
       "world": 0,
-      "x": 24387.900390625,
-      "z": 9564.2001953125
+      "x": 24277.599609375,
+      "z": 9483.7001953125
     },
     "ghoul captain": {
       "world": 0,
@@ -2743,8 +2743,8 @@
     },
     "wolf cub": {
       "world": 0,
-      "x": 24760.099609375,
-      "z": 8933.7998046875
+      "x": 25110.80078125,
+      "z": 8949.400390625
     },
     "Coachman Nioclas": {
       "world": 0,
@@ -3013,8 +3013,8 @@
     },
     "raven": {
       "world": 0,
-      "x": 24618.5,
-      "z": 9589.2998046875
+      "x": 25144,
+      "z": 9729.099609375
     },
     "Tobin Gristlewick": {
       "world": 0,
@@ -5527,11 +5527,11 @@
             {
               "journal": "Speak to Dockmaster D'Eleth to return to Freeport, then Waysender Abodai to return to Neriak. Return to Theologist S'Tai.",
               "kind": "talk",
-              "npc": "Dockmaster D'Eleth",
+              "npc": "Theologist S'Tai",
               "pos": {
                 "world": 0,
-                "x": 25296.5,
-                "z": 27248.099609375
+                "x": 24770.19921875,
+                "z": 8814.7998046875
               }
             }
           ],
