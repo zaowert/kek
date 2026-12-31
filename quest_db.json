@@ -5360,6 +5360,30 @@
             "x": 4553.7998046875,
             "z": 17118.900390625
           }
+        },
+        {
+          "key": "1-20/qeynos/bard/L3",
+          "name": "A Test of Strength",
+          "min_level": 3,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "Return two cracked firebeetle mandibles to Jenny Sweethy.",
+              "kind": "give",
+              "npc": "Jenny Sweethy",
+              "pos": {
+                "world": 0,
+                "x": 4557.39990234375,
+                "z": 17092.80078125
+              }
+            }
+          ],
+          "giver_npc": "Jenny Sweethy",
+          "giver_pos": {
+            "world": 0,
+            "x": 4557.39990234375,
+            "z": 17092.80078125
+          }
         }
       ],
       "race_name": "human",
