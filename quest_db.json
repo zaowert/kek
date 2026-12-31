@@ -5519,6 +5519,16 @@
                 "x": 4821.7001953125,
                 "z": 17139.19921875
               }
+            },
+            {
+              "journal": "Take a note back to Jenny Sweethy.",
+              "kind": "talk",
+              "npc": "Jenny Sweethy",
+              "pos": {
+                "world": 0,
+                "x": 4557.39990234375,
+                "z": 17092.80078125
+              }
             }
           ],
           "giver_npc": "Jenny Sweethy",
