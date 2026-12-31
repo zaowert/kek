@@ -2393,8 +2393,8 @@
     },
     "ghoul servant": {
       "world": 0,
-      "x": 24651.80078125,
-      "z": 8844
+      "x": 24633.400390625,
+      "z": 8843.2001953125
     },
     "giant beetle": {
       "world": 0,
@@ -5532,11 +5532,11 @@
             {
               "journal": "Speak to Dockmaster D'Eleth to return to Freeport, then Waysender Abodai to return to Neriak. Return to Theologist S'Tai.",
               "kind": "talk",
-              "npc": "Theologist S'Tai",
+              "npc": "Dockmaster D'Eleth",
               "pos": {
                 "world": 0,
-                "x": 24770.19921875,
-                "z": 8814.7998046875
+                "x": 25296.5,
+                "z": 27248.099609375
               }
             }
           ],
