@@ -6185,7 +6185,23 @@
             },
             {
               "journal": "Speak to Waysender Ti`Thox for a teleport to Freeport. Purchase an antique bracelet, then report to Nalzik.",
-              "kind": "talk"
+              "kind": "talk",
+              "npc": "Nalzik P'Thek",
+              "pos": {
+                "world": 0,
+                "x": 25461.80078125,
+                "z": 15700.099609375
+              }
+            },
+            {
+              "journal": "Speak to Waysender Abodai to return to Neriak.",
+              "kind": "talk",
+              "npc": "Waysender Abodai",
+              "pos": {
+                "world": 0,
+                "x": 25405.400390625,
+                "z": 15781
+              }
             }
           ],
           "giver_npc": "Grand Defiler J'Narus",
@@ -7574,11 +7590,11 @@
             {
               "journal": "Go to the Double Daggers Inn (NE of main hall) and speak with the owner, Forgun E`Phet, who is on the inn's main floor.",
               "kind": "reach",
-              "npc": "Forgun E'Phet",
+              "npc": "Forgun E`Phet",
               "pos": {
                 "world": 0,
                 "x": 25315.599609375,
-                "z": 8735.400390625
+                "z": 8735.5
               }
             },
             {
