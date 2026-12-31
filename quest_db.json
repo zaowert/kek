@@ -468,8 +468,8 @@
     },
     "Hurtems": {
       "world": 0,
-      "x": 25314.099609375,
-      "z": 15739.099609375
+      "x": 25314.69921875,
+      "z": 15753
     },
     "Indoran Veshiue": {
       "world": 0,
@@ -1393,8 +1393,8 @@
     },
     "crab": {
       "world": 0,
-      "x": 25170.900390625,
-      "z": 16598.19921875
+      "x": 25136,
+      "z": 16702
     },
     "cracktooth matron": {
       "world": 0,
@@ -7157,12 +7157,12 @@
             },
             {
               "journal": "Hunt crabs near Grobb and retrieve two crab legs for Chef Blignart.",
-              "kind": "kill",
-              "npc": "crab",
+              "kind": "talk",
+              "npc": "Chef Blignart",
               "pos": {
                 "world": 0,
-                "x": 25170.900390625,
-                "z": 16598.19921875
+                "x": 25300.30078125,
+                "z": 31564.19921875
               }
             },
             {
