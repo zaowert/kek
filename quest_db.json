@@ -3230,6 +3230,11 @@
       "world": 0,
       "x": 4461.5,
       "z": 17081.69921875
+    },
+    "Lars Crumb": {
+      "world": 0,
+      "x": 4468.5,
+      "z": 17075.80078125
     }
   },
   "classes": {
@@ -7852,6 +7857,34 @@
                 "x": 4466.39990234375,
                 "z": 17076.099609375
               }
+            }
+          ],
+          "giver_npc": "Snyde Cragsmear",
+          "giver_pos": {
+            "world": 0,
+            "x": 4466.39990234375,
+            "z": 17076.099609375
+          }
+        },
+        {
+          "key": "1-20/qeynos/rogue/L2",
+          "name": "The Spiritmaster and the Coachman",
+          "min_level": 2,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "Go speak to Spiritmaster Jolan.",
+              "kind": "talk",
+              "npc": "Spiritmaster Jolan",
+              "pos": {
+                "world": 0,
+                "x": 4493.39990234375,
+                "z": 17069.900390625
+              }
+            },
+            {
+              "journal": "Go speak to Coachman Bilfer.",
+              "kind": "talk"
             }
           ],
           "giver_npc": "Snyde Cragsmear",
