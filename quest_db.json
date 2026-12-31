@@ -3220,6 +3220,11 @@
       "world": 0,
       "x": 25498.400390625,
       "z": 17436.400390625
+    },
+    "Merchant Biggs": {
+      "world": 0,
+      "x": 4465.89990234375,
+      "z": 17072.19921875
     }
   },
   "classes": {
@@ -7904,6 +7909,9 @@
     ],
     "sea of chains": [
       "Merchant Gilgash"
+    ],
+    "cutpurse shoes": [
+      "Merchant Biggs"
     ]
   }
 }
