@@ -468,8 +468,8 @@
     },
     "Hurtems": {
       "world": 0,
-      "x": 25339.80078125,
-      "z": 15751.2998046875
+      "x": 25314.69921875,
+      "z": 15753
     },
     "Indoran Veshiue": {
       "world": 0,
@@ -5537,11 +5537,11 @@
             {
               "journal": "Speak to Dockmaster D'Eleth to return to Freeport, then Waysender Abodai to return to Neriak. Return to Theologist S'Tai.",
               "kind": "talk",
-              "npc": "Theologist S'Tai",
+              "npc": "Dockmaster D'Eleth",
               "pos": {
                 "world": 0,
-                "x": 24770.19921875,
-                "z": 8814.7998046875
+                "x": 25296.5,
+                "z": 27248.099609375
               }
             }
           ],
@@ -7445,11 +7445,11 @@
             {
               "journal": "Head north along the river Saren. Find the manned watchtower on the river's north side. Speak to Dragoon X`Talin.",
               "kind": "talk",
-              "npc": "Dragoon X`Talin",
+              "npc": "Dragoon X'Talin",
               "pos": {
                 "world": 0,
-                "x": 23002.5,
-                "z": 8457.2998046875
+                "x": 23005.900390625,
+                "z": 8458
               }
             },
             {
