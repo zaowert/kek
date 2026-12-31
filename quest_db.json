@@ -5567,7 +5567,13 @@
             },
             {
               "journal": "Speak to Shiol'Anara in the northeast tree of Surefall Glade",
-              "kind": "talk"
+              "kind": "talk",
+              "npc": "Shiol Anara",
+              "pos": {
+                "world": 0,
+                "x": 9390.2001953125,
+                "z": 12554.2001953125
+              }
             }
           ],
           "giver_npc": "Jenny Sweethy",
