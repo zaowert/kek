@@ -5537,11 +5537,11 @@
             {
               "journal": "Speak to Dockmaster D'Eleth to return to Freeport, then Waysender Abodai to return to Neriak. Return to Theologist S'Tai.",
               "kind": "talk",
-              "npc": "Dockmaster D'Eleth",
+              "npc": "Theologist S'Tai",
               "pos": {
                 "world": 0,
-                "x": 25296.5,
-                "z": 27248.099609375
+                "x": 24770.19921875,
+                "z": 8814.7998046875
               }
             }
           ],
