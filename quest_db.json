@@ -8286,8 +8286,18 @@
               "npc": "Dilana",
               "pos": {
                 "world": 0,
-                "x": 6121.5,
-                "z": 16450.19921875
+                "x": 6126.39990234375,
+                "z": 16455.900390625
+              }
+            },
+            {
+              "journal": "Retrieve a mystic gem from the moat of Hagley Keep. Beware the piranhas. Return it to Dilana.",
+              "kind": "talk",
+              "npc": "Dilana",
+              "pos": {
+                "world": 0,
+                "x": 6126.39990234375,
+                "z": 16455.900390625
               }
             }
           ],
