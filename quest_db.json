@@ -1373,8 +1373,8 @@
     },
     "banded kingsnake": {
       "world": 0,
-      "x": 4804.10009765625,
-      "z": 20708.19921875
+      "x": 5271.89990234375,
+      "z": 20990.80078125
     },
     "bandit": {
       "world": 0,
@@ -1383,8 +1383,8 @@
     },
     "bat": {
       "world": 0,
-      "x": 4674.60009765625,
-      "z": 17163.900390625
+      "x": 19254.80078125,
+      "z": 6793.7998046875
     },
     "blue-ribboned snake": {
       "world": 0,
@@ -1618,8 +1618,8 @@
     },
     "spike beetle": {
       "world": 0,
-      "x": 4616.5,
-      "z": 21019.599609375
+      "x": 4592.89990234375,
+      "z": 21072.099609375
     },
     "sunbaked rock": {
       "world": 0,
@@ -1648,8 +1648,8 @@
     },
     "young badger": {
       "world": 0,
-      "x": 4602.5,
-      "z": 17060.400390625
+      "x": 4685.60009765625,
+      "z": 17085.599609375
     },
     "young lion": {
       "world": 0,
@@ -2968,8 +2968,8 @@
     },
     "decaying rat": {
       "world": 0,
-      "x": 5167.5,
-      "z": 21193.30078125
+      "x": 4705.89990234375,
+      "z": 21082.900390625
     },
     "ant worker": {
       "world": 0,
@@ -3298,8 +3298,8 @@
     },
     "drakeflies": {
       "world": 0,
-      "x": 4723.2001953125,
-      "z": 21084.69921875
+      "x": 4702.7998046875,
+      "z": 21089.80078125
     },
     "Smithy Wella": {
       "world": 0,
@@ -5067,11 +5067,11 @@
             {
               "journal": "Slay decaying rats and return 1 undead rat bone to Ulana Stillmind.",
               "kind": "kill",
-              "npc": "Ulana Stillmind",
+              "npc": "decaying rat",
               "pos": {
                 "world": 0,
-                "x": 4697.10009765625,
-                "z": 21647.099609375
+                "x": 4705.89990234375,
+                "z": 21082.900390625
               }
             }
           ],
@@ -5115,11 +5115,11 @@
             {
               "journal": "Slay a banded kingsnake and return its poison sac to Ulana Stillmind.",
               "kind": "kill",
-              "npc": "Ulana Stillmind",
+              "npc": "banded kingsnake",
               "pos": {
                 "world": 0,
-                "x": 4697.10009765625,
-                "z": 21647.099609375
+                "x": 5271.89990234375,
+                "z": 20990.80078125
               }
             }
           ],
@@ -5445,11 +5445,11 @@
             {
               "journal": "Buy 1 leather strip from Tailor Nissa. Buy 1 iron ore from Smithy Wella. Hunt for 1 shredded badger hide. See Jenny Sweethy.",
               "kind": "talk",
-              "npc": "Jenny Sweethy",
+              "npc": "Smithy Wella",
               "pos": {
                 "world": 0,
-                "x": 4557.39990234375,
-                "z": 17092.80078125
+                "x": 4277.39990234375,
+                "z": 17229.80078125
               }
             }
           ],
