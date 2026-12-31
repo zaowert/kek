@@ -3300,6 +3300,11 @@
       "world": 0,
       "x": 4723.2001953125,
       "z": 21084.69921875
+    },
+    "Smithy Wella": {
+      "world": 0,
+      "x": 4277.39990234375,
+      "z": 17229.80078125
     }
   },
   "classes": {
@@ -5385,6 +5390,30 @@
                 "world": 0,
                 "x": 4557.39990234375,
                 "z": 17092.80078125
+              }
+            }
+          ],
+          "giver_npc": "Jenny Sweethy",
+          "giver_pos": {
+            "world": 0,
+            "x": 4557.39990234375,
+            "z": 17092.80078125
+          }
+        },
+        {
+          "key": "1-20/qeynos/bard/L4",
+          "name": "A Troupe Foil",
+          "min_level": 4,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "Buy 1 leather strip from Tailor Nissa. Buy 1 iron ore from Smithy Wella. Hunt for 1 shredded badger hide. See Jenny Sweethy.",
+              "kind": "talk",
+              "npc": "Smithy Wella",
+              "pos": {
+                "world": 0,
+                "x": 4277.39990234375,
+                "z": 17229.80078125
               }
             }
           ],
