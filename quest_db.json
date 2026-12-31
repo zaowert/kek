@@ -1618,8 +1618,8 @@
     },
     "spike beetle": {
       "world": 0,
-      "x": 4616.5,
-      "z": 21019.599609375
+      "x": 4592.89990234375,
+      "z": 21072.099609375
     },
     "sunbaked rock": {
       "world": 0,
@@ -2968,8 +2968,8 @@
     },
     "decaying rat": {
       "world": 0,
-      "x": 5167.5,
-      "z": 21193.30078125
+      "x": 4705.89990234375,
+      "z": 21082.900390625
     },
     "ant worker": {
       "world": 0,
@@ -3298,8 +3298,8 @@
     },
     "drakeflies": {
       "world": 0,
-      "x": 4723.2001953125,
-      "z": 21084.69921875
+      "x": 4702.7998046875,
+      "z": 21089.80078125
     },
     "Smithy Wella": {
       "world": 0,
@@ -4532,11 +4532,11 @@
             {
               "journal": "Get Silversun Ring from Merchant Kluesh",
               "kind": "talk",
-              "npc": "Arch Bishop Erah",
+              "npc": "Merchant Kluesh",
               "pos": {
                 "world": 0,
-                "x": 4730.7998046875,
-                "z": 21600.80078125
+                "x": 4706.5,
+                "z": 21570.80078125
               }
             }
           ],
@@ -5062,11 +5062,11 @@
             {
               "journal": "Slay decaying rats and return 1 undead rat bone to Ulana Stillmind.",
               "kind": "kill",
-              "npc": "Ulana Stillmind",
+              "npc": "decaying rat",
               "pos": {
                 "world": 0,
-                "x": 4697.10009765625,
-                "z": 21647.099609375
+                "x": 4705.89990234375,
+                "z": 21082.900390625
               }
             }
           ],
