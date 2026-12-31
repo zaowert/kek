@@ -3240,6 +3240,21 @@
       "world": 0,
       "x": 25506.80078125,
       "z": 15726
+    },
+    "Agent Wilkenson": {
+      "world": 0,
+      "x": 25502.69921875,
+      "z": 15782.400390625
+    },
+    "Pole Merchant Sarresh": {
+      "world": 0,
+      "x": 25505.80078125,
+      "z": 15737.7998046875
+    },
+    "Tacklemaster Ferdinan": {
+      "world": 0,
+      "x": 25506,
+      "z": 15732.5
     }
   },
   "classes": {
