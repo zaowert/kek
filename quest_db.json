@@ -3185,6 +3185,11 @@
       "world": 0,
       "x": 23410.099609375,
       "z": 14463.7998046875
+    },
+    "Leelak Hk'Arr": {
+      "world": 0,
+      "x": 25168.5,
+      "z": 8889.2998046875
     }
   },
   "classes": {
@@ -6221,11 +6226,11 @@
             {
               "journal": "Speak to Waysender Abodai to return to Neriak.",
               "kind": "talk",
-              "npc": "Lady Furess U'Dedne",
+              "npc": "Waysender Abodai",
               "pos": {
                 "world": 0,
-                "x": 25103.69921875,
-                "z": 8765.900390625
+                "x": 25405.400390625,
+                "z": 15781
               }
             },
             {
@@ -7427,11 +7432,11 @@
             {
               "journal": "Speak to Waysender Abodai to return to Neriak.",
               "kind": "talk",
-              "npc": "Waysender Abodai",
+              "npc": "Lady Furess U'Dedne",
               "pos": {
                 "world": 0,
-                "x": 25405.400390625,
-                "z": 15781
+                "x": 25103.69921875,
+                "z": 8765.900390625
               }
             },
             {
@@ -7769,11 +7774,11 @@
             {
               "journal": "You will find Efram at the Pilgrim's Inn west of Freeport, along the trade road. Return Dominary K'Jartan's item of value.",
               "kind": "talk",
-              "npc": "Dominary K'Jartan",
+              "npc": "Efram",
               "pos": {
                 "world": 0,
-                "x": 25004.5,
-                "z": 8754.099609375
+                "x": 23407.5,
+                "z": 14475.7001953125
               }
             }
           ],
