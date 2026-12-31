@@ -1368,8 +1368,8 @@
     },
     "ant harvester": {
       "world": 0,
-      "x": 24643.30078125,
-      "z": 15748
+      "x": 24637.900390625,
+      "z": 15918.2001953125
     },
     "banded kingsnake": {
       "world": 0,
@@ -1383,8 +1383,8 @@
     },
     "bat": {
       "world": 0,
-      "x": 19254.80078125,
-      "z": 6793.7998046875
+      "x": 4674.60009765625,
+      "z": 17163.900390625
     },
     "blue-ribboned snake": {
       "world": 0,
@@ -1648,8 +1648,8 @@
     },
     "young badger": {
       "world": 0,
-      "x": 4685.60009765625,
-      "z": 17085.599609375
+      "x": 4602.5,
+      "z": 17060.400390625
     },
     "young lion": {
       "world": 0,
@@ -3123,8 +3123,8 @@
     },
     "large beetle": {
       "world": 0,
-      "x": 24610.19921875,
-      "z": 15967.7001953125
+      "x": 24909.69921875,
+      "z": 16430.5
     },
     "Guard Jrah": {
       "world": 0,
@@ -4557,11 +4557,11 @@
             {
               "journal": "Get Silversun Ring from Merchant Kluesh",
               "kind": "talk",
-              "npc": "Arch Bishop Erah",
+              "npc": "Merchant Kluesh",
               "pos": {
                 "world": 0,
-                "x": 4730.7998046875,
-                "z": 21600.80078125
+                "x": 4706.5,
+                "z": 21570.80078125
               }
             }
           ],
@@ -4673,11 +4673,11 @@
             {
               "journal": "Kill banded kingsnake, return poison sac",
               "kind": "kill",
-              "npc": "banded kingsnake",
+              "npc": "Bishop Felkahn",
               "pos": {
                 "world": 0,
-                "x": 4804.10009765625,
-                "z": 20708.19921875
+                "x": 4755.2998046875,
+                "z": 21535.400390625
               }
             }
           ],
@@ -5475,11 +5475,11 @@
             {
               "journal": "Buy 1 leather strip from Tailor Nissa. Buy 1 iron ore from Smithy Wella. Hunt for 1 shredded badger hide. See Jenny Sweethy.",
               "kind": "talk",
-              "npc": "Smithy Wella",
+              "npc": "Jenny Sweethy",
               "pos": {
                 "world": 0,
-                "x": 4277.39990234375,
-                "z": 17229.80078125
+                "x": 4557.39990234375,
+                "z": 17092.80078125
               }
             }
           ],
@@ -5538,6 +5538,16 @@
                 "world": 0,
                 "x": 4557.39990234375,
                 "z": 17092.80078125
+              }
+            },
+            {
+              "journal": "Travel to Surefall Glade with Waysender Naelarie's help.",
+              "kind": "reach",
+              "npc": "Waysender Naelarie",
+              "pos": {
+                "world": 0,
+                "x": 4414.10009765625,
+                "z": 17191.900390625
               }
             }
           ],
