@@ -1648,8 +1648,8 @@
     },
     "young badger": {
       "world": 0,
-      "x": 4602.5,
-      "z": 17060.400390625
+      "x": 4685.60009765625,
+      "z": 17085.599609375
     },
     "young lion": {
       "world": 0,
@@ -3278,8 +3278,8 @@
     },
     "badger": {
       "world": 0,
-      "x": 4660.10009765625,
-      "z": 17186.5
+      "x": 4650,
+      "z": 17179.80078125
     }
   },
   "classes": {
@@ -7929,7 +7929,23 @@
             },
             {
               "journal": "Go speak to Coachman Bilfer.",
-              "kind": "talk"
+              "kind": "talk",
+              "npc": "Coachman Billfer",
+              "pos": {
+                "world": 0,
+                "x": 4813.39990234375,
+                "z": 17143.5
+              }
+            },
+            {
+              "journal": "Go speak to Snyde Cragsmear.",
+              "kind": "talk",
+              "npc": "Snyde Cragsmear",
+              "pos": {
+                "world": 0,
+                "x": 4466.39990234375,
+                "z": 17076.099609375
+              }
             }
           ],
           "giver_npc": "Snyde Cragsmear",
