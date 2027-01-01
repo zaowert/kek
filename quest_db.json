@@ -8706,6 +8706,40 @@
             "x": 25004.80078125,
             "z": 8749.5
           }
+        },
+        {
+          "key": "1-20/neriak-nektulos/magician/L2",
+          "name": "Bound to Neriak",
+          "min_level": 2,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "Go speak to Spiritmaster Rendor.",
+              "kind": "talk",
+              "npc": "Spiritmaster Rendor",
+              "pos": {
+                "world": 0,
+                "x": 24994.599609375,
+                "z": 8786.599609375
+              }
+            },
+            {
+              "journal": "Go speak to Coachman Lothi.",
+              "kind": "talk",
+              "npc": "Coachman Lothi",
+              "pos": {
+                "world": 0,
+                "x": 24925.400390625,
+                "z": 9429.400390625
+              }
+            }
+          ],
+          "giver_npc": "Elementalist R'Virr",
+          "giver_pos": {
+            "world": 0,
+            "x": 25004.80078125,
+            "z": 8749.5
+          }
         }
       ],
       "race_name": "dark_elf",
