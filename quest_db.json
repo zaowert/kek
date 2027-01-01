@@ -1568,8 +1568,8 @@
     },
     "poacher": {
       "world": 0,
-      "x": 4260.5,
-      "z": 17779.900390625
+      "x": 4237.5,
+      "z": 17724.900390625
     },
     "primeval elemental": {
       "world": 0,
@@ -8492,6 +8492,30 @@
                 "world": 0,
                 "x": 6126.39990234375,
                 "z": 16455.900390625
+              }
+            }
+          ],
+          "giver_npc": "Snyde Cragsmear",
+          "giver_pos": {
+            "world": 0,
+            "x": 4466.39990234375,
+            "z": 17076.099609375
+          }
+        },
+        {
+          "key": "1-20/qeynos/rogue/L10",
+          "name": "Crow's Treasure",
+          "min_level": 10,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "Speak to Crow Darkstride.",
+              "kind": "talk",
+              "npc": "Crow Darkstride",
+              "pos": {
+                "world": 0,
+                "x": 4461.5,
+                "z": 17081.69921875
               }
             }
           ],
