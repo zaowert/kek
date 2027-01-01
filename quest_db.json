@@ -3670,6 +3670,11 @@
       "world": 0,
       "x": 9246.7001953125,
       "z": 12725.599609375
+    },
+    "old woman": {
+      "world": 0,
+      "x": 6872.7001953125,
+      "z": 12700
     }
   },
   "classes": {
@@ -8903,6 +8908,16 @@
                 "world": 0,
                 "x": 9395.2998046875,
                 "z": 12550.7001953125
+              }
+            },
+            {
+              "journal": "Travel west and slightly north from the glade entrance to find the old woman deep in the forest. Ask her for fine silk string.",
+              "kind": "talk",
+              "npc": "old woman",
+              "pos": {
+                "world": 0,
+                "x": 6872.7001953125,
+                "z": 12700
               }
             }
           ],
