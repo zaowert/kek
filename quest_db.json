@@ -2043,13 +2043,13 @@
     },
     "Nasehir cleric": {
       "world": 0,
-      "x": 24383.19921875,
-      "z": 16212.599609375
+      "x": 24360.69921875,
+      "z": 16259.599609375
     },
     "Nasehir wizard": {
       "world": 0,
-      "x": 24383.30078125,
-      "z": 16211.599609375
+      "x": 24361.80078125,
+      "z": 16258.400390625
     },
     "Necromancer D'Unarr": {
       "world": 0,
@@ -3143,8 +3143,8 @@
     },
     "Nasehir lookout": {
       "world": 0,
-      "x": 24601.599609375,
-      "z": 17060.69921875
+      "x": 24604,
+      "z": 17061.80078125
     },
     "Keeper Mezra": {
       "world": 0,
@@ -3543,13 +3543,13 @@
     },
     "slesher guard": {
       "world": 0,
-      "x": 9608.599609375,
-      "z": 13766.400390625
+      "x": 9611.5,
+      "z": 13772.099609375
     },
     "gnoll coward": {
       "world": 0,
-      "x": 9606.900390625,
-      "z": 13764.099609375
+      "x": 9609,
+      "z": 13763.7998046875
     },
     "cracktooth warrior": {
       "world": 0,
@@ -5519,11 +5519,11 @@
             {
               "journal": "Kill bandits north of Hagley until Rory Redface appears. Bring his Gaudy Ring to Brother Pendle.",
               "kind": "kill",
-              "npc": "bandit",
+              "npc": "Brother Pendle",
               "pos": {
                 "world": 0,
-                "x": 7307,
-                "z": 16225.099609375
+                "x": 6344,
+                "z": 16440.599609375
               }
             },
             {
@@ -5917,11 +5917,11 @@
             {
               "journal": "Talk to Salzor and receive a stack of paper.",
               "kind": "talk",
-              "npc": "Salzor",
+              "npc": "Jenny Sweethy",
               "pos": {
                 "world": 0,
-                "x": 4140.10009765625,
-                "z": 17198.80078125
+                "x": 4557.39990234375,
+                "z": 17092.80078125
               }
             },
             {
@@ -5947,11 +5947,11 @@
             {
               "journal": "Slay the gnoll champions and return Vithara's boots to Jenny Sweethy.",
               "kind": "kill",
-              "npc": "Gnoll Champion",
+              "npc": "gnoll champion",
               "pos": {
                 "world": 0,
-                "x": 9747.599609375,
-                "z": 13557.400390625
+                "x": 9634.7001953125,
+                "z": 13492.900390625
               }
             }
           ],
