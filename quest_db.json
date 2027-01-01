@@ -1418,8 +1418,8 @@
     },
     "desert madman": {
       "world": 0,
-      "x": 25007.900390625,
-      "z": 16676.69921875
+      "x": 25086.80078125,
+      "z": 16740.099609375
     },
     "diseased rat": {
       "world": 0,
@@ -1798,8 +1798,8 @@
     },
     "Ghostly Mage": {
       "world": 0,
-      "x": 23504.69921875,
-      "z": 9269.900390625
+      "x": 23755.80078125,
+      "z": 9392.2001953125
     },
     "Grand Defiler J'Narus": {
       "world": 0,
@@ -3413,8 +3413,8 @@
     },
     "Lost Thought": {
       "world": 0,
-      "x": 23752.900390625,
-      "z": 9389.400390625
+      "x": 23779.5,
+      "z": 9393.400390625
     }
   },
   "classes": {
@@ -6144,8 +6144,18 @@
               "npc": "Ghostly Mage",
               "pos": {
                 "world": 0,
-                "x": 23504.69921875,
-                "z": 9269.900390625
+                "x": 23755.69921875,
+                "z": 9390.599609375
+              }
+            },
+            {
+              "journal": "Travel south along the eastern coast from Freeport till you find the beached whale skeleton. Swim across to the island.",
+              "kind": "talk",
+              "npc": "skeleton",
+              "pos": {
+                "world": 0,
+                "x": 24339.80078125,
+                "z": 17744
               }
             }
           ],
@@ -6603,11 +6613,11 @@
             {
               "journal": "Speak to Waysender Abodai to return to Neriak.",
               "kind": "talk",
-              "npc": "Lady Furess U'Dedne",
+              "npc": "Waysender Abodai",
               "pos": {
                 "world": 0,
-                "x": 25103.69921875,
-                "z": 8765.900390625
+                "x": 25405.400390625,
+                "z": 15781
               }
             },
             {
@@ -6643,11 +6653,11 @@
             {
               "journal": "Speak to Waysender Abodai to return back to Lady U'Dedne.",
               "kind": "talk",
-              "npc": "Lady Furess U'Dedne",
+              "npc": "Waysender Abodai",
               "pos": {
                 "world": 0,
-                "x": 25103.69921875,
-                "z": 8765.900390625
+                "x": 25405.400390625,
+                "z": 15781
               }
             },
             {
@@ -6741,11 +6751,11 @@
             {
               "journal": "Purchase the Lantern of Ages from Merchant Gilgash in Freeport and return to Zelthil J\"Narus.",
               "kind": "talk",
-              "npc": "Zelthil J'Narus",
+              "npc": "Merchant Gilgash",
               "pos": {
                 "world": 0,
-                "x": 25163.599609375,
-                "z": 8753.900390625
+                "x": 25476,
+                "z": 15707.7998046875
               }
             },
             {
@@ -6754,8 +6764,8 @@
               "npc": "Lost Thought",
               "pos": {
                 "world": 0,
-                "x": 23752.900390625,
-                "z": 9389.400390625
+                "x": 23491.69921875,
+                "z": 9344
               }
             }
           ],
