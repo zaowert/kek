@@ -5424,11 +5424,11 @@
             {
               "journal": "Kill bandits north of Hagley until Rory Redface appears. Bring his Gaudy Ring to Brother Pendle.",
               "kind": "kill",
-              "npc": "Brother Pendle",
+              "npc": "bandit",
               "pos": {
                 "world": 0,
-                "x": 6344,
-                "z": 16440.599609375
+                "x": 7307,
+                "z": 16225.099609375
               }
             },
             {
@@ -5822,11 +5822,11 @@
             {
               "journal": "Talk to Salzor and receive a stack of paper.",
               "kind": "talk",
-              "npc": "Jenny Sweethy",
+              "npc": "Salzor",
               "pos": {
                 "world": 0,
-                "x": 4557.39990234375,
-                "z": 17092.80078125
+                "x": 4140.10009765625,
+                "z": 17198.80078125
               }
             },
             {
@@ -5852,11 +5852,11 @@
             {
               "journal": "Slay the gnoll champions and return Vithara's boots to Jenny Sweethy.",
               "kind": "kill",
-              "npc": "gnoll champion",
+              "npc": "Gnoll Champion",
               "pos": {
                 "world": 0,
-                "x": 9634.7001953125,
-                "z": 13492.900390625
+                "x": 9747.599609375,
+                "z": 13557.400390625
               }
             }
           ],
