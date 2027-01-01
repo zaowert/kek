@@ -1418,8 +1418,8 @@
     },
     "desert madman": {
       "world": 0,
-      "x": 25086.80078125,
-      "z": 16740.099609375
+      "x": 25007.900390625,
+      "z": 16676.69921875
     },
     "diseased rat": {
       "world": 0,
@@ -1798,8 +1798,8 @@
     },
     "Ghostly Mage": {
       "world": 0,
-      "x": 23755.80078125,
-      "z": 9392.2001953125
+      "x": 23504.69921875,
+      "z": 9269.900390625
     },
     "Grand Defiler J'Narus": {
       "world": 0,
@@ -3413,8 +3413,8 @@
     },
     "Lost Thought": {
       "world": 0,
-      "x": 23779.5,
-      "z": 9393.400390625
+      "x": 23713.19921875,
+      "z": 9193.400390625
     }
   },
   "classes": {
@@ -6144,8 +6144,8 @@
               "npc": "Ghostly Mage",
               "pos": {
                 "world": 0,
-                "x": 23755.69921875,
-                "z": 9390.599609375
+                "x": 23504.69921875,
+                "z": 9269.900390625
               }
             },
             {
@@ -6613,11 +6613,11 @@
             {
               "journal": "Speak to Waysender Abodai to return to Neriak.",
               "kind": "talk",
-              "npc": "Waysender Abodai",
+              "npc": "Lady Furess U'Dedne",
               "pos": {
                 "world": 0,
-                "x": 25405.400390625,
-                "z": 15781
+                "x": 25103.69921875,
+                "z": 8765.900390625
               }
             },
             {
@@ -6653,11 +6653,11 @@
             {
               "journal": "Speak to Waysender Abodai to return back to Lady U'Dedne.",
               "kind": "talk",
-              "npc": "Waysender Abodai",
+              "npc": "Lady Furess U'Dedne",
               "pos": {
                 "world": 0,
-                "x": 25405.400390625,
-                "z": 15781
+                "x": 25103.69921875,
+                "z": 8765.900390625
               }
             },
             {
@@ -6751,11 +6751,11 @@
             {
               "journal": "Purchase the Lantern of Ages from Merchant Gilgash in Freeport and return to Zelthil J\"Narus.",
               "kind": "talk",
-              "npc": "Merchant Gilgash",
+              "npc": "Zelthil J'Narus",
               "pos": {
                 "world": 0,
-                "x": 25476,
-                "z": 15707.7998046875
+                "x": 25163.599609375,
+                "z": 8753.900390625
               }
             },
             {
@@ -6764,8 +6764,8 @@
               "npc": "Lost Thought",
               "pos": {
                 "world": 0,
-                "x": 23491.69921875,
-                "z": 9344
+                "x": 23713.19921875,
+                "z": 9193.400390625
               }
             }
           ],
