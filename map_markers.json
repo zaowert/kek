@@ -89,6 +89,16 @@
       "note": "night time only spawn",
       "kind": "quest",
       "approved": true
+    },
+    {
+      "id": 10,
+      "world": 0,
+      "x": 7717.1,
+      "z": 17482.9,
+      "name": "cave with named?",
+      "note": "",
+      "kind": "danger",
+      "approved": true
     }
   ],
   "version": 1
