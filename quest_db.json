@@ -1393,8 +1393,8 @@
     },
     "crab": {
       "world": 0,
-      "x": 25116.30078125,
-      "z": 16681.30078125
+      "x": 25098.19921875,
+      "z": 16743.69921875
     },
     "cracktooth matron": {
       "world": 0,
@@ -1418,8 +1418,8 @@
     },
     "desert madman": {
       "world": 0,
-      "x": 25076.5,
-      "z": 16681.900390625
+      "x": 25086.80078125,
+      "z": 16740.099609375
     },
     "diseased rat": {
       "world": 0,
@@ -1598,8 +1598,8 @@
     },
     "signpost": {
       "world": 0,
-      "x": 24665.80078125,
-      "z": 8738.599609375
+      "x": 4348.2998046875,
+      "z": 17164.900390625
     },
     "skeleton": {
       "world": 0,
@@ -3143,8 +3143,8 @@
     },
     "Nasehir lookout": {
       "world": 0,
-      "x": 24613.80078125,
-      "z": 17072.400390625
+      "x": 24604.69921875,
+      "z": 17054.5
     },
     "Keeper Mezra": {
       "world": 0,
@@ -3400,6 +3400,11 @@
       "world": 0,
       "x": 4242.7001953125,
       "z": 17737.19921875
+    },
+    "Guard Niller": {
+      "world": 0,
+      "x": 23381.30078125,
+      "z": 19659.80078125
     }
   },
   "classes": {
@@ -6588,11 +6593,11 @@
             {
               "journal": "Speak to Waysender Abodai to return to Neriak.",
               "kind": "talk",
-              "npc": "Waysender Abodai",
+              "npc": "Lady Furess U'Dedne",
               "pos": {
                 "world": 0,
-                "x": 25405.400390625,
-                "z": 15781
+                "x": 25103.69921875,
+                "z": 8765.900390625
               }
             },
             {
@@ -6628,11 +6633,11 @@
             {
               "journal": "Speak to Waysender Abodai to return back to Lady U'Dedne.",
               "kind": "talk",
-              "npc": "Waysender Abodai",
+              "npc": "Lady Furess U'Dedne",
               "pos": {
                 "world": 0,
-                "x": 25405.400390625,
-                "z": 15781
+                "x": 25103.69921875,
+                "z": 8765.900390625
               }
             },
             {
