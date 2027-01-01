@@ -3138,8 +3138,8 @@
     },
     "tree viper": {
       "world": 0,
-      "x": 23712,
-      "z": 8949.5
+      "x": 6816.60009765625,
+      "z": 12762.400390625
     },
     "Nasehir lookout": {
       "world": 0,
@@ -8927,12 +8927,12 @@
             },
             {
               "journal": "Hunt tree vipers and black widows. The old woman needs 2 coarse widow silks, a poison sac and the box of coins.",
-              "kind": "talk",
-              "npc": "Old Woman",
+              "kind": "kill",
+              "npc": "tree viper",
               "pos": {
                 "world": 0,
-                "x": 6872.7001953125,
-                "z": 12701.2001953125
+                "x": 6816.60009765625,
+                "z": 12762.400390625
               }
             }
           ],
