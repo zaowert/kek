@@ -5339,11 +5339,11 @@
             {
               "journal": "Kill bandits north of Hagley until Rory Redface appears. Bring his Gaudy Ring to Brother Pendle.",
               "kind": "kill",
-              "npc": "Brother Pendle",
+              "npc": "bandit",
               "pos": {
                 "world": 0,
-                "x": 6344,
-                "z": 16440.599609375
+                "x": 7204.60009765625,
+                "z": 16185.7998046875
               }
             },
             {
