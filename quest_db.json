@@ -6097,6 +6097,16 @@
                 "x": 4494.7998046875,
                 "z": 15547
               }
+            },
+            {
+              "journal": "Slay the gnoll blacksmith in the northern gnoll camp and return its sword to Captain Pejon.",
+              "kind": "kill",
+              "npc": "gnoll blacksmith",
+              "pos": {
+                "world": 0,
+                "x": 5758,
+                "z": 14377.7998046875
+              }
             }
           ],
           "giver_npc": "Jenny Sweethy",
