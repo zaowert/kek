@@ -1418,8 +1418,8 @@
     },
     "desert madman": {
       "world": 0,
-      "x": 25007.900390625,
-      "z": 16676.69921875
+      "x": 25086.80078125,
+      "z": 16740.099609375
     },
     "diseased rat": {
       "world": 0,
@@ -6598,11 +6598,11 @@
             {
               "journal": "Speak to Waysender Abodai to return to Neriak.",
               "kind": "talk",
-              "npc": "Lady Furess U'Dedne",
+              "npc": "Waysender Abodai",
               "pos": {
                 "world": 0,
-                "x": 25103.69921875,
-                "z": 8765.900390625
+                "x": 25405.400390625,
+                "z": 15781
               }
             },
             {
@@ -6638,11 +6638,11 @@
             {
               "journal": "Speak to Waysender Abodai to return back to Lady U'Dedne.",
               "kind": "talk",
-              "npc": "Lady Furess U'Dedne",
+              "npc": "Waysender Abodai",
               "pos": {
                 "world": 0,
-                "x": 25103.69921875,
-                "z": 8765.900390625
+                "x": 25405.400390625,
+                "z": 15781
               }
             },
             {
