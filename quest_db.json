@@ -8918,11 +8918,21 @@
             {
               "journal": "Travel west and slightly north from the glade entrance to find the old woman deep in the forest. Ask her for fine silk string.",
               "kind": "talk",
-              "npc": "old woman",
+              "npc": "Old Woman",
               "pos": {
                 "world": 0,
                 "x": 6872.7001953125,
-                "z": 12700
+                "z": 12701.2001953125
+              }
+            },
+            {
+              "journal": "Hunt tree vipers and black widows. The old woman needs 2 coarse widow silks, a poison sac and the box of coins.",
+              "kind": "talk",
+              "npc": "Old Woman",
+              "pos": {
+                "world": 0,
+                "x": 6872.7001953125,
+                "z": 12701.2001953125
               }
             }
           ],
