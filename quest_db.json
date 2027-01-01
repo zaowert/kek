@@ -8603,6 +8603,38 @@
       ],
       "race_name": "human",
       "class_name": "rogue"
+    },
+    "dark_elf/magician": {
+      "race": 2,
+      "class": 10,
+      "quests": [
+        {
+          "key": "1-20/neriak-nektulos/magician/L1",
+          "name": "The Red Sash",
+          "min_level": 1,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "You must purchase a Red Sash from Merchant Kalosk, then report to Elementalist R'Virr.",
+              "kind": "talk",
+              "npc": "Elementalist R'Virr",
+              "pos": {
+                "world": 0,
+                "x": 25004.80078125,
+                "z": 8749.5
+              }
+            }
+          ],
+          "giver_npc": "Elementalist R'Virr",
+          "giver_pos": {
+            "world": 0,
+            "x": 25004.80078125,
+            "z": 8749.5
+          }
+        }
+      ],
+      "race_name": "dark_elf",
+      "class_name": "magician"
     }
   },
   "vendors": {
