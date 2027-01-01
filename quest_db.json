@@ -3660,6 +3660,11 @@
       "world": 0,
       "x": 9174.5,
       "z": 12701.5
+    },
+    "Merchant Jasmine": {
+      "world": 0,
+      "x": 9395.2998046875,
+      "z": 12550.7001953125
     }
   },
   "classes": {
@@ -8883,6 +8888,16 @@
                 "world": 0,
                 "x": 9174.5,
                 "z": 12701.5
+              }
+            },
+            {
+              "journal": "Merchant Jasmine is in the Archdruid's Oak, near the northeast end of the village.",
+              "kind": "talk",
+              "npc": "Merchant Jasmine",
+              "pos": {
+                "world": 0,
+                "x": 9395.2998046875,
+                "z": 12550.7001953125
               }
             }
           ],
