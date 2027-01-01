@@ -5818,6 +5818,16 @@
                 "x": 4557.39990234375,
                 "z": 17092.80078125
               }
+            },
+            {
+              "journal": "Slay the gnoll champions and return Vithara's boots to Jenny Sweethy.",
+              "kind": "kill",
+              "npc": "Gnoll Champion",
+              "pos": {
+                "world": 0,
+                "x": 9747.599609375,
+                "z": 13557.400390625
+              }
             }
           ],
           "giver_npc": "Jenny Sweethy",
