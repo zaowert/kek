@@ -1393,8 +1393,8 @@
     },
     "crab": {
       "world": 0,
-      "x": 25098.19921875,
-      "z": 16743.69921875
+      "x": 25065,
+      "z": 16866.69921875
     },
     "cracktooth matron": {
       "world": 0,
@@ -1413,13 +1413,13 @@
     },
     "decaying skeleton": {
       "world": 0,
-      "x": 23928.099609375,
-      "z": 8706.2998046875
+      "x": 25039.19921875,
+      "z": 16693.69921875
     },
     "desert madman": {
       "world": 0,
-      "x": 25007.900390625,
-      "z": 16676.69921875
+      "x": 25002.19921875,
+      "z": 16683.30078125
     },
     "diseased rat": {
       "world": 0,
@@ -1598,8 +1598,8 @@
     },
     "signpost": {
       "world": 0,
-      "x": 4348.2998046875,
-      "z": 17164.900390625
+      "x": 24665.80078125,
+      "z": 8738.599609375
     },
     "skeleton": {
       "world": 0,
@@ -1613,8 +1613,8 @@
     },
     "spider": {
       "world": 0,
-      "x": 24648.19921875,
-      "z": 9730.900390625
+      "x": 24864.69921875,
+      "z": 9531.2998046875
     },
     "spike beetle": {
       "world": 0,
@@ -2068,8 +2068,8 @@
     },
     "Oriote Raven": {
       "world": 0,
-      "x": 25349,
-      "z": 10183.2998046875
+      "x": 25257,
+      "z": 10121.2998046875
     },
     "Piker Yeovalech": {
       "world": 0,
@@ -3143,8 +3143,8 @@
     },
     "Nasehir lookout": {
       "world": 0,
-      "x": 24604.69921875,
-      "z": 17054.5
+      "x": 24613.80078125,
+      "z": 17072.400390625
     },
     "Keeper Mezra": {
       "world": 0,
@@ -6613,11 +6613,11 @@
             {
               "journal": "Speak to Waysender Abodai to return to Neriak.",
               "kind": "talk",
-              "npc": "Lady Furess U'Dedne",
+              "npc": "Waysender Abodai",
               "pos": {
                 "world": 0,
-                "x": 25103.69921875,
-                "z": 8765.900390625
+                "x": 25405.400390625,
+                "z": 15781
               }
             },
             {
@@ -6653,11 +6653,11 @@
             {
               "journal": "Speak to Waysender Abodai to return back to Lady U'Dedne.",
               "kind": "talk",
-              "npc": "Lady Furess U'Dedne",
+              "npc": "Waysender Abodai",
               "pos": {
                 "world": 0,
-                "x": 25103.69921875,
-                "z": 8765.900390625
+                "x": 25405.400390625,
+                "z": 15781
               }
             },
             {
@@ -6751,11 +6751,11 @@
             {
               "journal": "Purchase the Lantern of Ages from Merchant Gilgash in Freeport and return to Zelthil J\"Narus.",
               "kind": "talk",
-              "npc": "Zelthil J'Narus",
+              "npc": "Merchant Gilgash",
               "pos": {
                 "world": 0,
-                "x": 25163.599609375,
-                "z": 8753.900390625
+                "x": 25476,
+                "z": 15707.7998046875
               }
             },
             {
@@ -6764,14 +6764,14 @@
               "npc": "Lost Thought",
               "pos": {
                 "world": 0,
-                "x": 23571.19921875,
-                "z": 9179.400390625
+                "x": 23491.69921875,
+                "z": 9344
               }
             },
             {
               "journal": "Head to the standing stones south of Neriak. Retrieve a beak of an oriote raven and return it to Zelthil J`Narus.",
               "kind": "talk",
-              "npc": "Zelthil J'Narus",
+              "npc": "Zelthil J`Narus",
               "pos": {
                 "world": 0,
                 "x": 25163.599609375,
@@ -7221,21 +7221,21 @@
             {
               "journal": "Slay lost thoughts on the Crest of the Duelists and retrieve a gem of deception and return it to Zelthil J'Narus.",
               "kind": "kill",
-              "npc": "Zelthil J'Narus",
+              "npc": "Lost Thought",
               "pos": {
                 "world": 0,
-                "x": 25163.599609375,
-                "z": 8753.900390625
+                "x": 23571.19921875,
+                "z": 9179.400390625
               }
             },
             {
               "journal": "Head to the standing stones south of Neriak. Retrieve an eye of an oriote raven and return it to Zelthil J`Narus.",
-              "kind": "talk",
-              "npc": "Zelthil J'Narus",
+              "kind": "kill",
+              "npc": "Oriote Raven",
               "pos": {
                 "world": 0,
-                "x": 25163.599609375,
-                "z": 8753.900390625
+                "x": 25257,
+                "z": 10121.2998046875
               }
             },
             {
