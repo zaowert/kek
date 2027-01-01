@@ -1393,8 +1393,8 @@
     },
     "crab": {
       "world": 0,
-      "x": 25098.19921875,
-      "z": 16743.69921875
+      "x": 25119.900390625,
+      "z": 16746.69921875
     },
     "cracktooth matron": {
       "world": 0,
@@ -1413,13 +1413,13 @@
     },
     "decaying skeleton": {
       "world": 0,
-      "x": 23928.099609375,
-      "z": 8706.2998046875
+      "x": 25039.19921875,
+      "z": 16693.69921875
     },
     "desert madman": {
       "world": 0,
-      "x": 25086.80078125,
-      "z": 16740.099609375
+      "x": 25002.19921875,
+      "z": 16683.30078125
     },
     "diseased rat": {
       "world": 0,
@@ -1598,8 +1598,8 @@
     },
     "signpost": {
       "world": 0,
-      "x": 4348.2998046875,
-      "z": 17164.900390625
+      "x": 24665.80078125,
+      "z": 8738.599609375
     },
     "skeleton": {
       "world": 0,
@@ -1613,8 +1613,8 @@
     },
     "spider": {
       "world": 0,
-      "x": 24648.19921875,
-      "z": 9730.900390625
+      "x": 24864.69921875,
+      "z": 9531.2998046875
     },
     "spike beetle": {
       "world": 0,
@@ -1798,8 +1798,8 @@
     },
     "Ghostly Mage": {
       "world": 0,
-      "x": 23755.80078125,
-      "z": 9392.2001953125
+      "x": 23504.69921875,
+      "z": 9269.900390625
     },
     "Grand Defiler J'Narus": {
       "world": 0,
@@ -2068,8 +2068,8 @@
     },
     "Oriote Raven": {
       "world": 0,
-      "x": 25349,
-      "z": 10183.2998046875
+      "x": 25257,
+      "z": 10121.2998046875
     },
     "Piker Yeovalech": {
       "world": 0,
@@ -3083,8 +3083,8 @@
     },
     "cave minnow": {
       "world": 0,
-      "x": 25130.400390625,
-      "z": 8943.7998046875
+      "x": 24789.400390625,
+      "z": 8780.7998046875
     },
     "Ehalk T'Mak": {
       "world": 0,
@@ -3143,8 +3143,8 @@
     },
     "Nasehir lookout": {
       "world": 0,
-      "x": 24604.69921875,
-      "z": 17054.5
+      "x": 24613.80078125,
+      "z": 17072.400390625
     },
     "Keeper Mezra": {
       "world": 0,
@@ -3218,8 +3218,8 @@
     },
     "tame crocodile": {
       "world": 0,
-      "x": 25349.099609375,
-      "z": 17260.400390625
+      "x": 25365.30078125,
+      "z": 17467.599609375
     },
     "Merchant Biggs": {
       "world": 0,
@@ -3413,8 +3413,8 @@
     },
     "Lost Thought": {
       "world": 0,
-      "x": 23779.5,
-      "z": 9393.400390625
+      "x": 23571.19921875,
+      "z": 9179.400390625
     },
     "ferocious anglers": {
       "world": 0,
@@ -3428,8 +3428,8 @@
     },
     "troll basher": {
       "world": 0,
-      "x": 24810.5,
-      "z": 31088.900390625
+      "x": 24810.599609375,
+      "z": 31097.19921875
     },
     "Merchant Yirda": {
       "world": 0,
@@ -6179,8 +6179,8 @@
               "npc": "Ghostly Mage",
               "pos": {
                 "world": 0,
-                "x": 23755.69921875,
-                "z": 9390.599609375
+                "x": 23504.69921875,
+                "z": 9269.900390625
               }
             },
             {
@@ -6240,11 +6240,11 @@
             {
               "journal": "Go to the whale skeleton on beach near croc island. Talk to leader Grebarg when ready to attack.",
               "kind": "reach",
-              "npc": "Zelthil J'Narus",
+              "npc": "skeleton",
               "pos": {
                 "world": 0,
-                "x": 25163.599609375,
-                "z": 8753.900390625
+                "x": 24339.80078125,
+                "z": 17744
               }
             },
             {
@@ -7280,21 +7280,21 @@
             {
               "journal": "Slay lost thoughts on the Crest of the Duelists and retrieve a gem of deception and return it to Zelthil J'Narus.",
               "kind": "kill",
-              "npc": "Zelthil J'Narus",
+              "npc": "Lost Thought",
               "pos": {
                 "world": 0,
-                "x": 25163.599609375,
-                "z": 8753.900390625
+                "x": 23571.19921875,
+                "z": 9179.400390625
               }
             },
             {
               "journal": "Head to the standing stones south of Neriak. Retrieve an eye of an oriote raven and return it to Zelthil J`Narus.",
-              "kind": "talk",
-              "npc": "Zelthil J'Narus",
+              "kind": "kill",
+              "npc": "Oriote Raven",
               "pos": {
                 "world": 0,
-                "x": 25163.599609375,
-                "z": 8753.900390625
+                "x": 25257,
+                "z": 10121.2998046875
               }
             },
             {
