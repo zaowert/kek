@@ -3143,8 +3143,8 @@
     },
     "Nasehir lookout": {
       "world": 0,
-      "x": 24613.80078125,
-      "z": 17072.400390625
+      "x": 24604.69921875,
+      "z": 17054.5
     },
     "Keeper Mezra": {
       "world": 0,
@@ -6588,11 +6588,11 @@
             {
               "journal": "Speak to Waysender Abodai to return to Neriak.",
               "kind": "talk",
-              "npc": "Waysender Abodai",
+              "npc": "Lady Furess U'Dedne",
               "pos": {
                 "world": 0,
-                "x": 25405.400390625,
-                "z": 15781
+                "x": 25103.69921875,
+                "z": 8765.900390625
               }
             },
             {
