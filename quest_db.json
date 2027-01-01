@@ -3483,8 +3483,8 @@
     },
     "Mildred Morath": {
       "world": 0,
-      "x": 4108.2998046875,
-      "z": 18029.30078125
+      "x": 4632.7998046875,
+      "z": 18508.099609375
     },
     "Merchant Dwindle": {
       "world": 0,
@@ -8608,8 +8608,18 @@
               "npc": "Mildred Morath",
               "pos": {
                 "world": 0,
-                "x": 4108.2998046875,
-                "z": 18029.30078125
+                "x": 4632.7998046875,
+                "z": 18508.099609375
+              }
+            },
+            {
+              "journal": "Swim straight out from Mildred and look for a sunken treasure that this key opens. Return its contents to Crow Darkstride.",
+              "kind": "talk",
+              "npc": "Crow Darkstride",
+              "pos": {
+                "world": 0,
+                "x": 4461.5,
+                "z": 17081.69921875
               }
             }
           ],
