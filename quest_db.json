@@ -1378,8 +1378,8 @@
     },
     "bandit": {
       "world": 0,
-      "x": 7204.60009765625,
-      "z": 16185.7998046875
+      "x": 7305.2998046875,
+      "z": 16226.2001953125
     },
     "bat": {
       "world": 0,
@@ -4874,8 +4874,8 @@
               "npc": "Duke Geoff Melnorn",
               "pos": {
                 "world": 0,
-                "x": 7097,
-                "z": 17020.400390625
+                "x": 7096.2001953125,
+                "z": 17016.099609375
               }
             },
             {
@@ -5349,11 +5349,11 @@
             {
               "journal": "Kill bandits north of Hagley until Rory Redface appears. Bring his Gaudy Ring to Brother Pendle.",
               "kind": "kill",
-              "npc": "Brother Pendle",
+              "npc": "bandit",
               "pos": {
                 "world": 0,
-                "x": 6344,
-                "z": 16440.599609375
+                "x": 7305.2998046875,
+                "z": 16226.2001953125
               }
             },
             {
