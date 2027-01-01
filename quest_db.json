@@ -1568,8 +1568,8 @@
     },
     "poacher": {
       "world": 0,
-      "x": 4237.5,
-      "z": 17724.900390625
+      "x": 4260.5,
+      "z": 17779.900390625
     },
     "primeval elemental": {
       "world": 0,
@@ -3398,8 +3398,8 @@
     },
     "thug": {
       "world": 0,
-      "x": 4242.7001953125,
-      "z": 17737.19921875
+      "x": 4237.5,
+      "z": 17726.099609375
     },
     "Guard Niller": {
       "world": 0,
@@ -3475,6 +3475,11 @@
       "world": 0,
       "x": 4286.2998046875,
       "z": 17734.599609375
+    },
+    "Seamstress Johanna": {
+      "world": 0,
+      "x": 4550.7001953125,
+      "z": 17299.80078125
     }
   },
   "classes": {
@@ -5678,6 +5683,30 @@
                 "world": 0,
                 "x": 9390.2001953125,
                 "z": 12554.2001953125
+              }
+            }
+          ],
+          "giver_npc": "Jenny Sweethy",
+          "giver_pos": {
+            "world": 0,
+            "x": 4557.39990234375,
+            "z": 17092.80078125
+          }
+        },
+        {
+          "key": "1-20/qeynos/bard/L10",
+          "name": "Books for Wymondham",
+          "min_level": 10,
+          "max_level": 60,
+          "steps": [
+            {
+              "journal": "Speak to Seamstress Johanna for some leather bindings.",
+              "kind": "talk",
+              "npc": "Seamstress Johanna",
+              "pos": {
+                "world": 0,
+                "x": 4550.7001953125,
+                "z": 17299.80078125
               }
             }
           ],
