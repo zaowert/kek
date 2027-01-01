@@ -3520,6 +3520,11 @@
       "world": 0,
       "x": 10362.400390625,
       "z": 12599.599609375
+    },
+    "Gliden Crakshaw": {
+      "world": 0,
+      "x": 5151.7998046875,
+      "z": 15644.900390625
     }
   },
   "classes": {
@@ -5394,11 +5399,11 @@
             {
               "journal": "Kill bandits north of Hagley until Rory Redface appears. Bring his Gaudy Ring to Brother Pendle.",
               "kind": "kill",
-              "npc": "Brother Pendle",
+              "npc": "bandit",
               "pos": {
                 "world": 0,
-                "x": 6344,
-                "z": 16440.599609375
+                "x": 7307,
+                "z": 16225.099609375
               }
             },
             {
@@ -5792,11 +5797,11 @@
             {
               "journal": "Talk to Salzor and receive a stack of paper.",
               "kind": "talk",
-              "npc": "Jenny Sweethy",
+              "npc": "Salzor",
               "pos": {
                 "world": 0,
-                "x": 4557.39990234375,
-                "z": 17092.80078125
+                "x": 4140.10009765625,
+                "z": 17198.80078125
               }
             },
             {
