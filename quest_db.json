@@ -363,8 +363,8 @@
     },
     "Feral Spirit": {
       "world": 0,
-      "x": 25192.099609375,
-      "z": 12487.599609375
+      "x": 25013.5,
+      "z": 12376.599609375
     },
     "Fethinar Silspin": {
       "world": 0,
@@ -1398,8 +1398,8 @@
     },
     "cracktooth matron": {
       "world": 0,
-      "x": 25188.5,
-      "z": 12477.2998046875
+      "x": 25181.69921875,
+      "z": 12478.7001953125
     },
     "crypt rat": {
       "world": 0,
@@ -3553,8 +3553,8 @@
     },
     "cracktooth warrior": {
       "world": 0,
-      "x": 25198.69921875,
-      "z": 12490.7998046875
+      "x": 25194.30078125,
+      "z": 12482.7998046875
     },
     "Guard Gisend": {
       "world": 0,
@@ -3628,8 +3628,8 @@
     },
     "cracktooth orc": {
       "world": 0,
-      "x": 25193.30078125,
-      "z": 12487.099609375
+      "x": 25184.099609375,
+      "z": 12485.7001953125
     },
     "Merchant Rothien": {
       "world": 0,
@@ -9022,12 +9022,12 @@
             },
             {
               "journal": "Hunt tree vipers and black widows. The old woman needs 2 coarse widow silks, a poison sac and the box of coins.",
-              "kind": "kill",
-              "npc": "tree viper",
+              "kind": "talk",
+              "npc": "Old Woman",
               "pos": {
                 "world": 0,
-                "x": 6822.7998046875,
-                "z": 12757.400390625
+                "x": 6872.7001953125,
+                "z": 12701.2001953125
               }
             },
             {
