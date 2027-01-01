@@ -1038,8 +1038,8 @@
     },
     "Rory Redface": {
       "world": 0,
-      "x": 6270.2001953125,
-      "z": 16148.2001953125
+      "x": 7307.2001953125,
+      "z": 16225.5
     },
     "Samuel Lianal": {
       "world": 0,
@@ -1378,8 +1378,8 @@
     },
     "bandit": {
       "world": 0,
-      "x": 7307,
-      "z": 16225
+      "x": 7303.7001953125,
+      "z": 16223
     },
     "bat": {
       "world": 0,
@@ -5349,11 +5349,11 @@
             {
               "journal": "Kill bandits north of Hagley until Rory Redface appears. Bring his Gaudy Ring to Brother Pendle.",
               "kind": "kill",
-              "npc": "Brother Pendle",
+              "npc": "bandit",
               "pos": {
                 "world": 0,
-                "x": 6344,
-                "z": 16440.599609375
+                "x": 7303.7001953125,
+                "z": 16223
               }
             },
             {
