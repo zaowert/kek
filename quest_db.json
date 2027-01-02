@@ -1398,8 +1398,8 @@
     },
     "cracktooth matron": {
       "world": 0,
-      "x": 25191.69921875,
-      "z": 12483.400390625
+      "x": 25074.099609375,
+      "z": 12502.7001953125
     },
     "crypt rat": {
       "world": 0,
@@ -1818,8 +1818,8 @@
     },
     "Groundskeeper W'Lai": {
       "world": 0,
-      "x": 22592.80078125,
-      "z": 8733.099609375
+      "x": 22576.5,
+      "z": 8707.900390625
     },
     "Guard Dahvel": {
       "world": 0,
@@ -3553,8 +3553,8 @@
     },
     "cracktooth warrior": {
       "world": 0,
-      "x": 25196.19921875,
-      "z": 12488.2998046875
+      "x": 25142.19921875,
+      "z": 12523.5
     },
     "Guard Gisend": {
       "world": 0,
@@ -3628,8 +3628,8 @@
     },
     "cracktooth orc": {
       "world": 0,
-      "x": 25218.400390625,
-      "z": 12486
+      "x": 25146.400390625,
+      "z": 12479.7998046875
     },
     "Merchant Rothien": {
       "world": 0,
@@ -6535,11 +6535,11 @@
             {
               "journal": "Go speak to Guard Wayosh in the guardtower just north of Farmer Hops' farm.",
               "kind": "talk",
-              "npc": "Farmer Hops",
+              "npc": "Guard Wayosh",
               "pos": {
                 "world": 0,
-                "x": 7422.60009765625,
-                "z": 15238.5
+                "x": 7355.7998046875,
+                "z": 14803.400390625
               }
             },
             {
@@ -7195,21 +7195,21 @@
             {
               "journal": "Kill the ghoul captains on the island near Fort Seriak. Return the seal of Jerlusk as proof to Denouncer T`Crit.",
               "kind": "kill",
-              "npc": "Denouncer T'Crit",
+              "npc": "ghoul captain",
               "pos": {
                 "world": 0,
-                "x": 21730.30078125,
-                "z": 8390.400390625
+                "x": 20767.599609375,
+                "z": 8395.099609375
               }
             },
             {
               "journal": "Speak to Elder Jerlusk at the top of the westernmost tower in Collonridge Cemetery. Slay skeletons to make him appear.",
               "kind": "kill",
-              "npc": "Elder Jerlusk",
+              "npc": "skeleton",
               "pos": {
                 "world": 0,
-                "x": 22589,
-                "z": 8822.099609375
+                "x": 24339.80078125,
+                "z": 17744
               }
             },
             {
@@ -9486,12 +9486,12 @@
             },
             {
               "journal": "Hunt tree vipers and black widows. The old woman needs 2 coarse widow silks, a poison sac and the box of coins.",
-              "kind": "kill",
-              "npc": "tree viper",
+              "kind": "talk",
+              "npc": "Old Woman",
               "pos": {
                 "world": 0,
-                "x": 6816.60009765625,
-                "z": 12762.400390625
+                "x": 6872.7001953125,
+                "z": 12701.2001953125
               }
             },
             {
