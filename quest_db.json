@@ -3735,6 +3735,11 @@
       "world": 0,
       "x": 5787.10009765625,
       "z": 14391.7001953125
+    },
+    "froglok elder": {
+      "world": 0,
+      "x": 9841.2998046875,
+      "z": 14243.2998046875
     }
   },
   "classes": {
@@ -6165,11 +6170,11 @@
             {
               "journal": "Find the meeting South of Slesher camp near stone marker. Slay the Froglok Elder and return its battle plans to Captain Pejon.",
               "kind": "kill",
-              "npc": "Captain Pejon",
+              "npc": "froglok elder",
               "pos": {
                 "world": 0,
-                "x": 4494.7998046875,
-                "z": 15547
+                "x": 9841.2998046875,
+                "z": 14243.2998046875
               }
             }
           ],
