@@ -363,8 +363,8 @@
     },
     "Feral Spirit": {
       "world": 0,
-      "x": 25192.099609375,
-      "z": 12487.599609375
+      "x": 25013.5,
+      "z": 12376.599609375
     },
     "Fethinar Silspin": {
       "world": 0,
@@ -1398,8 +1398,8 @@
     },
     "cracktooth matron": {
       "world": 0,
-      "x": 25195.69921875,
-      "z": 12477.400390625
+      "x": 25188.30078125,
+      "z": 12491.2998046875
     },
     "crypt rat": {
       "world": 0,
@@ -1598,8 +1598,8 @@
     },
     "signpost": {
       "world": 0,
-      "x": 24982.599609375,
-      "z": 8864.2998046875
+      "x": 4348.2998046875,
+      "z": 17164.900390625
     },
     "skeleton": {
       "world": 0,
@@ -2338,8 +2338,8 @@
     },
     "collonridge skeleton": {
       "world": 0,
-      "x": 22580.80078125,
-      "z": 8800.400390625
+      "x": 22583.900390625,
+      "z": 8810.7001953125
     },
     "crocodile": {
       "world": 0,
@@ -3553,8 +3553,8 @@
     },
     "cracktooth warrior": {
       "world": 0,
-      "x": 25159.30078125,
-      "z": 12503.400390625
+      "x": 25193.900390625,
+      "z": 12493.2001953125
     },
     "Guard Gisend": {
       "world": 0,
@@ -3628,8 +3628,8 @@
     },
     "cracktooth orc": {
       "world": 0,
-      "x": 25191.5,
-      "z": 12480.900390625
+      "x": 25218.400390625,
+      "z": 12486
     },
     "Merchant Rothien": {
       "world": 0,
@@ -3753,8 +3753,8 @@
     },
     "convict": {
       "world": 0,
-      "x": 5455.89990234375,
-      "z": 19059.099609375
+      "x": 5470,
+      "z": 19042.5
     },
     "felon": {
       "world": 0,
@@ -9468,12 +9468,12 @@
             },
             {
               "journal": "Hunt tree vipers and black widows. The old woman needs 2 coarse widow silks, a poison sac and the box of coins.",
-              "kind": "kill",
-              "npc": "tree viper",
+              "kind": "talk",
+              "npc": "Old Woman",
               "pos": {
                 "world": 0,
-                "x": 6822.7998046875,
-                "z": 12757.400390625
+                "x": 6872.7001953125,
+                "z": 12701.2001953125
               }
             },
             {
