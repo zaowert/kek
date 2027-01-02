@@ -468,8 +468,8 @@
     },
     "Hurtems": {
       "world": 0,
-      "x": 25289,
-      "z": 15743.599609375
+      "x": 25314.69921875,
+      "z": 15753
     },
     "Indoran Veshiue": {
       "world": 0,
@@ -1638,8 +1638,8 @@
     },
     "wolf": {
       "world": 0,
-      "x": 20906.80078125,
-      "z": 6882.7998046875
+      "x": 7974.5,
+      "z": 12886.5
     },
     "wolf rat": {
       "world": 0,
@@ -2043,13 +2043,13 @@
     },
     "Nasehir cleric": {
       "world": 0,
-      "x": 24383.19921875,
-      "z": 16212.599609375
+      "x": 24360.69921875,
+      "z": 16259.599609375
     },
     "Nasehir wizard": {
       "world": 0,
-      "x": 24383.30078125,
-      "z": 16211.599609375
+      "x": 24361.80078125,
+      "z": 16258.400390625
     },
     "Necromancer D'Unarr": {
       "world": 0,
@@ -3133,8 +3133,8 @@
     },
     "giant spider": {
       "world": 0,
-      "x": 23918.80078125,
-      "z": 9568.2998046875
+      "x": 4792.60009765625,
+      "z": 15423.2998046875
     },
     "tree viper": {
       "world": 0,
@@ -3143,8 +3143,8 @@
     },
     "Nasehir lookout": {
       "world": 0,
-      "x": 24603.80078125,
-      "z": 17059
+      "x": 24604,
+      "z": 17061.80078125
     },
     "Keeper Mezra": {
       "world": 0,
@@ -3543,18 +3543,18 @@
     },
     "slesher guard": {
       "world": 0,
-      "x": 9608.599609375,
-      "z": 13766.2998046875
+      "x": 9611.5,
+      "z": 13772.099609375
     },
     "gnoll coward": {
       "world": 0,
-      "x": 9606.900390625,
-      "z": 13764.099609375
+      "x": 9609,
+      "z": 13763.7998046875
     },
     "cracktooth warrior": {
       "world": 0,
-      "x": 25143.30078125,
-      "z": 12482.7001953125
+      "x": 25142.19921875,
+      "z": 12523.5
     },
     "Guard Gisend": {
       "world": 0,
@@ -3628,8 +3628,8 @@
     },
     "cracktooth orc": {
       "world": 0,
-      "x": 25147.30078125,
-      "z": 12474.900390625
+      "x": 25202.19921875,
+      "z": 12501.7998046875
     },
     "Merchant Rothien": {
       "world": 0,
@@ -3753,13 +3753,13 @@
     },
     "convict": {
       "world": 0,
-      "x": 5455.89990234375,
-      "z": 19059.099609375
+      "x": 5470,
+      "z": 19042.5
     },
     "felon": {
       "world": 0,
-      "x": 5446.10009765625,
-      "z": 19038.30078125
+      "x": 5467.5,
+      "z": 19039.599609375
     },
     "prisoner": {
       "world": 0,
@@ -5368,11 +5368,11 @@
             {
               "journal": "Get signatures from Bordengahst and Saerk",
               "kind": "talk",
-              "npc": "Saerk",
+              "npc": "Captain Bordengahst",
               "pos": {
                 "world": 0,
-                "x": 21253.80078125,
-                "z": 13513.2998046875
+                "x": 12509.099609375,
+                "z": 18776.30078125
               }
             },
             {
@@ -5822,11 +5822,11 @@
             {
               "journal": "Kill bandits north of Hagley until Rory Redface appears. Bring his Gaudy Ring to Brother Pendle.",
               "kind": "kill",
-              "npc": "bandit",
+              "npc": "Brother Pendle",
               "pos": {
                 "world": 0,
-                "x": 7307,
-                "z": 16225.099609375
+                "x": 6344,
+                "z": 16440.599609375
               }
             },
             {
@@ -5872,11 +5872,11 @@
             {
               "journal": "Find Zara in castle towers, return proof",
               "kind": "talk",
-              "npc": "Maxwell Reiger",
+              "npc": "Zara",
               "pos": {
                 "world": 0,
-                "x": 12523.900390625,
-                "z": 18775.30078125
+                "x": 12480,
+                "z": 18641.69921875
               }
             },
             {
@@ -5934,11 +5934,11 @@
             {
               "journal": "Get signatures from Bordengahst and Saerk",
               "kind": "talk",
-              "npc": "Captain Bordengahst",
+              "npc": "Saerk",
               "pos": {
                 "world": 0,
-                "x": 12509.099609375,
-                "z": 18776.30078125
+                "x": 21253.80078125,
+                "z": 13513.2998046875
               }
             },
             {
@@ -6304,11 +6304,11 @@
             {
               "journal": "Talk to Salzor and receive a stack of paper.",
               "kind": "talk",
-              "npc": "Salzor",
+              "npc": "Jenny Sweethy",
               "pos": {
                 "world": 0,
-                "x": 4140.10009765625,
-                "z": 17198.80078125
+                "x": 4557.39990234375,
+                "z": 17092.80078125
               }
             },
             {
@@ -6334,11 +6334,11 @@
             {
               "journal": "Slay the gnoll champions and return Vithara's boots to Jenny Sweethy.",
               "kind": "kill",
-              "npc": "Gnoll Champion",
+              "npc": "gnoll champion",
               "pos": {
                 "world": 0,
-                "x": 9747.599609375,
-                "z": 13557.400390625
+                "x": 9634.7001953125,
+                "z": 13492.900390625
               }
             }
           ],
@@ -6381,18 +6381,18 @@
               "npc": "gnoll blacksmith",
               "pos": {
                 "world": 0,
-                "x": 5758,
-                "z": 14377.7998046875
+                "x": 5787.10009765625,
+                "z": 14391.7001953125
               }
             },
             {
               "journal": "Find the meeting South of Slesher camp near stone marker. Slay the Froglok Elder and return its battle plans to Captain Pejon.",
               "kind": "kill",
-              "npc": "Captain Pejon",
+              "npc": "froglok elder",
               "pos": {
                 "world": 0,
-                "x": 4494.7998046875,
-                "z": 15547
+                "x": 9841.2998046875,
+                "z": 14243.2998046875
               }
             },
             {
@@ -9397,8 +9397,8 @@
               "npc": "tree viper",
               "pos": {
                 "world": 0,
-                "x": 6822.7998046875,
-                "z": 12757.400390625
+                "x": 6816.60009765625,
+                "z": 12762.400390625
               }
             },
             {
