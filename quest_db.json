@@ -9206,6 +9206,16 @@
                 "x": 4553.7998046875,
                 "z": 17118.900390625
               }
+            },
+            {
+              "journal": "Go east to Hagley Village and speak to Brother Pendle about Gilen.",
+              "kind": "talk",
+              "npc": "Brother Pendle",
+              "pos": {
+                "world": 0,
+                "x": 6344,
+                "z": 16440.599609375
+              }
             }
           ],
           "giver_npc": "Crow Darkstride",
