@@ -363,8 +363,8 @@
     },
     "Feral Spirit": {
       "world": 0,
-      "x": 25013.5,
-      "z": 12376.599609375
+      "x": 25192.099609375,
+      "z": 12487.599609375
     },
     "Fethinar Silspin": {
       "world": 0,
@@ -1398,8 +1398,8 @@
     },
     "cracktooth matron": {
       "world": 0,
-      "x": 25191.69921875,
-      "z": 12483.400390625
+      "x": 25195.69921875,
+      "z": 12477.400390625
     },
     "crypt rat": {
       "world": 0,
@@ -1598,8 +1598,8 @@
     },
     "signpost": {
       "world": 0,
-      "x": 4348.2998046875,
-      "z": 17164.900390625
+      "x": 24982.599609375,
+      "z": 8864.2998046875
     },
     "skeleton": {
       "world": 0,
@@ -3553,8 +3553,8 @@
     },
     "cracktooth warrior": {
       "world": 0,
-      "x": 25196.19921875,
-      "z": 12488.2998046875
+      "x": 25159.30078125,
+      "z": 12503.400390625
     },
     "Guard Gisend": {
       "world": 0,
@@ -3628,8 +3628,8 @@
     },
     "cracktooth orc": {
       "world": 0,
-      "x": 25218.400390625,
-      "z": 12486
+      "x": 25191.5,
+      "z": 12480.900390625
     },
     "Merchant Rothien": {
       "world": 0,
@@ -3753,8 +3753,8 @@
     },
     "convict": {
       "world": 0,
-      "x": 5470,
-      "z": 19042.5
+      "x": 5455.89990234375,
+      "z": 19059.099609375
     },
     "felon": {
       "world": 0,
@@ -6377,21 +6377,21 @@
             {
               "journal": "Go speak to Guard Wayosh in the guardtower just north of Farmer Hops' farm.",
               "kind": "talk",
-              "npc": "Farmer Hops",
+              "npc": "Guard Wayosh",
               "pos": {
                 "world": 0,
-                "x": 7422.60009765625,
-                "z": 15238.5
+                "x": 7355.7998046875,
+                "z": 14803.400390625
               }
             },
             {
               "journal": "Slay the hungry zombie and return the stolen bread to Guard Wayosh.",
               "kind": "kill",
-              "npc": "hungry zombie",
+              "npc": "Hungry Zombie",
               "pos": {
                 "world": 0,
-                "x": 7015.7001953125,
-                "z": 14621
+                "x": 7177.89990234375,
+                "z": 14689.7998046875
               }
             },
             {
@@ -9332,8 +9332,8 @@
               "npc": "tree viper",
               "pos": {
                 "world": 0,
-                "x": 6816.60009765625,
-                "z": 12762.400390625
+                "x": 6822.7998046875,
+                "z": 12757.400390625
               }
             },
             {
