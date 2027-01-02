@@ -6270,6 +6270,16 @@
                 "x": 7422.60009765625,
                 "z": 15238.5
               }
+            },
+            {
+              "journal": "Go speak to Guard Wayosh in the guardtower just north of Farmer Hops' farm.",
+              "kind": "talk",
+              "npc": "Farmer Hops",
+              "pos": {
+                "world": 0,
+                "x": 7422.60009765625,
+                "z": 15238.5
+              }
             }
           ],
           "giver_npc": "Jenny Sweethy",
