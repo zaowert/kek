@@ -6030,6 +6030,10 @@
                 "x": 20736.80078125,
                 "z": 13188.400390625
               }
+            },
+            {
+              "journal": "Return to Ulana Stillmind",
+              "kind": "give"
             }
           ],
           "giver_npc": "Ulana Stillmind",
