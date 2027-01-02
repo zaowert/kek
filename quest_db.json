@@ -1398,8 +1398,8 @@
     },
     "cracktooth matron": {
       "world": 0,
-      "x": 25181.69921875,
-      "z": 12478.7001953125
+      "x": 25190.5,
+      "z": 12478.400390625
     },
     "crypt rat": {
       "world": 0,
@@ -3553,8 +3553,8 @@
     },
     "cracktooth warrior": {
       "world": 0,
-      "x": 25180.099609375,
-      "z": 12473.400390625
+      "x": 25190.30078125,
+      "z": 12483.400390625
     },
     "Guard Gisend": {
       "world": 0,
@@ -3628,8 +3628,8 @@
     },
     "cracktooth orc": {
       "world": 0,
-      "x": 25198.400390625,
-      "z": 12481.2001953125
+      "x": 25181.80078125,
+      "z": 12478.7998046875
     },
     "Merchant Rothien": {
       "world": 0,
@@ -9111,12 +9111,12 @@
             },
             {
               "journal": "Hunt tree vipers and black widows. The old woman needs 2 coarse widow silks, a poison sac and the box of coins.",
-              "kind": "talk",
-              "npc": "Old Woman",
+              "kind": "kill",
+              "npc": "tree viper",
               "pos": {
                 "world": 0,
-                "x": 6872.7001953125,
-                "z": 12701.2001953125
+                "x": 6816.60009765625,
+                "z": 12762.400390625
               }
             },
             {
