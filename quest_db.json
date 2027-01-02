@@ -1398,8 +1398,8 @@
     },
     "cracktooth matron": {
       "world": 0,
-      "x": 25188.30078125,
-      "z": 12491.2998046875
+      "x": 25191.69921875,
+      "z": 12483.400390625
     },
     "crypt rat": {
       "world": 0,
@@ -1818,8 +1818,8 @@
     },
     "Groundskeeper W'Lai": {
       "world": 0,
-      "x": 22576.5,
-      "z": 8707.900390625
+      "x": 22592.80078125,
+      "z": 8733.099609375
     },
     "Guard Dahvel": {
       "world": 0,
@@ -2338,8 +2338,8 @@
     },
     "collonridge skeleton": {
       "world": 0,
-      "x": 22583.900390625,
-      "z": 8810.7001953125
+      "x": 22580.80078125,
+      "z": 8800.400390625
     },
     "crocodile": {
       "world": 0,
@@ -3553,8 +3553,8 @@
     },
     "cracktooth warrior": {
       "world": 0,
-      "x": 25193.900390625,
-      "z": 12493.2001953125
+      "x": 25196.19921875,
+      "z": 12488.2998046875
     },
     "Guard Gisend": {
       "world": 0,
@@ -6492,21 +6492,21 @@
             {
               "journal": "Go speak to Guard Wayosh in the guardtower just north of Farmer Hops' farm.",
               "kind": "talk",
-              "npc": "Guard Wayosh",
+              "npc": "Farmer Hops",
               "pos": {
                 "world": 0,
-                "x": 7355.7998046875,
-                "z": 14803.400390625
+                "x": 7422.60009765625,
+                "z": 15238.5
               }
             },
             {
               "journal": "Slay the hungry zombie and return the stolen bread to Guard Wayosh.",
               "kind": "kill",
-              "npc": "Hungry Zombie",
+              "npc": "hungry zombie",
               "pos": {
                 "world": 0,
-                "x": 7177.89990234375,
-                "z": 14689.7998046875
+                "x": 7015.7001953125,
+                "z": 14621
               }
             },
             {
@@ -9443,12 +9443,12 @@
             },
             {
               "journal": "Hunt tree vipers and black widows. The old woman needs 2 coarse widow silks, a poison sac and the box of coins.",
-              "kind": "talk",
-              "npc": "Old Woman",
+              "kind": "kill",
+              "npc": "tree viper",
               "pos": {
                 "world": 0,
-                "x": 6872.7001953125,
-                "z": 12701.2001953125
+                "x": 6816.60009765625,
+                "z": 12762.400390625
               }
             },
             {
