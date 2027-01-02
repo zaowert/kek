@@ -363,8 +363,8 @@
     },
     "Feral Spirit": {
       "world": 0,
-      "x": 25146.19921875,
-      "z": 12478.7998046875
+      "x": 25013.5,
+      "z": 12376.599609375
     },
     "Fethinar Silspin": {
       "world": 0,
@@ -903,8 +903,8 @@
     },
     "Naerlik": {
       "world": 0,
-      "x": 4231.89990234375,
-      "z": 17719.19921875
+      "x": 4256.89990234375,
+      "z": 17724.400390625
     },
     "Nasehir rogue": {
       "world": 0,
@@ -1398,8 +1398,8 @@
     },
     "cracktooth matron": {
       "world": 0,
-      "x": 25141.80078125,
-      "z": 12489.2998046875
+      "x": 25145.19921875,
+      "z": 12478.2998046875
     },
     "crypt rat": {
       "world": 0,
@@ -1568,8 +1568,8 @@
     },
     "poacher": {
       "world": 0,
-      "x": 4260.5,
-      "z": 17779.900390625
+      "x": 4275.5,
+      "z": 17722.69921875
     },
     "primeval elemental": {
       "world": 0,
@@ -1638,8 +1638,8 @@
     },
     "wolf": {
       "world": 0,
-      "x": 7974.5,
-      "z": 12886.5
+      "x": 20906.80078125,
+      "z": 6882.7998046875
     },
     "wolf rat": {
       "world": 0,
@@ -2043,8 +2043,8 @@
     },
     "Nasehir cleric": {
       "world": 0,
-      "x": 24360.69921875,
-      "z": 16259.599609375
+      "x": 24607.599609375,
+      "z": 17054.5
     },
     "Nasehir wizard": {
       "world": 0,
@@ -3133,18 +3133,18 @@
     },
     "giant spider": {
       "world": 0,
-      "x": 4792.60009765625,
-      "z": 15423.2998046875
+      "x": 23918.80078125,
+      "z": 9568.2998046875
     },
     "tree viper": {
       "world": 0,
-      "x": 23712,
-      "z": 8949.5
+      "x": 6822.7998046875,
+      "z": 12757.400390625
     },
     "Nasehir lookout": {
       "world": 0,
-      "x": 24604,
-      "z": 17061.80078125
+      "x": 24601.30078125,
+      "z": 17061.30078125
     },
     "Keeper Mezra": {
       "world": 0,
@@ -3483,8 +3483,8 @@
     },
     "Mildred Morath": {
       "world": 0,
-      "x": 4108.2998046875,
-      "z": 18029.30078125
+      "x": 4632.7998046875,
+      "z": 18508.099609375
     },
     "Merchant Dwindle": {
       "world": 0,
@@ -3543,18 +3543,18 @@
     },
     "slesher guard": {
       "world": 0,
-      "x": 9611.5,
-      "z": 13772.099609375
+      "x": 9608.599609375,
+      "z": 13766.400390625
     },
     "gnoll coward": {
       "world": 0,
-      "x": 9609,
-      "z": 13763.7998046875
+      "x": 9606.900390625,
+      "z": 13764.099609375
     },
     "cracktooth warrior": {
       "world": 0,
-      "x": 25134.599609375,
-      "z": 12474.900390625
+      "x": 25142.19921875,
+      "z": 12523.5
     },
     "Guard Gisend": {
       "world": 0,
@@ -3628,8 +3628,8 @@
     },
     "cracktooth orc": {
       "world": 0,
-      "x": 25146.80078125,
-      "z": 12475.599609375
+      "x": 25131.69921875,
+      "z": 12481.099609375
     },
     "Merchant Rothien": {
       "world": 0,
@@ -6151,11 +6151,11 @@
             {
               "journal": "Talk to Salzor and receive a stack of paper.",
               "kind": "talk",
-              "npc": "Jenny Sweethy",
+              "npc": "Salzor",
               "pos": {
                 "world": 0,
-                "x": 4557.39990234375,
-                "z": 17092.80078125
+                "x": 4140.10009765625,
+                "z": 17198.80078125
               }
             },
             {
@@ -6181,11 +6181,11 @@
             {
               "journal": "Slay the gnoll champions and return Vithara's boots to Jenny Sweethy.",
               "kind": "kill",
-              "npc": "gnoll champion",
+              "npc": "Gnoll Champion",
               "pos": {
                 "world": 0,
-                "x": 9634.7001953125,
-                "z": 13492.900390625
+                "x": 9747.599609375,
+                "z": 13557.400390625
               }
             }
           ],
@@ -6228,18 +6228,18 @@
               "npc": "gnoll blacksmith",
               "pos": {
                 "world": 0,
-                "x": 5787.10009765625,
-                "z": 14391.7001953125
+                "x": 5758,
+                "z": 14377.7998046875
               }
             },
             {
               "journal": "Find the meeting South of Slesher camp near stone marker. Slay the Froglok Elder and return its battle plans to Captain Pejon.",
               "kind": "kill",
-              "npc": "froglok elder",
+              "npc": "Captain Pejon",
               "pos": {
                 "world": 0,
-                "x": 9841.2998046875,
-                "z": 14243.2998046875
+                "x": 4494.7998046875,
+                "z": 15547
               }
             },
             {
@@ -9160,8 +9160,8 @@
               "npc": "Mildred Morath",
               "pos": {
                 "world": 0,
-                "x": 4108.2998046875,
-                "z": 18029.30078125
+                "x": 4632.7998046875,
+                "z": 18508.099609375
               }
             },
             {
@@ -9180,8 +9180,8 @@
               "npc": "Naerlik",
               "pos": {
                 "world": 0,
-                "x": 4231.89990234375,
-                "z": 17719.19921875
+                "x": 4256.89990234375,
+                "z": 17724.400390625
               }
             }
           ],
@@ -9221,11 +9221,11 @@
             {
               "journal": "Travel west and slightly north from the glade entrance to find the old woman deep in the forest. Ask her for fine silk string.",
               "kind": "talk",
-              "npc": "old woman",
+              "npc": "Old Woman",
               "pos": {
                 "world": 0,
                 "x": 6872.7001953125,
-                "z": 12700
+                "z": 12701.2001953125
               }
             },
             {
@@ -9234,8 +9234,8 @@
               "npc": "tree viper",
               "pos": {
                 "world": 0,
-                "x": 6816.60009765625,
-                "z": 12762.400390625
+                "x": 6822.7998046875,
+                "z": 12757.400390625
               }
             },
             {
@@ -9295,11 +9295,11 @@
             {
               "journal": "Take Brother Pendle's report to Thrush Baird.",
               "kind": "talk",
-              "npc": "Brother Pendle",
+              "npc": "Thrush Baird",
               "pos": {
                 "world": 0,
-                "x": 6344,
-                "z": 16440.599609375
+                "x": 4553.7998046875,
+                "z": 17118.900390625
               }
             },
             {
@@ -9310,6 +9310,16 @@
                 "world": 0,
                 "x": 6344,
                 "z": 16440.599609375
+              }
+            },
+            {
+              "journal": "Grave Digger Joe is south from Hagley at the Melton Graveyard. Give him Gilen's remains and the letter from Thrush.",
+              "kind": "talk",
+              "npc": "Grave Digger Joe",
+              "pos": {
+                "world": 0,
+                "x": 6785.60009765625,
+                "z": 19452.30078125
               }
             }
           ],
