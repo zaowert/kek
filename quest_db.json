@@ -363,8 +363,8 @@
     },
     "Feral Spirit": {
       "world": 0,
-      "x": 25013.5,
-      "z": 12376.599609375
+      "x": 25146.19921875,
+      "z": 12478.7998046875
     },
     "Fethinar Silspin": {
       "world": 0,
@@ -468,8 +468,8 @@
     },
     "Hurtems": {
       "world": 0,
-      "x": 25316,
-      "z": 15740.7998046875
+      "x": 25314.69921875,
+      "z": 15753
     },
     "Indoran Veshiue": {
       "world": 0,
@@ -903,13 +903,13 @@
     },
     "Naerlik": {
       "world": 0,
-      "x": 4323.5,
-      "z": 17728.400390625
+      "x": 4231.89990234375,
+      "z": 17719.19921875
     },
     "Nasehir rogue": {
       "world": 0,
-      "x": 24367.900390625,
-      "z": 16237
+      "x": 24355,
+      "z": 16224
     },
     "Nightshade Pinchbell": {
       "world": 0,
@@ -1048,8 +1048,8 @@
     },
     "Santa": {
       "world": 0,
-      "x": 25049.099609375,
-      "z": 8922.900390625
+      "x": 4695.2998046875,
+      "z": 21384.099609375
     },
     "Scholar Venn Aldric": {
       "world": 0,
@@ -1078,8 +1078,8 @@
     },
     "Shimmering Portal": {
       "world": 0,
-      "x": 5399.7998046875,
-      "z": 21617.599609375
+      "x": 25001.599609375,
+      "z": 8741
     },
     "Silnea Aesiowe": {
       "world": 0,
@@ -1373,13 +1373,13 @@
     },
     "banded kingsnake": {
       "world": 0,
-      "x": 4804.10009765625,
-      "z": 20708.19921875
+      "x": 5271.89990234375,
+      "z": 20990.80078125
     },
     "bandit": {
       "world": 0,
-      "x": 14282.5,
-      "z": 15395.7998046875
+      "x": 7307,
+      "z": 16225
     },
     "bat": {
       "world": 0,
@@ -1393,13 +1393,13 @@
     },
     "crab": {
       "world": 0,
-      "x": 25098.19921875,
-      "z": 16743.69921875
+      "x": 25136,
+      "z": 16702
     },
     "cracktooth matron": {
       "world": 0,
-      "x": 25074.099609375,
-      "z": 12502.7001953125
+      "x": 25141.80078125,
+      "z": 12489.2998046875
     },
     "crypt rat": {
       "world": 0,
@@ -1413,13 +1413,13 @@
     },
     "decaying skeleton": {
       "world": 0,
-      "x": 23928.099609375,
-      "z": 8706.2998046875
+      "x": 7419.60009765625,
+      "z": 15148.2001953125
     },
     "desert madman": {
       "world": 0,
-      "x": 25086.80078125,
-      "z": 16740.099609375
+      "x": 25097.69921875,
+      "z": 16686.5
     },
     "diseased rat": {
       "world": 0,
@@ -1448,8 +1448,8 @@
     },
     "fireflies": {
       "world": 0,
-      "x": 25065.69921875,
-      "z": 9600.599609375
+      "x": 19537.400390625,
+      "z": 7026.39990234375
     },
     "giant wasp": {
       "world": 0,
@@ -1458,8 +1458,8 @@
     },
     "grass snake": {
       "world": 0,
-      "x": 4725.60009765625,
-      "z": 17114.19921875
+      "x": 18117.80078125,
+      "z": 7171.39990234375
     },
     "grass viper": {
       "world": 0,
@@ -1468,8 +1468,8 @@
     },
     "grave rat": {
       "world": 0,
-      "x": 24357.400390625,
-      "z": 17710.900390625
+      "x": 24154.30078125,
+      "z": 16507
     },
     "gravewort": {
       "world": 0,
@@ -1503,8 +1503,8 @@
     },
     "large bat": {
       "world": 0,
-      "x": 19631.19921875,
-      "z": 6297.2001953125
+      "x": 24498.099609375,
+      "z": 15943.2001953125
     },
     "large rat": {
       "world": 0,
@@ -1513,8 +1513,8 @@
     },
     "large spider": {
       "world": 0,
-      "x": 24159.400390625,
-      "z": 15838.5
+      "x": 24507.80078125,
+      "z": 15906.900390625
     },
     "lioness cub": {
       "world": 0,
@@ -1568,8 +1568,8 @@
     },
     "poacher": {
       "world": 0,
-      "x": 4309.2998046875,
-      "z": 17752.30078125
+      "x": 4260.5,
+      "z": 17779.900390625
     },
     "primeval elemental": {
       "world": 0,
@@ -1603,8 +1603,8 @@
     },
     "skeleton": {
       "world": 0,
-      "x": 24339.80078125,
-      "z": 17744
+      "x": 24161.099609375,
+      "z": 16514.69921875
     },
     "sparkflies": {
       "world": 0,
@@ -1613,13 +1613,13 @@
     },
     "spider": {
       "world": 0,
-      "x": 24648.19921875,
-      "z": 9730.900390625
+      "x": 19558.69921875,
+      "z": 6485.7998046875
     },
     "spike beetle": {
       "world": 0,
-      "x": 4616.5,
-      "z": 21019.599609375
+      "x": 4592.89990234375,
+      "z": 21072.099609375
     },
     "sunbaked rock": {
       "world": 0,
@@ -1633,13 +1633,13 @@
     },
     "tree snake": {
       "world": 0,
-      "x": 25237.599609375,
-      "z": 8896.900390625
+      "x": 19692.19921875,
+      "z": 6303.89990234375
     },
     "wolf": {
       "world": 0,
-      "x": 20906.80078125,
-      "z": 6882.7998046875
+      "x": 7974.5,
+      "z": 12886.5
     },
     "wolf rat": {
       "world": 0,
@@ -1798,8 +1798,8 @@
     },
     "Ghostly Mage": {
       "world": 0,
-      "x": 23755.80078125,
-      "z": 9392.2001953125
+      "x": 23504.69921875,
+      "z": 9269.900390625
     },
     "Grand Defiler J'Narus": {
       "world": 0,
@@ -2223,8 +2223,8 @@
     },
     "Starcrab": {
       "world": 0,
-      "x": 25642.099609375,
-      "z": 30071.80078125
+      "x": 25633.400390625,
+      "z": 30072.30078125
     },
     "Sythonis U'Dedne": {
       "world": 0,
@@ -2363,8 +2363,8 @@
     },
     "decaying zombie": {
       "world": 0,
-      "x": 24618.099609375,
-      "z": 8820
+      "x": 24619.099609375,
+      "z": 8822.2001953125
     },
     "emberflies": {
       "world": 0,
@@ -2393,8 +2393,8 @@
     },
     "ghoul servant": {
       "world": 0,
-      "x": 24633.400390625,
-      "z": 8825.5
+      "x": 24651.80078125,
+      "z": 8844
     },
     "giant beetle": {
       "world": 0,
@@ -2473,8 +2473,8 @@
     },
     "Oligan": {
       "world": 1,
-      "x": 8745.7001953125,
-      "z": 7389.39990234375
+      "x": 8747,
+      "z": 7307.2001953125
     },
     "centipede": {
       "world": 1,
@@ -2503,8 +2503,8 @@
     },
     "enraged villager": {
       "world": 0,
-      "x": 12642.2001953125,
-      "z": 15630.7998046875
+      "x": 12646,
+      "z": 15630
     },
     "Spiritmaster Rendor": {
       "world": 0,
@@ -2938,13 +2938,13 @@
     },
     "Deathfist champion": {
       "world": 0,
-      "x": 21323.19921875,
-      "z": 18832.80078125
+      "x": 21424.19921875,
+      "z": 18756.5
     },
     "Deathfist cleric": {
       "world": 0,
-      "x": 21315.400390625,
-      "z": 18830.400390625
+      "x": 21321.900390625,
+      "z": 18829.599609375
     },
     "Deathfist prophet": {
       "world": 0,
@@ -2968,8 +2968,8 @@
     },
     "decaying rat": {
       "world": 0,
-      "x": 5167.5,
-      "z": 21193.30078125
+      "x": 4705.89990234375,
+      "z": 21082.900390625
     },
     "ant worker": {
       "world": 0,
@@ -3123,8 +3123,8 @@
     },
     "large beetle": {
       "world": 0,
-      "x": 24909.69921875,
-      "z": 16430.5
+      "x": 24610.19921875,
+      "z": 15967.7001953125
     },
     "Guard Jrah": {
       "world": 0,
@@ -3133,8 +3133,8 @@
     },
     "giant spider": {
       "world": 0,
-      "x": 23918.80078125,
-      "z": 9568.2998046875
+      "x": 4792.60009765625,
+      "z": 15423.2998046875
     },
     "tree viper": {
       "world": 0,
@@ -3143,8 +3143,8 @@
     },
     "Nasehir lookout": {
       "world": 0,
-      "x": 24604.69921875,
-      "z": 17054.5
+      "x": 24604,
+      "z": 17061.80078125
     },
     "Keeper Mezra": {
       "world": 0,
@@ -3218,8 +3218,8 @@
     },
     "tame crocodile": {
       "world": 0,
-      "x": 25349.099609375,
-      "z": 17260.400390625
+      "x": 25498.400390625,
+      "z": 17436.400390625
     },
     "Merchant Biggs": {
       "world": 0,
@@ -3413,8 +3413,8 @@
     },
     "Lost Thought": {
       "world": 0,
-      "x": 23779.5,
-      "z": 9393.400390625
+      "x": 23571.19921875,
+      "z": 9179.400390625
     },
     "ferocious anglers": {
       "world": 0,
@@ -3428,8 +3428,8 @@
     },
     "troll basher": {
       "world": 0,
-      "x": 24810.5,
-      "z": 31088.900390625
+      "x": 24810.599609375,
+      "z": 31097.19921875
     },
     "Merchant Yirda": {
       "world": 0,
@@ -3543,18 +3543,18 @@
     },
     "slesher guard": {
       "world": 0,
-      "x": 9620.7001953125,
-      "z": 13777.7001953125
+      "x": 9611.5,
+      "z": 13772.099609375
     },
     "gnoll coward": {
       "world": 0,
-      "x": 9608.599609375,
-      "z": 13766.400390625
+      "x": 9609,
+      "z": 13763.7998046875
     },
     "cracktooth warrior": {
       "world": 0,
-      "x": 25142.19921875,
-      "z": 12523.5
+      "x": 25134.599609375,
+      "z": 12474.900390625
     },
     "Guard Gisend": {
       "world": 0,
@@ -3628,8 +3628,8 @@
     },
     "cracktooth orc": {
       "world": 0,
-      "x": 25146.400390625,
-      "z": 12479.7998046875
+      "x": 25146.80078125,
+      "z": 12475.599609375
     },
     "Merchant Rothien": {
       "world": 0,
@@ -3830,6 +3830,11 @@
       "world": 0,
       "x": 25377.69921875,
       "z": 15741.5
+    },
+    "Tacklemaster Helron": {
+      "world": 2,
+      "x": 9090.099609375,
+      "z": 4357.39990234375
     }
   },
   "classes": {
@@ -5626,11 +5631,11 @@
             {
               "journal": "Slay decaying rats and return 1 undead rat bone to Ulana Stillmind.",
               "kind": "kill",
-              "npc": "Ulana Stillmind",
+              "npc": "decaying rat",
               "pos": {
                 "world": 0,
-                "x": 4697.10009765625,
-                "z": 21647.099609375
+                "x": 4705.89990234375,
+                "z": 21082.900390625
               }
             }
           ],
@@ -5674,11 +5679,11 @@
             {
               "journal": "Slay a banded kingsnake and return its poison sac to Ulana Stillmind.",
               "kind": "kill",
-              "npc": "Ulana Stillmind",
+              "npc": "banded kingsnake",
               "pos": {
                 "world": 0,
-                "x": 4697.10009765625,
-                "z": 21647.099609375
+                "x": 5271.89990234375,
+                "z": 20990.80078125
               }
             }
           ],
@@ -6176,11 +6181,11 @@
             {
               "journal": "Talk to Salzor and receive a stack of paper.",
               "kind": "talk",
-              "npc": "Salzor",
+              "npc": "Jenny Sweethy",
               "pos": {
                 "world": 0,
-                "x": 4140.10009765625,
-                "z": 17198.80078125
+                "x": 4557.39990234375,
+                "z": 17092.80078125
               }
             },
             {
@@ -6206,11 +6211,11 @@
             {
               "journal": "Slay the gnoll champions and return Vithara's boots to Jenny Sweethy.",
               "kind": "kill",
-              "npc": "Gnoll Champion",
+              "npc": "gnoll champion",
               "pos": {
                 "world": 0,
-                "x": 9747.599609375,
-                "z": 13557.400390625
+                "x": 9634.7001953125,
+                "z": 13492.900390625
               }
             }
           ],
@@ -6253,18 +6258,18 @@
               "npc": "gnoll blacksmith",
               "pos": {
                 "world": 0,
-                "x": 5758,
-                "z": 14377.7998046875
+                "x": 5787.10009765625,
+                "z": 14391.7001953125
               }
             },
             {
               "journal": "Find the meeting South of Slesher camp near stone marker. Slay the Froglok Elder and return its battle plans to Captain Pejon.",
               "kind": "kill",
-              "npc": "Captain Pejon",
+              "npc": "froglok elder",
               "pos": {
                 "world": 0,
-                "x": 4494.7998046875,
-                "z": 15547
+                "x": 9841.2998046875,
+                "z": 14243.2998046875
               }
             },
             {
@@ -6700,11 +6705,11 @@
             {
               "journal": "Speak to Dockmaster D'Eleth to return to Freeport, then Waysender Abodai to return to Neriak. Return to Theologist S'Tai.",
               "kind": "talk",
-              "npc": "Dockmaster D'Eleth",
+              "npc": "Theologist S'Tai",
               "pos": {
                 "world": 0,
-                "x": 25296.5,
-                "z": 27248.099609375
+                "x": 24770.19921875,
+                "z": 8814.7998046875
               }
             }
           ],
@@ -6875,8 +6880,8 @@
               "npc": "Ghostly Mage",
               "pos": {
                 "world": 0,
-                "x": 23755.69921875,
-                "z": 9390.599609375
+                "x": 23504.69921875,
+                "z": 9269.900390625
               }
             },
             {
@@ -6936,11 +6941,11 @@
             {
               "journal": "Go to the whale skeleton on beach near croc island. Talk to leader Grebarg when ready to attack.",
               "kind": "reach",
-              "npc": "Zelthil J'Narus",
+              "npc": "skeleton",
               "pos": {
                 "world": 0,
-                "x": 25163.599609375,
-                "z": 8753.900390625
+                "x": 24339.80078125,
+                "z": 17744
               }
             },
             {
@@ -6974,11 +6979,11 @@
             {
               "journal": "Kill the ghoul captains on the island near Fort Seriak. Return the seal of Jerlusk as proof to Denouncer T`Crit.",
               "kind": "kill",
-              "npc": "ghoul captain",
+              "npc": "Denouncer T'Crit",
               "pos": {
                 "world": 0,
-                "x": 20767.599609375,
-                "z": 8395.099609375
+                "x": 21730.30078125,
+                "z": 8390.400390625
               }
             },
             {
@@ -7038,11 +7043,11 @@
             {
               "journal": "Kill Jolin Tofeph at the top of the tower near the coachman in Muniel's Tea Garden.",
               "kind": "kill",
-              "npc": "Jolin Tofeph",
+              "npc": "Muniel",
               "pos": {
                 "world": 0,
-                "x": 23324.099609375,
-                "z": 19671.599609375
+                "x": 23430.900390625,
+                "z": 19607.19921875
               }
             }
           ],
@@ -8294,11 +8299,11 @@
             {
               "journal": "Kill lizardman outcast, return scale",
               "kind": "kill",
-              "npc": "Lizardman Outcast",
+              "npc": "lizardman outcast",
               "pos": {
                 "world": 1,
-                "x": 8420.5,
-                "z": 7722.7001953125
+                "x": 8325.2001953125,
+                "z": 7625.2998046875
               }
             }
           ],
@@ -9265,12 +9270,12 @@
             },
             {
               "journal": "Hunt tree vipers and black widows. The old woman needs 2 coarse widow silks, a poison sac and the box of coins.",
-              "kind": "talk",
-              "npc": "Old Woman",
+              "kind": "kill",
+              "npc": "tree viper",
               "pos": {
                 "world": 0,
-                "x": 6872.7001953125,
-                "z": 12701.2001953125
+                "x": 6816.60009765625,
+                "z": 12762.400390625
               }
             },
             {
