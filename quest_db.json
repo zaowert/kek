@@ -3790,6 +3790,11 @@
       "world": 0,
       "x": 7152.89990234375,
       "z": 19112.599609375
+    },
+    "Guard Wayosh": {
+      "world": 0,
+      "x": 7355.7998046875,
+      "z": 14803.400390625
     }
   },
   "classes": {
@@ -6274,11 +6279,21 @@
             {
               "journal": "Go speak to Guard Wayosh in the guardtower just north of Farmer Hops' farm.",
               "kind": "talk",
-              "npc": "Farmer Hops",
+              "npc": "Guard Wayosh",
               "pos": {
                 "world": 0,
-                "x": 7422.60009765625,
-                "z": 15238.5
+                "x": 7355.7998046875,
+                "z": 14803.400390625
+              }
+            },
+            {
+              "journal": "Slay the hungry zombie and return the stolen bread to Guard Wayosh.",
+              "kind": "kill",
+              "npc": "Hungry Zombie",
+              "pos": {
+                "world": 0,
+                "x": 7177.89990234375,
+                "z": 14689.7998046875
               }
             }
           ],
