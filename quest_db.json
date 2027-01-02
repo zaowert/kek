@@ -6315,6 +6315,16 @@
                 "x": 7422.60009765625,
                 "z": 15238.5
               }
+            },
+            {
+              "journal": "See Waysender Naelarie in Qeynos to travel to Rivervale.",
+              "kind": "talk",
+              "npc": "Waysender Naelarie",
+              "pos": {
+                "world": 0,
+                "x": 4414.10009765625,
+                "z": 17191.900390625
+              }
             }
           ],
           "giver_npc": "Jenny Sweethy",
