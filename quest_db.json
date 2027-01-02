@@ -1398,8 +1398,8 @@
     },
     "cracktooth matron": {
       "world": 0,
-      "x": 25188.30078125,
-      "z": 12491.2998046875
+      "x": 25074.099609375,
+      "z": 12502.7001953125
     },
     "crypt rat": {
       "world": 0,
@@ -2338,8 +2338,8 @@
     },
     "collonridge skeleton": {
       "world": 0,
-      "x": 22583.900390625,
-      "z": 8810.7001953125
+      "x": 22580.80078125,
+      "z": 8800.400390625
     },
     "crocodile": {
       "world": 0,
@@ -3553,8 +3553,8 @@
     },
     "cracktooth warrior": {
       "world": 0,
-      "x": 25193.900390625,
-      "z": 12493.2001953125
+      "x": 25142.19921875,
+      "z": 12523.5
     },
     "Guard Gisend": {
       "world": 0,
@@ -3628,8 +3628,8 @@
     },
     "cracktooth orc": {
       "world": 0,
-      "x": 25218.400390625,
-      "z": 12486
+      "x": 25146.400390625,
+      "z": 12479.7998046875
     },
     "Merchant Rothien": {
       "world": 0,
@@ -6477,11 +6477,11 @@
             {
               "journal": "Slay the hungry zombie and return the stolen bread to Guard Wayosh.",
               "kind": "kill",
-              "npc": "Hungry Zombie",
+              "npc": "hungry zombie",
               "pos": {
                 "world": 0,
-                "x": 7177.89990234375,
-                "z": 14689.7998046875
+                "x": 7015.7001953125,
+                "z": 14621
               }
             },
             {
@@ -7127,21 +7127,21 @@
             {
               "journal": "Kill the ghoul captains on the island near Fort Seriak. Return the seal of Jerlusk as proof to Denouncer T`Crit.",
               "kind": "kill",
-              "npc": "Denouncer T'Crit",
+              "npc": "ghoul captain",
               "pos": {
                 "world": 0,
-                "x": 21730.30078125,
-                "z": 8390.400390625
+                "x": 20767.599609375,
+                "z": 8395.099609375
               }
             },
             {
               "journal": "Speak to Elder Jerlusk at the top of the westernmost tower in Collonridge Cemetery. Slay skeletons to make him appear.",
               "kind": "kill",
-              "npc": "Elder Jerlusk",
+              "npc": "skeleton",
               "pos": {
                 "world": 0,
-                "x": 22589,
-                "z": 8822.099609375
+                "x": 24339.80078125,
+                "z": 17744
               }
             },
             {
