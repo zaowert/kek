@@ -3795,6 +3795,11 @@
       "world": 0,
       "x": 7355.7998046875,
       "z": 14803.400390625
+    },
+    "hungry zombie": {
+      "world": 0,
+      "x": 7015.7001953125,
+      "z": 14621
     }
   },
   "classes": {
@@ -6289,11 +6294,11 @@
             {
               "journal": "Slay the hungry zombie and return the stolen bread to Guard Wayosh.",
               "kind": "kill",
-              "npc": "Hungry Zombie",
+              "npc": "hungry zombie",
               "pos": {
                 "world": 0,
-                "x": 7177.89990234375,
-                "z": 14689.7998046875
+                "x": 7015.7001953125,
+                "z": 14621
               }
             }
           ],
