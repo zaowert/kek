@@ -9216,6 +9216,10 @@
                 "x": 6344,
                 "z": 16440.599609375
               }
+            },
+            {
+              "journal": "Travel to the Hagley Tomb in the east and search for Gilen's remains.",
+              "kind": "reach"
             }
           ],
           "giver_npc": "Crow Darkstride",
